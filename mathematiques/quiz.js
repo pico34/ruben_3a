@@ -418,119 +418,228 @@ QUIZ.cahier = [
     q: "Pour a ≠ 0, a⁻ⁿ est égal à…",
     choices: ["−aⁿ", "−1/aⁿ", "a × (−n)", "1/aⁿ"],
     answer: 3,
-    why: "Un exposant négatif indique un inverse, pas un nombre négatif : a⁻ⁿ = 1/aⁿ.",
-    recent: true
+    why: "Un exposant négatif indique un inverse, pas un nombre négatif : a⁻ⁿ = 1/aⁿ."
   },
   {
     q: "Combien vaut 2⁻¹ ?",
     choices: ["−2", "0,5", "−0,5", "1"],
     answer: 1,
-    why: "2⁻¹ = 1/2 = 0,5.",
-    recent: true
+    why: "2⁻¹ = 1/2 = 0,5."
   },
   {
     q: "Combien vaut 5⁻² ?",
     choices: ["−25", "0,4", "0,04", "−0,04"],
     answer: 2,
-    why: "5⁻² = 1/5² = 1/25 = 0,04.",
-    recent: true
+    why: "5⁻² = 1/5² = 1/25 = 0,04."
   },
   {
     q: "Combien vaut 10⁰ ?",
     choices: ["0", "10", "On ne peut pas le calculer", "1"],
     answer: 3,
-    why: "Tout nombre non nul à la puissance 0 vaut 1 : 10⁰ = 2035⁰ = (−1)⁰ = 1.",
-    recent: true
+    why: "Tout nombre non nul à la puissance 0 vaut 1 : 10⁰ = 2035⁰ = (−1)⁰ = 1."
   },
   {
     q: "Combien vaut (−3)³ ?",
     choices: ["−9", "−27", "27", "−81"],
     answer: 1,
-    why: "(−3) × (−3) × (−3) = 9 × (−3) = −27. Exposant impair : le résultat est négatif.",
-    recent: true
+    why: "(−3) × (−3) × (−3) = 9 × (−3) = −27. Exposant impair : le résultat est négatif."
   },
   {
     q: "Combien vaut (−2)⁴ ?",
     choices: ["−16", "−8", "16", "8"],
     answer: 2,
-    why: "(−2) × (−2) × (−2) × (−2) = 4 × 4 = 16. Exposant pair : le résultat est positif.",
-    recent: true
+    why: "(−2) × (−2) × (−2) × (−2) = 4 × 4 = 16. Exposant pair : le résultat est positif."
   },
   {
     q: "7³ × 7² = ?",
     choices: ["7⁶", "49⁵", "14⁵", "7⁵"],
     answer: 3,
-    why: "Même base : on ajoute les exposants, 3 + 2 = 5. On compte cinq facteurs 7.",
-    recent: true
+    why: "Même base : on ajoute les exposants, 3 + 2 = 5. On compte cinq facteurs 7."
   },
   {
     q: "3⁵ / 3³ = ?",
     choices: ["3²", "3⁸", "1²", "3¹⁵"],
     answer: 0,
-    why: "Même base : on soustrait les exposants, 5 − 3 = 2. Trois facteurs 3 se simplifient.",
-    recent: true
+    why: "Même base : on soustrait les exposants, 5 − 3 = 2. Trois facteurs 3 se simplifient."
   },
   {
     q: "(2³)² = ?",
     choices: ["2⁵", "2⁹", "2⁶", "4⁶"],
     answer: 2,
-    why: "(aᵏ)ⁿ = aᵏˣⁿ : 2³ × 2³ = 2⁶ = 64.",
-    recent: true
+    why: "(aᵏ)ⁿ = aᵏˣⁿ : 2³ × 2³ = 2⁶ = 64."
   },
   {
     q: "10⁻³ = ?",
     choices: ["−1 000", "0,001", "−0,001", "0,0001"],
     answer: 1,
-    why: "10⁻³ = 1/1 000 = 0,001 : le chiffre 1 au 3e rang après la virgule.",
-    recent: true
+    why: "10⁻³ = 1/1 000 = 0,001 : le chiffre 1 au 3e rang après la virgule."
   },
   {
     q: "Le préfixe giga (G) correspond à…",
     choices: ["10⁶", "10³", "10¹²", "10⁹"],
     answer: 3,
-    why: "giga = 10⁹, soit un milliard. 10⁶ est méga, 10¹² est téra, 10³ est kilo.",
-    recent: true
+    why: "giga = 10⁹, soit un milliard. 10⁶ est méga, 10¹² est téra, 10³ est kilo."
   },
   {
     q: "Le préfixe nano (n) correspond à…",
     choices: ["10⁻⁶", "10⁻⁹", "10⁻³", "10⁹"],
     answer: 1,
-    why: "nano = 10⁻⁹, un milliardième. 10⁻⁶ est micro, 10⁻³ est milli.",
-    recent: true
+    why: "nano = 10⁻⁹, un milliardième. 10⁻⁶ est micro, 10⁻³ est milli."
   },
   {
     q: "1 Go (gigaoctet), c’est combien d’octets ?",
     choices: ["1 000 000", "1 000", "1 000 000 000", "1 000 000 000 000"],
     answer: 2,
-    why: "1 Go = 10⁹ octets = 1 000 000 000 octets, soit un milliard.",
-    recent: true
+    why: "1 Go = 10⁹ octets = 1 000 000 000 octets, soit un milliard."
   },
   {
     q: "Mille milliards, c’est…",
     choices: ["10⁹", "10¹⁵", "10⁶", "10¹²"],
     answer: 3,
-    why: "10³ × 10⁹ = 10¹². « Mille milliards de mille sabords » : 10³ × 10⁹ × 10³ = 10¹⁵.",
-    recent: true
+    why: "10³ × 10⁹ = 10¹². « Mille milliards de mille sabords » : 10³ × 10⁹ × 10³ = 10¹⁵."
   },
   {
     q: "Dans l’écriture scientifique a × 10ᵏ, le nombre a vérifie…",
     choices: ["0 ≤ a < 1", "1 ≤ a < 10", "1 < a ≤ 10", "0 < a < 100"],
     answer: 1,
-    why: "a a un seul chiffre non nul avant la virgule : 1 ≤ a < 10, et k est un entier relatif.",
-    recent: true
+    why: "a a un seul chiffre non nul avant la virgule : 1 ≤ a < 10, et k est un entier relatif."
   },
   {
     q: "La distance Terre-Soleil, 149 597 870 km, s’écrit en écriture scientifique (arrondie)…",
     choices: ["1,49 × 10³ km", "1,49 × 10⁹ km", "1,49 × 10⁸ km", "149 × 10⁶ km"],
     answer: 2,
-    why: "La virgule recule de 8 rangs : 1,49 × 10⁸ = 149 000 000 (149 × 10⁶ n’est pas une écriture scientifique car 149 ≥ 10). Le 10³ barré sur la fiche ne ferait que 1 490 km.",
-    recent: true
+    why: "La virgule recule de 8 rangs : 1,49 × 10⁸ = 149 000 000 (149 × 10⁶ n’est pas une écriture scientifique car 149 ≥ 10). Le 10³ barré sur la fiche ne ferait que 1 490 km."
   },
   {
     q: "En écriture scientifique, le rayon d’un atome de fer (0,000 000 000 126 m) s’écrit…",
     choices: ["1,26 × 10⁻¹⁰ m", "1,26 × 10⁻¹² m", "1,26 × 10¹⁰ m", "126 × 10⁻¹² m"],
     answer: 0,
-    why: "La virgule avance de 10 rangs vers la droite : exposant −10. 126 × 10⁻¹² a la bonne valeur, mais 126 n’est pas entre 1 et 10.",
+    why: "La virgule avance de 10 rangs vers la droite : exposant −10. 126 × 10⁻¹² a la bonne valeur, mais 126 n’est pas entre 1 et 10."
+  },
+  {
+    q: "Qu’est-ce qu’une expression littérale ?",
+    choices: ["Un calcul dans lequel certains nombres sont écrits à l’aide de lettres", "Une phrase qui décrit un calcul avec des mots, sans aucun chiffre ni symbole", "Une égalité qui n’est vraie que pour une seule valeur de la lettre", "Un nombre écrit en toutes lettres plutôt qu’avec des chiffres"],
+    answer: 0,
+    why: "Définition du cahier : un calcul dans lequel certains nombres sont écrits à l’aide de lettres.",
+    recent: true
+  },
+  {
+    q: "Dans une expression littérale, une variable est une lettre…",
+    choices: ["qui exprime une valeur particulière, comme π", "qu’on peut remplacer par différentes valeurs", "qui vaut toujours zéro dans le calcul", "qu’on n’a pas le droit de remplacer"],
+    answer: 1,
+    why: "Une variable peut être remplacée par différentes valeurs. Une lettre qui exprime une valeur particulière est une constante.",
+    recent: true
+  },
+  {
+    q: "Dans la formule du périmètre d’un cercle, 2 × R × π, que sont R et π ?",
+    choices: ["R est une constante, π est une variable", "R et π sont deux variables", "R est une variable, π est une constante", "R et π sont deux constantes"],
+    answer: 2,
+    why: "Le rayon R change d’un cercle à l’autre : c’est une variable. π exprime une valeur particulière : c’est une constante.",
+    recent: true
+  },
+  {
+    q: "Quand dit-on que deux expressions sont équivalentes ?",
+    choices: ["Quand elles donnent le même résultat pour au moins une valeur de la variable", "Quand elles contiennent les mêmes lettres et les mêmes nombres", "Quand elles ont le même nombre de termes", "Quand elles donnent le même résultat pour toutes les valeurs des variables"],
+    answer: 3,
+    why: "Il faut être sûr du même résultat pour toutes les valeurs de la ou des variables, pas seulement pour une.",
+    recent: true
+  },
+  {
+    q: "x + x + x est équivalent à…",
+    choices: ["x³", "3x", "3 + x", "x + 3x"],
+    answer: 1,
+    why: "On ajoute trois fois x : x + x + x = 3x. x³ serait x × x × x.",
+    recent: true
+  },
+  {
+    q: "Activité du carré bordé : pour un carré de n carreaux de côté, quelle expression donne le nombre de carreaux de la bordure ?",
+    choices: ["n × 4", "n × 4 + 4", "n × 4 − 4", "n × 2 − 4"],
+    answer: 2,
+    why: "Expression du cahier : n × 4 − 4. Elle est équivalente à n × 2 + (n − 2) × 2 et à n² − (n − 2)².",
+    recent: true
+  },
+  {
+    q: "Développer une expression, c’est…",
+    choices: ["la remplacer par un seul nombre, en choisissant une valeur", "trouver un calcul équivalent écrit comme un produit avec parenthèses", "regrouper tous ses termes dans une seule parenthèse", "trouver un calcul équivalent écrit comme une somme sans parenthèses"],
+    answer: 3,
+    why: "Phrase complétée en haut de la fiche méthode : un calcul équivalent, écrit comme une somme sans parenthèses.",
+    recent: true
+  },
+  {
+    q: "La distributivité simple s’écrit…",
+    choices: ["k(a + b) = ka + b", "k(a + b) = ka + kb", "k(a + b) = ka × kb", "k(a + b) = k + ab"],
+    answer: 1,
+    why: "Le facteur k multiplie chaque terme de la parenthèse : k × a + k × b.",
+    recent: true
+  },
+  {
+    q: "Développe 5(−a + 3b − 1,2).",
+    choices: ["−5a + 3b − 1,2", "5a + 15b − 6", "−5a + 15b − 6", "−5a + 15b − 1,2"],
+    answer: 2,
+    why: "5 × (−a) = −5a ; 5 × 3b = 15b ; 5 × (−1,2) = −6. Le 5 multiplie les trois termes.",
+    recent: true
+  },
+  {
+    q: "Développe 6y(−4 + 7y).",
+    choices: ["−24y + 42y²", "−24y + 42y", "−24y − 42y²", "24y + 42y²"],
+    answer: 0,
+    why: "6y × (−4) = −24y et 6y × 7y = 42y², car y × y = y².",
+    recent: true
+  },
+  {
+    q: "Développe −3z(9 − 3z).",
+    choices: ["−27z − 9z²", "−27z + 9z", "27z − 9z²", "−27z + 9z²"],
+    answer: 3,
+    why: "−3z × 9 = −27z et −3z × (−3z) = +9z², car −3 × (−3) = +9 et z × z = z².",
+    recent: true
+  },
+  {
+    q: "Développe −17(−2a − 0,5b).",
+    choices: ["−34a − 8,5b", "34a + 8,5b", "34a − 8,5b", "−34a + 8,5b"],
+    answer: 1,
+    why: "−17 × (−2a) = +34a et −17 × (−0,5b) = +8,5b : à chaque fois, moins par moins donne plus.",
+    recent: true
+  },
+  {
+    q: "Développe t(t + 1).",
+    choices: ["2t + 1", "t² + 1", "t² + t", "2t + t"],
+    answer: 2,
+    why: "t × t = t² et t × 1 = t. Sur la fiche : t² + 1t, qu’on écrit t² + t.",
+    recent: true
+  },
+  {
+    q: "D’après la fiche méthode, que sous-entend la consigne « développer » ?",
+    choices: ["Qu’il faut aussi réduire le résultat", "Qu’il faut garder les parenthèses", "Qu’il faut remplacer les lettres par des nombres", "Qu’il faut s’arrêter au premier calcul"],
+    answer: 0,
+    why: "Remarque de la fiche : dans la consigne « développer », il est implicite que le résultat doit aussi être réduit.",
+    recent: true
+  },
+  {
+    q: "Soustraire un nombre est équivalent à…",
+    choices: ["ajouter son inverse", "multiplier par son opposé", "soustraire son opposé", "ajouter son opposé"],
+    answer: 3,
+    why: "Rappel de la fiche : x − y = x + (opposé de y).",
+    recent: true
+  },
+  {
+    q: "+(−5x² − 7p + 17) = ?",
+    choices: ["5x² + 7p − 17", "−5x² − 7p + 17", "5x² − 7p + 17", "−5x² + 7p − 17"],
+    answer: 1,
+    why: "+(E) = E : un + devant une parenthèse ne change aucun signe. Le − devant 5x² reste.",
+    recent: true
+  },
+  {
+    q: "−(−5x² − 7p + 17) = ?",
+    choices: ["5x² + 7p − 17", "5x² − 7p + 17", "−5x² − 7p − 17", "5x² + 7p + 17"],
+    answer: 0,
+    why: "−(E) est l’opposé de E : chaque terme change de signe, les trois.",
+    recent: true
+  },
+  {
+    q: "Développe et réduis (−5b + 3) − (b² + 6b − 2,1).",
+    choices: ["−b² + b + 0,9", "−b² − 11b + 0,9", "−b² − 11b + 5,1", "b² − 11b + 5,1"],
+    answer: 2,
+    why: "On ajoute l’opposé : −5b + 3 − b² − 6b + 2,1. Puis on réduit : −5b − 6b = −11b et 3 + 2,1 = 5,1.",
     recent: true
   }
 ];
@@ -636,35 +745,72 @@ QUIZ.extra = [
     q: "(−3)² et −3² valent respectivement…",
     choices: ["9 et 9", "−9 et −9", "−9 et 9", "9 et −9"],
     answer: 3,
-    why: "Avec parenthèses, (−3) × (−3) = 9. Sans parenthèses, l’exposant ne porte que sur 3 : −(3 × 3) = −9.",
-    recent: true
+    why: "Avec parenthèses, (−3) × (−3) = 9. Sans parenthèses, l’exposant ne porte que sur 3 : −(3 × 3) = −9."
   },
   {
     q: "Une puissance d’un nombre négatif est négative quand l’exposant est…",
     choices: ["pair", "négatif", "impair", "nul"],
     answer: 2,
-    why: "Les signes moins vont par paires : il en reste un seul si l’exposant est impair, comme (−3)³ = −27.",
-    recent: true
+    why: "Les signes moins vont par paires : il en reste un seul si l’exposant est impair, comme (−3)³ = −27."
   },
   {
     q: "2¹⁰ = ?",
     choices: ["1 000", "20", "512", "1 024"],
     answer: 3,
-    why: "2¹⁰ = 1 024, juste un peu plus que 1 000. 512 = 2⁹.",
-    recent: true
+    why: "2¹⁰ = 1 024, juste un peu plus que 1 000. 512 = 2⁹."
   },
   {
     q: "Pourquoi dit-on parfois que 1 Ko vaut 1 024 octets ?",
     choices: ["Parce que 2¹⁰ = 1 024, proche de 1 000", "Parce que 10³ = 1 024", "Parce qu’un octet contient 1 024 bits, et non 8", "Parce que les disques durs sont vendus en octets"],
     answer: 0,
-    why: "Les ordinateurs comptent en puissances de 2, et 2¹⁰ = 1 024 ≈ 1 000. Officiellement, 1 024 octets, c’est un kibioctet.",
-    recent: true
+    why: "Les ordinateurs comptent en puissances de 2, et 2¹⁰ = 1 024 ≈ 1 000. Officiellement, 1 024 octets, c’est un kibioctet."
   },
   {
     q: "Quel est l’ordre de grandeur de la distance Terre-Soleil, 1,49 × 10⁸ km ?",
     choices: ["10⁶ km", "10⁸ km", "10¹⁰ km", "10⁹ km"],
     answer: 1,
-    why: "Comme 1,49 est proche de 1, l’ordre de grandeur est donné par la puissance de dix de l’écriture scientifique : 10⁸ km.",
+    why: "Comme 1,49 est proche de 1, l’ordre de grandeur est donné par la puissance de dix de l’écriture scientifique : 10⁸ km."
+  },
+  {
+    q: "Développe et réduis (x + 3)(x + 5).",
+    choices: ["x² + 15", "x² + 8x + 15", "x² + 8x + 8", "2x + 8"],
+    answer: 1,
+    why: "Quatre produits : x² + 5x + 3x + 15, puis on réduit : x² + 8x + 15.",
+    recent: true
+  },
+  {
+    q: "Développe et réduis (2x − 3)(x + 4).",
+    choices: ["2x² + 5x − 12", "2x² − 12", "2x² + 11x − 12", "2x² + 5x + 12"],
+    answer: 0,
+    why: "2x² + 8x − 3x − 12 = 2x² + 5x − 12. Attention : −3 × 4 = −12.",
+    recent: true
+  },
+  {
+    q: "Quand on développe (a + b)(c + d), combien de produits obtient-on avant de réduire ?",
+    choices: ["2", "3", "4", "8"],
+    answer: 2,
+    why: "Chaque terme de la première parenthèse multiplie chaque terme de la seconde : ac + ad + bc + bd.",
+    recent: true
+  },
+  {
+    q: "Développe et réduis 3 − 2(x + 5).",
+    choices: ["x + 5", "−2x + 13", "−2x − 2", "−2x − 7"],
+    answer: 3,
+    why: "La multiplication est prioritaire : on distribue −2, ce qui donne 3 − 2x − 10 = −2x − 7. On ne calcule pas 3 − 2 d’abord.",
+    recent: true
+  },
+  {
+    q: "Pour vérifier 6y(−4 + 7y) = −24y + 42y², on remplace y par 2. Que trouve-t-on des deux côtés ?",
+    choices: ["18", "72", "120", "240"],
+    answer: 2,
+    why: "12 × (−4 + 14) = 12 × 10 = 120, et −48 + 168 = 120.",
+    recent: true
+  },
+  {
+    q: "On teste une seule valeur : l’expression de départ et le développement donnent le même résultat. Que peut-on en conclure ?",
+    choices: ["Les deux expressions sont forcément équivalentes", "C’est bon signe, mais ce n’est pas une preuve", "Le développement contient forcément une erreur", "Il faut refaire le test avec la même valeur"],
+    answer: 1,
+    why: "Une seule valeur ne prouve rien : x² et 2x valent tous les deux 4 pour x = 2, sans être équivalentes. En revanche, deux résultats différents prouvent une erreur.",
     recent: true
   }
 ];

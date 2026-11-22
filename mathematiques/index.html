@@ -8,15 +8,16 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,680&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../cahier.css?v=25" />
+  <link rel="stylesheet" href="../cahier.css?v=26" />
 </head>
 <body data-vue="complet" data-matiere="mathematiques">
   <div class="wrap">
     <header class="top">
       <p class="kicker">Mathématiques · 3e · Mme Durand</p>
-      <h1>Fractions, racines carrées, Pythagore, fonctions, puissances</h1>
+      <h1>Fractions, racines carrées, Pythagore, fonctions, puissances, calcul littéral</h1>
       <p class="lede">
-        Le début de l’année en deux cahiers : le cahier de leçons (fractions, racines carrées, théorème de Pythagore, unités, fiches de mémorisation, puissances d’un nombre relatif et puissances de dix)
+        Le début de l’année en deux cahiers : le cahier de leçons (fractions, racines carrées, théorème de Pythagore, unités, fiches de mémorisation, puissances d’un nombre relatif et puissances de dix,
+        puis le calcul littéral : expressions équivalentes et fiche méthode « Développer », 3 pages numérisées le 22 novembre)
         et le cahier d’exercices (questions du jour, droite numérique, notion de fonction, problèmes, calcul littéral).
         La lecture complète suit les pages. La synthèse garde ce qu’il faut savoir. L’extra va plus loin, dans les mêmes notions.
       </p>
@@ -76,7 +77,7 @@
         </article>
       </section>
       <section>
-        <article class="card" data-recent>
+        <article class="card">
           <h2>Puissances : l’essentiel</h2>
           <ul class="bullets">
             <li>Définition : pour n entier positif, a<sup>n</sup> = a × a × … × a (n facteurs). On passe d’un exposant au suivant en multipliant par a ; on revient en arrière en divisant par a.</li>
@@ -86,6 +87,20 @@
             <li>Puissances de dix : 10<sup>n</sup> s’écrit 1 suivi de n zéros (10<sup>4</sup> = 10 000) ; 10<sup>−n</sup> a le chiffre 1 au n-ième rang après la virgule (10<sup>−4</sup> = 0,0001).</li>
             <li>Préfixes : kilo 10³, méga 10<sup>6</sup>, giga 10<sup>9</sup>, téra 10<sup>12</sup> ; milli 10<sup>−3</sup>, micro 10<sup>−6</sup>, nano 10<sup>−9</sup>. 1 Go = 10<sup>9</sup> octets ; 1 ng = 10<sup>−9</sup> g.</li>
             <li>Écriture scientifique : a × 10<sup>k</sup>, avec 1 ≤ a &lt; 10 et k entier relatif. 149 597 870 km ≈ 1,49 × 10<sup>8</sup> km ; 0,000 000 000 126 m = 1,26 × 10<sup>−10</sup> m.</li>
+          </ul>
+        </article>
+      </section>
+      <section>
+        <article class="card" data-recent>
+          <h2>Calcul littéral : l’essentiel</h2>
+          <ul class="bullets">
+            <li>Une expression littérale est un calcul dans lequel certains nombres sont écrits à l’aide de lettres. Une variable peut être remplacée par différentes valeurs ; une constante exprime une valeur particulière. Dans 2 × R × π, R est une variable et π une constante.</li>
+            <li>Deux expressions sont équivalentes lorsqu’elles donnent le même résultat pour toutes les valeurs des variables. Exemples : x + x + x = 3x ; pour la bordure du carré, n × 4 − 4, n × 2 + (n − 2) × 2 et n² − (n − 2)².</li>
+            <li>Développer, c’est trouver un calcul équivalent écrit comme une somme sans parenthèses. Distributivité simple : k(a + b) = k × a + k × b. Exemples : 5(−a + 3b − 1,2) = −5a + 15b − 6 ; −3z(9 − 3z) = −27z + 9z².</li>
+            <li>Attention aux signes : chaque terme de la parenthèse est multiplié avec son signe. −17(−2a − 0,5b) = 34a + 8,5b.</li>
+            <li>+(E) = E : on supprime les parenthèses sans rien changer. −(E) = opposé de (E) : −(−5x² − 7p + 17) = 5x² + 7p − 17.</li>
+            <li>Soustraire, c’est ajouter l’opposé : (−5b + 3) − (b² + 6b − 2,1) = −5b + 3 − b² − 6b + 2,1 = −b² − 11b + 5,1.</li>
+            <li>Dans la consigne « développer », il est implicite que le résultat doit aussi être réduit.</li>
           </ul>
         </article>
       </section>
@@ -324,7 +339,7 @@
           </ul>
         </article>
 
-        <article class="card" data-recent>
+        <article class="card">
           <span class="tag">Cahier de leçons · fiche Puissances · page 1</span>
           <h2>Puissances d’un nombre relatif : a<sup>n</sup></h2>
           <h3>Définition</h3>
@@ -349,7 +364,7 @@
           </figure>
         </article>
 
-        <article class="card" data-recent>
+        <article class="card">
           <span class="tag">Cahier de leçons · fiche Puissances · page 1</span>
           <h2>Manipuler les puissances</h2>
           <p>Les trois propriétés encadrées sur la fiche, valables pour a ≠ 0 et des exposants entiers relatifs :</p>
@@ -370,7 +385,7 @@
           <p>Chaque personne répète la rumeur à 2 autres personnes. Les nouveaux informés sont 2<sup>1</sup> = 2, puis 2² = 4, 2³ = 8, 2<sup>4</sup> = 16, 2<sup>5</sup> = 32 : le nombre double à chaque étape, c’est une puissance de 2.</p>
         </article>
 
-        <article class="card" data-recent>
+        <article class="card">
           <span class="tag">Cahier de leçons · fiche Puissances · page 2</span>
           <h2>Puissances de dix, préfixes et écriture scientifique</h2>
           <h3>Cas particulier : les puissances de dix</h3>
@@ -418,6 +433,84 @@
             <img src="../drive/files/1BaDIlzFVppsWoThIZvhqIEHEz5NHGW4v/pages/page-2.png" alt="Fiche Puissances de dix : positives, négatives, préfixes, octet, écriture scientifique" />
             <figcaption>Fiche « Cas particulier : les puissances de dix », version élève, page 2.</figcaption>
           </figure>
+        </article>
+
+        <article class="card" data-recent>
+          <span class="tag">Cahier de leçons · page 12</span>
+          <h2>Les calculs littéraux : modéliser une situation</h2>
+          <h3>1) Rappels, généralités</h3>
+          <ul class="bullets">
+            <li>Une expression littérale est <strong>un calcul</strong> dans lequel certains nombres sont écrits à l’aide de lettres.</li>
+            <li>Certaines lettres sont <strong>des variables</strong> : on peut les remplacer par différentes valeurs.</li>
+            <li>Certaines lettres expriment une valeur particulière : ce sont des <strong>constantes</strong>.</li>
+          </ul>
+          <p>Les exemples du cahier :</p>
+          <ul class="bullets">
+            <li>Aire d’un carré = C × C = C² : la lettre C est une variable.</li>
+            <li>Périmètre d’un cercle = 2 × R × π : R est une variable, π est une constante.</li>
+            <li>Aire d’un disque = R² × π.</li>
+          </ul>
+          <h3>2) Expressions équivalentes</h3>
+          <p>Définition : deux expressions sont <strong>équivalentes</strong> lorsque l’on est sûr qu’elles donnent le même résultat, pour toutes les valeurs de la (ou des) variable(s).</p>
+          <ul class="bullets">
+            <li>Premier exemple : x + x + x = 3x.</li>
+            <li>Avec les carrés bordés (document collé dans le cahier) : dans l’activité, on a vu que le nombre de carreaux sur la bordure d’un carré de n carreaux de côté peut s’exprimer de plusieurs façons. Les expressions suivantes sont équivalentes : n × 4 − 4 ; n × 2 + (n − 2) × 2 ; n² − (n − 2)².</li>
+          </ul>
+          <p class="note">Une quatrième ligne est restée en pointillés dans le cahier : à toi de chercher une autre façon de compter la bordure. Les questions du jour « Vers le calcul littéral », plus bas dans le cahier d’exercices, préparaient cette leçon.</p>
+          <figure class="figure">
+            <img src="../drive/files/1CoXQEguGeEy5GoBbDVWnujojRx8BysRY/pages/page-2.png" alt="Leçon Les calculs littéraux : expression littérale, variables, constantes, expressions équivalentes et carré bordé de n carreaux" />
+            <figcaption>La leçon « Les calculs littéraux », avec le carré bordé.</figcaption>
+          </figure>
+        </article>
+
+        <article class="card" data-recent>
+          <span class="tag">Cahier de leçons · page 13 · fiche méthode</span>
+          <h2>Fiche méthode : développer avec la distributivité simple</h2>
+          <p><strong>Développer</strong>, c’est trouver un calcul équivalent à une expression, écrit comme une somme sans parenthèses (la phrase que tu as complétée en haut de la fiche).</p>
+          <p>Je reconnais un produit <strong>E × F</strong>, avec E = k et F = (a + b). Rappel, la distributivité simple : <strong>k(a + b) = k × a + k × b</strong>. De gauche à droite, on développe. La fiche le dit avec humour : « Pour une fois, c’est le facteur qu’on distribue ! »</p>
+          <h3>Les exemples de la fiche et leurs tableaux</h3>
+          <p>Chaque exemple a son petit tableau de multiplication : en haut, les termes de la parenthèse avec leur signe ; à gauche, le facteur ; dans les cases jaunes, les produits.</p>
+          <ul class="bullets">
+            <li>8(0,25 + a) = 2 + 8a (exemple déjà imprimé) : 8 × 0,25 = 2 et 8 × a = 8a.</li>
+            <li>5(−a + 3b − 1,2) = −5a + 15b − 6 : 5 × (−a) = −5a ; 5 × 3b = 15b ; 5 × (−1,2) = −6.</li>
+          </ul>
+          <p><strong>Attention aux signes !</strong></p>
+          <ul class="bullets">
+            <li>6y(−4 + 7y) = −24y + 42y² : 6y × (−4) = −24y ; 6y × 7y = 42y².</li>
+            <li>−3z(9 − 3z) = −27z + 9z² : −3z × 9 = −27z ; −3z × (−3z) = +9z².</li>
+            <li>t(t + 1) = t² + 1t, c’est-à-dire t² + t : t × t = t² ; t × 1 = t.</li>
+            <li>−17(−2a − 0,5b) = 34a + 8,5b : −17 × (−2a) = +34a ; −17 × (−0,5b) = +8,5b.</li>
+          </ul>
+          <p>Remarque de la fiche : dans la consigne « développer », il est implicite que le résultat doit aussi être réduit.</p>
+          <p class="note">Les cinq développements que tu as complétés sont justes, signes compris.</p>
+          <figure class="figure">
+            <img src="../drive/files/1CoXQEguGeEy5GoBbDVWnujojRx8BysRY/pages/page-3.png" alt="Fiche méthode Développer : distributivité simple, tableaux de multiplication, +(E) et −(E), exemple d’application" />
+            <figcaption>Fiche méthode « Développer », support élève complété.</figcaption>
+          </figure>
+        </article>
+
+        <article class="card" data-recent>
+          <span class="tag">Cahier de leçons · page 13 · fiche méthode</span>
+          <h2>Fiche méthode : je reconnais +(E) ou −(E)</h2>
+          <h3>Deux rappels</h3>
+          <ul class="bullets">
+            <li>Deux nombres sont <strong>opposés</strong> si leur somme est égale à zéro : a + (opposé de a) = a + (−a) = 0.</li>
+            <li>Soustraire un nombre est équivalent à ajouter l’opposé de ce nombre : x − y = x + (opposé de y).</li>
+          </ul>
+          <h3>Supprimer les parenthèses</h3>
+          <ul class="bullets">
+            <li><strong>+(E) = E</strong>. Exemple de la fiche : +(−5x² − 7p + 17). Après le signe =, on lit « 5x² − 7p + 17 ».</li>
+            <li><strong>−(E) = opposé de (E)</strong>. Exemple de la fiche : −(−5x² − 7p + 17) = +5x² + 7p − 17. Les trois signes, repassés en rouge, ont changé.</li>
+          </ul>
+          <h3>Exemple d’application</h3>
+          <p>(−5b + 3) − (b² + 6b − 2,1)</p>
+          <ul class="bullets">
+            <li>= (−5b + 3) + (opposé de (b² + 6b − 2,1)) : soustraire, c’est ajouter l’opposé ;</li>
+            <li>= (−5b + 3) + (−b² − 6b + 2,1) : on écrit cet opposé ;</li>
+            <li>= −5b + 3 − b² − 6b + 2,1 : il n’y a plus de parenthèses (la fiche note « développement direct possible » : on peut écrire cette ligne tout de suite) ;</li>
+            <li>= −b² − 11b + 5,1 : c’est la réduction, encadrée en rouge.</li>
+          </ul>
+          <p class="note">Ton calcul est juste : −5b − 6b = −11b et 3 + 2,1 = 5,1.</p>
         </article>
       </section>
 
@@ -634,9 +727,24 @@
             <li>On note aussi une fonction f : x ↦ 4x + 5, qui se lit « f est la fonction qui à x associe 4x + 5 ».</li>
             <li>Un nombre a une seule image, mais une image peut avoir plusieurs antécédents, comme 9 avec la fonction g du cahier.</li>
             <li>Dans une expression, on n’écrit pas le signe × devant une lettre ou une parenthèse : 4 × x s’écrit 4x, 2 × (3x + 6) s’écrit 2(3x + 6).</li>
-            <li>Distributivité : k(a + b) = ka + kb. Exemple : 2(3x + 6) = 6x + 12.</li>
+            <li>Distributivité, celle de ta fiche méthode, appliquée à la fonction du cahier : 2(3x + 6) = 6x + 12.</li>
             <li>Réduire une somme : on ne regroupe que les termes de même nature. 7a + 2a = 9a ; a² + 4a² = 5a² ; mais a² + a ne se réduit pas.</li>
             <li>Produit : a × a = a², et 2a × 4a = 8a².</li>
+          </ul>
+        </article>
+
+        <article class="card" data-recent>
+          <span class="tag">Extra · calcul littéral</span>
+          <h2>Développer plus loin : double distributivité, signes, vérification</h2>
+          <ul class="bullets">
+            <li>Double distributivité : (a + b)(c + d) = ac + ad + bc + bd. Chaque terme de la première parenthèse multiplie chaque terme de la seconde, ce qui fait quatre produits. Avec le tableau de la fiche, il suffit d’ajouter une ligne : deux lignes, deux colonnes, quatre cases à remplir.</li>
+            <li>Exemple : (x + 3)(x + 5) = x² + 5x + 3x + 15 = x² + 8x + 15. Avec des signes : (2x − 3)(x + 4) = 2x² + 8x − 3x − 12 = 2x² + 5x − 12.</li>
+            <li>Pourquoi les trois expressions de la bordure comptent la même chose : n × 4 − 4, ce sont quatre côtés de n carreaux, moins les quatre coins comptés deux fois ; n × 2 + (n − 2) × 2, ce sont deux côtés entiers et deux côtés sans leurs coins ; n² − (n − 2)², c’est le grand carré moins le carré blanc du milieu.</li>
+            <li>On peut aussi le prouver par le calcul. D’abord n × 2 + (n − 2) × 2 = 2n + 2n − 4 = 4n − 4. Ensuite (n − 2)² = (n − 2)(n − 2) = n² − 2n − 2n + 4 = n² − 4n + 4, donc n² − (n − 2)² = n² − n² + 4n − 4 = 4n − 4. Les trois expressions se réduisent à la même.</li>
+            <li>Piège du signe − devant une parenthèse : −(x − 4) = −x + 4, et non −x − 4. Prendre l’opposé change le signe de tous les termes, pas seulement du premier.</li>
+            <li>Piège des priorités : dans 3 − 2(x + 5), on ne calcule pas 3 − 2 d’abord, car la multiplication est prioritaire. On distribue −2 : 3 − 2x − 10 = −2x − 7.</li>
+            <li>Vérifier un développement en testant une valeur : on remplace la lettre par un nombre simple, par exemple 2, dans l’expression de départ puis dans le résultat. Pour 6y(−4 + 7y) = −24y + 42y² avec y = 2 : d’un côté 12 × (−4 + 14) = 12 × 10 = 120, de l’autre −48 + 168 = 120.</li>
+            <li>Si les deux résultats sont différents, il y a forcément une erreur. S’ils sont égaux, c’est bon signe, mais ce n’est pas une preuve : x² et 2x valent tous les deux 4 pour x = 2 sans être équivalentes (pour x = 3, on trouve 9 et 6). Évite de tester avec 0 ou 1, qui cachent beaucoup d’erreurs.</li>
           </ul>
         </article>
 
@@ -656,7 +764,7 @@
           </ul>
         </article>
 
-        <article class="card" data-recent>
+        <article class="card">
           <span class="tag">Extra · puissances</span>
           <h2>Pièges et repères sur les puissances</h2>
           <ul class="bullets">
@@ -683,11 +791,12 @@
     </section>
 
     <footer>
-      Sources : deux PDF du 4 octobre, des pages du cahier de leçons (fractions, racines carrées, Pythagore, unités, fiches de mémorisation) et du cahier d’exercices (questions du jour, nombres, fonctions, problèmes, calcul littéral), puis la fiche Puissances numérisée le 19 octobre, 2 pages.
+      Sources : deux PDF du 4 octobre, des pages du cahier de leçons (fractions, racines carrées, Pythagore, unités, fiches de mémorisation) et du cahier d’exercices (questions du jour, nombres, fonctions, problèmes, calcul littéral), puis la fiche Puissances numérisée le 19 octobre, 2 pages,
+      et la leçon « Les calculs littéraux » avec sa fiche méthode « Développer », 3 pages numérisées le 22 novembre (la fiche y est photographiée deux fois).
       L’orthographe est corrigée. Les erreurs relevées sont signalées, et les exercices non faits restent indiqués comme tels.
     </footer>
   </div>
 
-  <script src="../cahier.js?v=25"></script>
+  <script src="../cahier.js?v=26"></script>
 </body>
 </html>

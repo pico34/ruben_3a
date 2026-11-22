@@ -1,7 +1,7 @@
 {
   "folderName": "ruben_college_3a",
   "folderUrl": "https://drive.google.com/drive/folders/1Hf0Bhup5K98DuPfMqAYCZ0nri-MregCO?usp=sharing",
-  "syncedAt": "2026-11-08T11:30+01:00",
+  "syncedAt": "2026-11-22T15:47+01:00",
   "files": [
     {
       "id": "1_40MBlcMEt7XO-RCcXIgd5kcU0hRbcX1",
@@ -163,6 +163,55 @@
       "pages": 5,
       "status": "intégré",
       "fiche": "Français — projet n° 2 Théâtre et Antiquité : QCM Œdipe (Arte), HDA Ingres"
+    },
+    {
+      "id": "11zrtxodUIkVZ4P8-rmhO7j5KLcCWIikb",
+      "name": "numérisé_20261122-1503.pdf",
+      "pages": 3,
+      "status": "intégré",
+      "fiche": "Physique-chimie — Partie II, chapitre 4 : l’énergie cinétique et l’énergie potentielle (2 pages de cours + intercalaire, 22 novembre)"
+    },
+    {
+      "id": "1CoXQEguGeEy5GoBbDVWnujojRx8BysRY",
+      "name": "numérisé_20261122-1504.pdf",
+      "pages": 3,
+      "status": "intégré",
+      "fiche": "Mathématiques — calcul littéral : leçon « Les calculs littéraux » (p. 12) et fiche méthode « Développer » (p. 13), 3 pages du 22 novembre"
+    },
+    {
+      "id": "1IxYJU3qvhsANfXjQ7H3utXldhNS4O-M5",
+      "name": "numérisé_20261122-1506.pdf",
+      "pages": 8,
+      "status": "intégré",
+      "fiche": "SVT — chapitre 2, suite : microbiote, moyens de contamination, peau et muqueuse (8 pages, 22 novembre)"
+    },
+    {
+      "id": "1XfuxpL4yJl34lEgZFx3ouk0TLFBJujD4",
+      "name": "numérisé_20261122-1507.pdf",
+      "pages": 5,
+      "status": "intégré",
+      "fiche": "Technologie — séquence 1, La démarche de projet : fiche Gaston, notes sur les inventions, fiche des six étapes, exercice de la voiture (5 pages, 22 novembre)"
+    },
+    {
+      "id": "1hF-UAkuaFwb8EdaGze699BWiWWXVQK5_",
+      "name": "numérisé_20261122-1508.pdf",
+      "pages": 2,
+      "status": "intégré",
+      "fiche": "Géographie — 2 pages : chapitre I, schéma de l’agglomération et croquis de Prades-le-Lez (1960-2025)"
+    },
+    {
+      "id": "1J-piXoiFod2Zu-nlw-IwJuY9j6SBlPMA",
+      "name": "numérisé_20261122-1508.pdf",
+      "pages": 5,
+      "status": "intégré",
+      "fiche": "Histoire — 5 pages du 22 novembre : méthodologie, suite de l’Allemagne nazie (dictature, idéologie, marche à la guerre), fiches du développement construit"
+    },
+    {
+      "id": "1lE59KR0sQQa7qXFn4S70RbO-uuo5v2AM",
+      "name": "numérisé_20261122-1509.pdf",
+      "pages": 10,
+      "status": "intégré",
+      "fiche": "Français — projet n° 2, activités 3 à 6 : subordonnée relative, Œdipe roi (Œdipe et Tirésias), lexique de la colère, liens logiques, pronom relatif composé (10 pages, 22 novembre)"
     }
   ]
 }

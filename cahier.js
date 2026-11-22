@@ -1,10 +1,12 @@
 (() => {
   const MATIERES = [
-    { slug: "histoire-geographie", nom: "Histoire-géo" },
+    { slug: "histoire-geographie", nom: "Histoire" },
+    { slug: "geographie", nom: "Géographie", court: "Géo" },
     { slug: "francais", nom: "Français" },
     { slug: "mathematiques", nom: "Maths" },
     { slug: "physique-chimie", nom: "Physique-chimie" },
     { slug: "svt", nom: "SVT" },
+    { slug: "technologie", nom: "Technologie", court: "Techno" },
     { slug: "anglais", nom: "Anglais" },
   ];
   window.MATIERES = MATIERES;
@@ -27,7 +29,7 @@
   if (page === "accueil") accueil.setAttribute("aria-current", "page");
   const puces = el("div", { class: "barre-puces" });
   MATIERES.forEach((m) => {
-    const lien = el("a", { class: "puce", href: base + m.slug + "/" }, m.nom);
+    const lien = el("a", { class: "puce", href: base + m.slug + "/" }, m.court || m.nom);
     if (m.slug === slug) lien.setAttribute("aria-current", "page");
     puces.appendChild(lien);
   });

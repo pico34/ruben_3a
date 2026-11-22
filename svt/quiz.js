@@ -330,6 +330,160 @@ QUIZ.cahier = [
     answer: 1,
     why: "Dans l × E ÷ L, les mm de l et de L se compensent : il reste l’unité de E. Une bactérie de 4,28 mm serait visible à l’œil nu, impossible.",
     recent: true
+  },
+  {
+    q: "D’après la leçon, que font les bactéries qui vivent dans notre intestin ?",
+    choices: ["Elles provoquent la plupart des maladies de l’intestin", "Elles aident à la digestion et nous protègent", "Elles fabriquent le mucus qui lubrifie les muqueuses", "Elles se multiplient à l’intérieur de nos cellules"],
+    answer: 1,
+    why: "Elles sont essentielles au bon fonctionnement de l’organisme : elles aident à la digestion et protègent contre les bactéries potentiellement pathogènes de l’alimentation.",
+    recent: true
+  },
+  {
+    q: "Comment appelle-t-on les micro-organismes qui provoquent des maladies ?",
+    choices: ["Ubiquitaires", "Unicellulaires", "Pathogènes", "Inoffensifs"],
+    answer: 2,
+    why: "Ils sont dits pathogènes. La plupart des micro-organismes, eux, sont inoffensifs.",
+    recent: true
+  },
+  {
+    q: "D’après le cahier, quelle part des micro-organismes provoque des maladies ?",
+    choices: ["0,1 %", "10 %", "50 %", "99,9 %"],
+    answer: 0,
+    why: "Certains (0,1 %) provoquent des maladies, quelquefois mortelles. La plupart sont inoffensifs.",
+    recent: true
+  },
+  {
+    q: "Dans le cahier, quel est l’autre nom de la flore intestinale ?",
+    choices: ["Le microbiome", "La muqueuse digestive", "Le mucus", "Le microbiote"],
+    answer: 3,
+    why: "En rouge : flore intestinale = microbiote, les différentes populations de micro-organismes présentes naturellement dans l’intestin.",
+    recent: true
+  },
+  {
+    q: "Document « Quelle est la différence ? » : qu’est-ce qu’un microbiote ?",
+    choices: ["Un petit organisme vivant dans divers environnements", "Une communauté de micro-organismes vivant dans un environnement spécifique", "Une collection de matériel génétique provenant de tous les micro-organismes", "Une couche de cellules qui tapisse les cavités de l’organisme"],
+    answer: 1,
+    why: "Micro-organisme : un seul petit organisme. Microbiote : une communauté. Microbiome : le matériel génétique de cette communauté.",
+    recent: true
+  },
+  {
+    q: "Document « Quelle est la différence ? » : quel mot désigne une collection de matériel génétique ?",
+    choices: ["Micro-organisme", "Microbiote", "Microbiome", "Muqueuse"],
+    answer: 2,
+    why: "Le microbiome est la collection de matériel génétique provenant de tous les micro-organismes qui composent le microbiote.",
+    recent: true
+  },
+  {
+    q: "Les micro-organismes franchissent la peau ou la muqueuse. Comment la leçon appelle-t-elle ce moment ?",
+    choices: ["La transmission", "L’infection", "La contamination", "La multiplication"],
+    answer: 2,
+    why: "Franchir la peau ou la muqueuse, c’est la contamination. La transmission est le passage d’un individu à l’autre ; l’infection, la multiplication dans l’organisme.",
+    recent: true
+  },
+  {
+    q: "Qu’est-ce que la transmission, d’après la leçon ?",
+    choices: ["La multiplication des micro-organismes dans l’organisme", "Le franchissement de la peau ou d’une muqueuse", "La production de toxines par certaines bactéries", "Le passage des micro-organismes d’un individu à l’autre"],
+    answer: 3,
+    why: "Les micro-organismes se transmettent d’un individu à l’autre par le sang, l’air, l’eau, les objets ou lors des rapports sexuels.",
+    recent: true
+  },
+  {
+    q: "Après la contamination, les micro-organismes se multiplient dans l’organisme. Comment s’appelle cette étape ?",
+    choices: ["L’infection", "La transmission", "L’ubiquité", "La coagulation"],
+    answer: 0,
+    why: "Après contamination, les micro-organismes se multiplient dans l’organisme : c’est l’infection.",
+    recent: true
+  },
+  {
+    q: "Lequel de ces moyens de transmission n’est pas cité dans la leçon ?",
+    choices: ["Le sang", "L’eau", "Les objets", "Le froid"],
+    answer: 3,
+    why: "La leçon cite le sang, l’air, l’eau, les objets et les rapports sexuels. Le froid ne transmet pas de micro-organismes.",
+    recent: true
+  },
+  {
+    q: "D’après la leçon, où les virus se multiplient-ils ?",
+    choices: ["Dans le milieu intérieur, hors des cellules", "À l’intérieur de cellules hôtes", "À la surface de l’épiderme", "Dans le mucus des muqueuses"],
+    answer: 1,
+    why: "Les virus se multiplient à l’intérieur de cellules hôtes, alors que les bactéries se multiplient dans le milieu intérieur.",
+    recent: true
+  },
+  {
+    q: "D’après la leçon, où les bactéries se multiplient-elles après la contamination ?",
+    choices: ["Dans le milieu intérieur", "Uniquement dans des cellules hôtes", "Dans le milieu extérieur", "Dans l’épiderme, sans aller plus loin"],
+    answer: 0,
+    why: "Les bactéries, productrices ou non de toxines, se multiplient dans le milieu intérieur. Ce sont les virus qui ont besoin de cellules hôtes.",
+    recent: true
+  },
+  {
+    q: "Définition en rouge : de quoi la peau est-elle constituée ?",
+    choices: ["D’une partie profonde, l’épiderme, et d’une couche superficielle, le derme", "D’une partie profonde, le derme, et d’une couche superficielle, l’épiderme", "D’une couche de cellules lubrifiée par la sécrétion de mucus", "De cellules hôtes dans lesquelles les virus se multiplient"],
+    answer: 1,
+    why: "Peau : enveloppe extérieure du corps, avec une partie profonde, le derme, et une couche superficielle, l’épiderme.",
+    recent: true
+  },
+  {
+    q: "Définition en rouge : qu’est-ce qu’une muqueuse ?",
+    choices: ["L’enveloppe extérieure du corps des animaux vertébrés", "La partie profonde de la peau, située sous l’épiderme", "Une couche de cellules qui tapisse les cavités de l’organisme", "Une communauté de micro-organismes vivant naturellement dans l’intestin"],
+    answer: 2,
+    why: "Muqueuse : couche de cellules qui tapisse les cavités de l’organisme (tube digestif, fosses nasales, bronches…). La première réponse est la définition de la peau.",
+    recent: true
+  },
+  {
+    q: "D’après la définition du cahier, par quoi une muqueuse est-elle lubrifiée ?",
+    choices: ["Par la sécrétion de sueur", "Par la sécrétion de toxines", "Par la sécrétion d’acide lactique", "Par la sécrétion de mucus"],
+    answer: 3,
+    why: "La muqueuse est lubrifiée par la sécrétion de mucus.",
+    recent: true
+  },
+  {
+    q: "Tableau de l’activité : quel micro-organisme entre par la muqueuse respiratoire, porté par une gouttelette contaminée ?",
+    choices: ["La bactérie du tétanos", "Le virus de la grippe", "La bactérie salmonelle", "Le virus du sida (VIH)"],
+    answer: 1,
+    why: "Muqueuse respiratoire : virus de la grippe, gouttelette contaminée.",
+    recent: true
+  },
+  {
+    q: "Tableau de l’activité : comment la bactérie du tétanos entre-t-elle dans l’organisme ?",
+    choices: ["Par une blessure souillée, à travers la peau", "Par un aliment contaminé, à travers la muqueuse digestive", "Par une gouttelette contaminée, à travers la muqueuse respiratoire", "Par la salive contaminée, à travers la muqueuse buccale"],
+    answer: 0,
+    why: "Peau : bactérie du tétanos, blessure souillée. L’aliment contaminé, c’est la salmonelle ; la gouttelette, la grippe ; la salive, l’herpès.",
+    recent: true
+  },
+  {
+    q: "Tableau de l’activité : quel micro-organisme entre par la muqueuse génitale lors d’un rapport sexuel non protégé ?",
+    choices: ["La bactérie salmonelle", "La bactérie du tétanos", "Le virus du sida (VIH)", "Le virus de la grippe"],
+    answer: 2,
+    why: "Muqueuse génitale : virus du sida (VIH), rapport sexuel non protégé avec un partenaire contaminé.",
+    recent: true
+  },
+  {
+    q: "Activité, question 2 : une morsure, une coupure et une piqûre de moustique rompent la même barrière. Laquelle ?",
+    choices: ["La muqueuse buccale", "La muqueuse digestive", "La muqueuse respiratoire", "La peau"],
+    answer: 3,
+    why: "Dans les trois cas, la barrière rompue est la peau.",
+    recent: true
+  },
+  {
+    q: "Activité, question 3 : comment certains virus, comme celui de la rougeole, entrent-ils sans lésion de la barrière ?",
+    choices: ["Ils attendent une coupure ou une piqûre d’insecte pour pouvoir traverser la peau", "Ils se multiplient dans le mucus jusqu’à boucher la muqueuse", "Ils pénètrent dans les cellules d’une muqueuse et traversent la barrière", "Ils sont transportés par les bactéries du microbiote intestinal"],
+    answer: 2,
+    why: "Certains virus possèdent des propriétés particulières : ils pénètrent dans les cellules d’une muqueuse, traversent la barrière et passent dans le milieu intérieur.",
+    recent: true
+  },
+  {
+    q: "Activité, question 1 : comment est faite une muqueuse, de l’extérieur vers l’intérieur de l’organisme ?",
+    choices: ["Des couches de cellules jointives, puis une région très vascularisée", "Une région très vascularisée, puis des couches de cellules jointives", "Un épiderme superficiel, puis un derme profond", "Une couche de mucus, puis une couche de toxines"],
+    answer: 0,
+    why: "Réponse du cahier : 2 couches, les couches de cellules jointives, puis la région de la muqueuse très vascularisée.",
+    recent: true
+  },
+  {
+    q: "Dans le schéma-bilan de l’activité, quel est l’ordre des trois étapes, du milieu extérieur vers le milieu intérieur ?",
+    choices: ["Infection → contamination → transmission", "Contamination → transmission → infection", "Transmission → infection → contamination", "Transmission → contamination → infection"],
+    answer: 3,
+    why: "Le microbe passe d’un individu à l’autre (transmission), franchit la peau ou une muqueuse (contamination), puis se multiplie (infection).",
+    recent: true
   }
 ];
 
@@ -447,6 +601,48 @@ QUIZ.extra = [
     choices: ["Parce qu’ils sont transparents", "Ils sont trop petits : il faut un microscope électronique", "Parce qu’ils ne vivent que dans les cellules humaines", "Ils bougent trop vite pour être photographiés nettement au microscope"],
     answer: 1,
     why: "Un microscope optique ne descend pas sous 0,2 µm environ ; un virus mesure 20 à 300 nm.",
+    recent: true
+  },
+  {
+    q: "Pourquoi un antibiotique ne soigne-t-il pas la grippe ?",
+    choices: ["Il n’agit que sur les bactéries, pas sur les virus", "Il n’agit que sur les virus, pas sur les bactéries", "Il est détruit par l’acidité de l’estomac", "Il ne traverse pas la muqueuse respiratoire"],
+    answer: 0,
+    why: "La grippe est due à un virus, et les antibiotiques n’agissent que sur les bactéries.",
+    recent: true
+  },
+  {
+    q: "Quel micro-organisme provoque le paludisme ?",
+    choices: ["Un virus présent dans la salive", "Une bactérie du sol, productrice de toxine", "Un protozoaire injecté par un moustique", "Un champignon microscopique de la peau"],
+    answer: 2,
+    why: "Le Plasmodium est un protozoaire. Le moustique anophèle, qui le transporte d’un individu à l’autre, est un vecteur.",
+    recent: true
+  },
+  {
+    q: "Qu’est-ce que la période d’incubation ?",
+    choices: ["Le temps pendant lequel un vaccin protège contre une maladie", "La durée de vie d’un virus à l’air libre", "Le temps que met le lait à coaguler en yaourt", "Le délai entre la contamination et les premiers signes"],
+    answer: 3,
+    why: "C’est le temps que les microbes se multiplient : 1 à 4 jours pour la grippe, une dizaine de jours pour la rougeole.",
+    recent: true
+  },
+  {
+    q: "Que deviennent la plupart des microbes avalés, une fois dans l’estomac ?",
+    choices: ["Ils rejoignent directement le microbiote de l’intestin", "Ils sont détruits par l’acidité de l’estomac", "Ils traversent aussitôt la muqueuse digestive", "Ils se transforment en spores très résistantes"],
+    answer: 1,
+    why: "L’estomac est très acide (pH proche de 2) : c’est une défense chimique de la barrière digestive.",
+    recent: true
+  },
+  {
+    q: "Pourquoi la bactérie du tétanos est-elle dangereuse ?",
+    choices: ["Elle se multiplie à l’intérieur des cellules hôtes", "Elle détruit toutes les bactéries du microbiote", "Elle se transmet très vite d’une personne à l’autre", "Elle produit une toxine qui agit sur les nerfs"],
+    answer: 3,
+    why: "Sa toxine dérègle la commande nerveuse des muscles, qui restent contractés. Elle ne se transmet pas d’une personne à l’autre.",
+    recent: true
+  },
+  {
+    q: "Contre quelle maladie Louis Pasteur a-t-il mis au point un vaccin en 1885 ?",
+    choices: ["Le tétanos", "La rage", "La grippe", "Le paludisme"],
+    answer: 1,
+    why: "La rage, due à un virus transmis par la morsure d’un animal malade.",
     recent: true
   }
 ];

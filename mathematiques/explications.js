@@ -82,37 +82,67 @@ QUIZ.expliquer = [
   {
     q: "Que signifie un exposant négatif ? Explique avec 2⁻¹ et 5⁻².",
     reponse: "Un exposant négatif ne rend pas le nombre négatif : il indique un inverse. Pour a non nul, a⁻ⁿ = 1/aⁿ. Sur l’échelle de la fiche, chaque pas vers la gauche divise par a : après a⁰ = 1, on obtient 1/a, puis 1/a², puis 1/a³. Par exemple, 2⁻¹ = 1/2 = 0,5 et 5⁻² = 1/25 = 0,04. De même, 10⁻² = 0,01, et surtout pas −100.",
-    cles: ["inverse", "a⁻ⁿ = 1/aⁿ", "divise par a", "0,5", "0,04"],
-    recent: true
+    cles: ["inverse", "a⁻ⁿ = 1/aⁿ", "divise par a", "0,5", "0,04"]
   },
   {
     q: "Pourquoi a⁰ = 1 pour tout nombre a non nul ?",
     reponse: "Sur l’échelle des exposants, on passe d’une case à la suivante en multipliant par a vers la droite, et on revient en arrière en divisant par a vers la gauche. Partons de a¹ = a : un pas vers la gauche donne a : a = 1, donc a⁰ = 1. Cela marche quelle que soit la base, pourvu qu’elle ne soit pas nulle : 2035⁰ = 1, (−1)⁰ = 1, 2,7⁰ = 1. Et si on continue vers la gauche, on obtient les exposants négatifs.",
-    cles: ["divisant par a", "a : a = 1", "a⁰ = 1", "2035⁰ = 1"],
-    recent: true
+    cles: ["divisant par a", "a : a = 1", "a⁰ = 1", "2035⁰ = 1"]
   },
   {
     q: "Énonce les trois règles de calcul sur les puissances, avec un exemple pour chacune.",
     reponse: "Elles ne s’appliquent qu’avec la même base. Produit : on ajoute les exposants, aᵐ × aᵖ = aᵐ⁺ᵖ ; par exemple 7³ × 7² = 7⁵, car on compte cinq facteurs 7. Quotient : on soustrait les exposants, aʳ / aˢ = aʳ⁻ˢ ; par exemple 3⁵/3³ = 3², et 9³/9⁵ = 9⁻². Puissance de puissance : on multiplie les exposants, (aᵏ)ⁿ = aᵏˣⁿ ; par exemple (2³)² = 2⁶ = 64. Attention : dans un produit, 7³ × 7² n’est pas 7⁶.",
-    cles: ["même base", "ajoute les exposants", "soustrait les exposants", "multiplie les exposants", "7³ × 7² = 7⁵"],
-    recent: true
+    cles: ["même base", "ajoute les exposants", "soustrait les exposants", "multiplie les exposants", "7³ × 7² = 7⁵"]
   },
   {
     q: "Qu’est-ce que l’écriture scientifique d’un nombre, et comment la trouve-t-on ?",
     reponse: "C’est l’écriture a × 10ᵏ, avec 1 ≤ a < 10 et k un entier relatif : un seul chiffre non nul avant la virgule, puis une puissance de dix. Pour la trouver, on place la virgule juste après le premier chiffre non nul, puis on compte de combien de rangs on l’a déplacée. Pour 149 597 870 km, la virgule recule de 8 rangs : 1,49 × 10⁸ km. Pour 0,000 000 000 126 m, elle avance de 10 rangs : 1,26 × 10⁻¹⁰ m, exposant négatif.",
-    cles: ["a × 10ᵏ", "1 ≤ a < 10", "premier chiffre non nul", "rangs", "1,49 × 10⁸"],
-    recent: true
+    cles: ["a × 10ᵏ", "1 ≤ a < 10", "premier chiffre non nul", "rangs", "1,49 × 10⁸"]
   },
   {
     q: "À quoi servent les préfixes comme giga ou nano ? Donne un exemple de chaque.",
     reponse: "Les préfixes remplacent une puissance de dix devant une unité, pour éviter d’écrire de très longs nombres. Giga (G) signifie 10⁹, un milliard : 1 Go = 1 gigaoctet = 10⁹ octets = 1 000 000 000 octets. Nano (n) signifie 10⁻⁹, un milliardième : 1 ng = 1 nanogramme = 10⁻⁹ g = 0,000 000 001 g, l’ordre de grandeur de la masse d’une cellule. Les autres préfixes suivent la même logique : kilo 10³, méga 10⁶, téra 10¹² ; milli 10⁻³, micro 10⁻⁶.",
-    cles: ["puissance de dix", "10⁹", "1 000 000 000 octets", "10⁻⁹", "0,000 000 001 g"],
-    recent: true
+    cles: ["puissance de dix", "10⁹", "1 000 000 000 octets", "10⁻⁹", "0,000 000 001 g"]
   },
   {
     q: "Explique l’erreur : « 10⁻² = −100 » et « 7³ × 7² = 7⁶ ».",
     reponse: "Un exposant négatif n’est pas un signe moins devant le résultat : il indique un inverse. 10⁻² = 1/10² = 1/100 = 0,01, un nombre positif plus petit que 1. Pour le produit, on écrit les facteurs : 7³ × 7² = 7 × 7 × 7 × 7 × 7, soit cinq facteurs 7, donc 7⁵. On ajoute les exposants (3 + 2 = 5), on ne les multiplie pas. On ne multiplie les exposants que pour une puissance de puissance, comme (7³)² = 7⁶.",
-    cles: ["inverse", "0,01", "cinq facteurs 7", "ajoute les exposants", "puissance de puissance"],
+    cles: ["inverse", "0,01", "cinq facteurs 7", "ajoute les exposants", "puissance de puissance"]
+  },
+  {
+    q: "Définis : une expression littérale, une variable et une constante. Donne un exemple.",
+    reponse: "Une expression littérale est un calcul dans lequel certains nombres sont écrits à l’aide de lettres. Certaines lettres sont des variables : on peut les remplacer par différentes valeurs. D’autres expriment une valeur particulière : ce sont des constantes. Par exemple, dans le périmètre d’un cercle, 2 × R × π, le rayon R est une variable et π est une constante. Autre exemple : l’aire d’un carré de côté C s’écrit C × C = C².",
+    cles: ["un calcul", "à l’aide de lettres", "variables", "différentes valeurs", "constantes", "2 × R × π"],
+    recent: true
+  },
+  {
+    q: "Que veut dire « deux expressions sont équivalentes » ? Explique avec l’exemple du carré bordé.",
+    reponse: "Deux expressions sont équivalentes lorsque l’on est sûr qu’elles donnent le même résultat pour toutes les valeurs de la ou des variables. Par exemple, x + x + x = 3x. Dans l’activité du carré bordé, le nombre de carreaux de la bordure d’un carré de n carreaux de côté s’écrit de plusieurs façons : n × 4 − 4, ou n × 2 + (n − 2) × 2, ou encore n² − (n − 2)². Ces trois écritures comptent la même bordure, quelle que soit la valeur de n : elles sont donc équivalentes.",
+    cles: ["même résultat", "toutes les valeurs", "x + x + x = 3x", "n × 4 − 4", "n² − (n − 2)²"],
+    recent: true
+  },
+  {
+    q: "Explique comment on développe une expression de la forme k(a + b), avec l’exemple 6y(−4 + 7y).",
+    reponse: "Développer, c’est trouver un calcul équivalent, écrit comme une somme sans parenthèses. Je reconnais un produit où le facteur k multiplie une parenthèse, et j’utilise la distributivité simple : k(a + b) = ka + kb. Le facteur multiplie chaque terme de la parenthèse, pris avec son signe ; je peux m’aider d’un tableau de multiplication. Pour 6y(−4 + 7y), je calcule 6y × (−4) = −24y et 6y × 7y = 42y², donc le résultat est −24y + 42y². Enfin, je réduis si c’est possible, car la consigne « développer » le sous-entend.",
+    cles: ["somme sans parenthèses", "distributivité simple", "k(a + b) = ka + kb", "chaque terme", "−24y + 42y²", "réduis"],
+    recent: true
+  },
+  {
+    q: "Explique comment on supprime une parenthèse précédée d’un signe +, puis d’un signe −.",
+    reponse: "Si la parenthèse est précédée d’un signe +, on la supprime sans rien changer : +(E) = E. Par exemple, +(−5x² − 7p + 17) = −5x² − 7p + 17. Si elle est précédée d’un signe −, on écrit l’opposé de E : chaque terme change de signe. Par exemple, −(−5x² − 7p + 17) = 5x² + 7p − 17. Cela vient du rappel de la fiche : soustraire un nombre est équivalent à ajouter l’opposé de ce nombre.",
+    cles: ["+(E) = E", "sans rien changer", "opposé de E", "chaque terme change de signe", "ajouter l’opposé"],
+    recent: true
+  },
+  {
+    q: "Explique, étape par étape, le calcul (−5b + 3) − (b² + 6b − 2,1).",
+    reponse: "Soustraire, c’est ajouter l’opposé : j’écris donc (−5b + 3) plus l’opposé de (b² + 6b − 2,1). L’opposé de cette parenthèse est −b² − 6b + 2,1 : tous les signes changent. La première parenthèse n’a pas de signe − devant elle, je la supprime sans rien changer, ce qui donne −5b + 3 − b² − 6b + 2,1. Je réduis ensuite en regroupant les termes de même nature : −5b − 6b = −11b et 3 + 2,1 = 5,1. Le résultat est −b² − 11b + 5,1.",
+    cles: ["ajouter l’opposé", "tous les signes changent", "−b² − 6b + 2,1", "réduis", "−b² − 11b + 5,1"],
+    recent: true
+  },
+  {
+    q: "Explique l’erreur : « −3z(9 − 3z) = −27z − 9z² ».",
+    reponse: "Le début est juste : −3z × 9 = −27z. L’erreur est dans le second produit : on multiplie −3z par −3z. Or −3 × (−3) = +9, car le produit de deux nombres négatifs est positif, et z × z = z² : on obtient donc −3z × (−3z) = +9z². Le bon résultat est −27z + 9z². C’est pour cela que la fiche prévient « Attention aux signes » : dans le tableau, on recopie chaque terme de la parenthèse avec son signe avant de multiplier.",
+    cles: ["−3z × 9 = −27z", "deux nombres négatifs", "positif", "+9z²", "−27z + 9z²", "avec son signe"],
     recent: true
   },
 ];

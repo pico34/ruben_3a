@@ -322,217 +322,417 @@ QUIZ.cahier = [
     q: "Qu’est-ce que la Grande Terreur, d’après le cours ?",
     choices: ["La famine organisée en Ukraine en 1933", "L’élimination des « ennemis du Parti » de 1936 à 1938", "La collectivisation forcée des campagnes à partir de 1929", "La guerre civile entre bolcheviks et partisans du tsar"],
     answer: 1,
-    why: "De 1936 à 1938, Staline fait éliminer « les ennemis du Parti », les grandes figures du Parti et ses anciens proches.",
-    recent: true
+    why: "De 1936 à 1938, Staline fait éliminer « les ennemis du Parti », les grandes figures du Parti et ses anciens proches."
   },
   {
     q: "Combien de morts le cahier attribue-t-il à la Grande Terreur ?",
     choices: ["0,7 million", "6 millions", "20 millions", "10 millions"],
     answer: 0,
-    why: "0,7 million de morts, soit environ 700 000 exécutions. Les 6 millions, c’est la famine de 1933 ; les 20 millions, les déportés.",
-    recent: true
+    why: "0,7 million de morts, soit environ 700 000 exécutions. Les 6 millions, c’est la famine de 1933 ; les 20 millions, les déportés."
   },
   {
     q: "Que sont les « purges staliniennes » ?",
     choices: ["L’élimination des anciens du Parti", "La déportation des koulaks au goulag", "Le trucage des chiffres de production", "Le remplacement des paysans par des ouvriers"],
     answer: 0,
-    why: "La délation, les quotas d’exécution, les anciens du Parti éliminés : on appelle cela les purges staliniennes.",
-    recent: true
+    why: "La délation, les quotas d’exécution, les anciens du Parti éliminés : on appelle cela les purges staliniennes."
   },
   {
     q: "Comment s’appelle le fait de glorifier et de déifier Staline ?",
     choices: ["Le culte de la personnalité", "La propagande totale", "Le stakhanovisme", "La dictature du prolétariat"],
     answer: 0,
-    why: "Staline est déifié, glorifié : c’est le culte de la personnalité, écrit en rouge dans le cahier.",
-    recent: true
+    why: "Staline est déifié, glorifié : c’est le culte de la personnalité, écrit en rouge dans le cahier."
   },
   {
     q: "À quoi sont condamnés les « ennemis du peuple » ?",
     choices: ["À l’exil à l’étranger ou à une amende", "À la mort ou à la « rééducation par le travail »", "À travailler dans les fermes collectives", "À la perte de leur carte du Parti"],
     answer: 1,
-    why: "Condamnés à mort ou à la « rééducation par le travail » dans les goulags.",
-    recent: true
+    why: "Condamnés à mort ou à la « rééducation par le travail » dans les goulags."
   },
   {
     q: "Quelle phrase, en rouge, conclut la leçon sur le contrôle des hommes ?",
     choices: ["Aucun individu n’échappe au contrôle du régime", "Le contrôle de l’économie soviétique est total", "La révolution doit s’étendre au monde entier", "Le peuple suit son chef sans jamais discuter"],
     answer: 0,
-    why: "« Système totalitaire : aucun individu n’échappe au contrôle du régime. »",
-    recent: true
+    why: "« Système totalitaire : aucun individu n’échappe au contrôle du régime. »"
   },
   {
     q: "Quelles sont les trois étapes de la méthode d’analyse d’un document ?",
     choices: ["Je lis, je recopie, je conclus", "Je vois, je sais, j’en déduis", "L’auteur, la date, le destinataire", "Je décris, je critique, je compare"],
     answer: 1,
-    why: "1. Ce que je vois, 2. Ce que je sais, 3. Ce que j’en déduis.",
-    recent: true
+    why: "1. Ce que je vois, 2. Ce que je sais, 3. Ce que j’en déduis."
   },
   {
     q: "Quel régime est mis en place en Allemagne dès 1918 ?",
     choices: ["La République de Weimar", "Le IIIe Reich", "L’Empire allemand", "La République fédérale d’Allemagne"],
     answer: 0,
-    why: "La République de Weimar (premier président Friedrich Ebert, puis Hindenburg élu en 1925).",
-    recent: true
+    why: "La République de Weimar (premier président Friedrich Ebert, puis Hindenburg élu en 1925)."
   },
   {
     q: "Combien de chômeurs compte l’Allemagne en 1932 ?",
     choices: ["600 000", "2 millions", "6 millions", "20 millions"],
     answer: 2,
-    why: "6 millions de chômeurs en 1932, un record absolu.",
-    recent: true
+    why: "6 millions de chômeurs en 1932, un record absolu."
   },
   {
     q: "Pourquoi la crise de 1929 touche-t-elle l’Allemagne ?",
     choices: ["La France exige le paiement immédiat de toutes les réparations", "Les communistes organisent une grève générale dans le pays", "Les États-Unis rapatrient les capitaux investis en Europe", "L’Allemagne perd ses colonies et ses marchés extérieurs"],
     answer: 2,
-    why: "La crise part des États-Unis, qui rapatrient leurs capitaux : l’Allemagne plonge dans une crise profonde.",
-    recent: true
+    why: "La crise part des États-Unis, qui rapatrient leurs capitaux : l’Allemagne plonge dans une crise profonde."
   },
   {
     q: "Que se passe-t-il le 30 janvier 1933 ?",
     choices: ["Hitler devient chancelier", "Hindenburg meurt", "Le parti nazi est fondé", "Hitler devient Führer et remporte les élections"],
     answer: 0,
-    why: "Hitler devient chancelier, c’est-à-dire Premier ministre.",
-    recent: true
+    why: "Hitler devient chancelier, c’est-à-dire Premier ministre."
   },
   {
     q: "Quand Hindenburg meurt-il ?",
     choices: ["En janvier 1933", "En août 1934", "En 1920", "En 1945"],
     answer: 1,
-    why: "Hindenburg meurt en août 1934. Hitler détient alors tous les pouvoirs.",
-    recent: true
+    why: "Hindenburg meurt en août 1934. Hitler détient alors tous les pouvoirs."
   },
   {
     q: "En quelle année est fondé le NSDAP, le parti nazi ?",
     choices: ["1918", "1920", "1929", "1933"],
     answer: 1,
-    why: "1920 = NSDAP, écrit sur la carte mentale.",
-    recent: true
+    why: "1920 = NSDAP, écrit sur la carte mentale."
   },
   {
     q: "Quel titre signifiant « le guide » doit-on donner à Hitler ?",
     choices: ["Le Kaiser", "Le Duce", "Le Tsar", "Le Führer"],
     answer: 3,
-    why: "On doit l’appeler le Führer. Il détient tous les pouvoirs de 1933 à 1945.",
-    recent: true
+    why: "On doit l’appeler le Führer. Il détient tous les pouvoirs de 1933 à 1945."
   },
   {
     q: "Qu’est-ce que la Gestapo ?",
     choices: ["Le parti nazi", "La police politique nazie", "La jeunesse nazie", "L’armée de l’Allemagne nazie"],
     answer: 1,
-    why: "La Gestapo est l’exemple de police politique donné par le cahier.",
-    recent: true
+    why: "La Gestapo est l’exemple de police politique donné par le cahier."
   },
   {
     q: "Qui peut être arrêté, déporté, torturé ou exécuté dans l’Allemagne nazie, d’après le cahier ?",
     choices: ["Uniquement les soldats des armées ennemies", "Les citoyens ayant refusé de servir dans l’armée", "Toute personne jugée « socialement nuisible »", "Les grands industriels et la haute bourgeoisie"],
     answer: 2,
-    why: "Toute personne jugée « socialement nuisible », ainsi que les opposants.",
-    recent: true
+    why: "Toute personne jugée « socialement nuisible », ainsi que les opposants."
   },
   {
     q: "Vers quoi l’économie de l’Allemagne nazie est-elle tournée ?",
     choices: ["Vers l’agriculture", "Vers le commerce", "Vers les biens de consommation", "Vers la guerre"],
     answer: 3,
-    why: "Une économie tournée vers la guerre : production d’armes, moins de chômeurs, plus de productivité.",
-    recent: true
+    why: "Une économie tournée vers la guerre : production d’armes, moins de chômeurs, plus de productivité."
   },
   {
     q: "D’après le manuel, quels sont les quatre moyens d’un régime totalitaire ?",
     choices: ["Armée, police, justice indépendante, école publique", "Élections libres, parlement, presse contrôlée, syndicats", "Parti unique, terreur, propagande, contrôle de l’économie", "Un roi, une religion d’État, une armée, une monnaie"],
     answer: 2,
-    why: "Une dictature qui contrôle l’ensemble de la société au moyen d’un parti unique, de la terreur, de la propagande et du contrôle de l’économie.",
-    recent: true
+    why: "Une dictature qui contrôle l’ensemble de la société au moyen d’un parti unique, de la terreur, de la propagande et du contrôle de l’économie."
   },
   {
     q: "Qu’est-ce qu’une démocratie, d’après le manuel ?",
     choices: ["Un régime où le pouvoir appartient au peuple", "Un régime dirigé par un parti unique", "Un régime où un seul chef détient tous les pouvoirs", "Un régime où l’armée contrôle l’État"],
     answer: 0,
-    why: "Régime politique dans lequel le pouvoir appartient au peuple. En 1938 : France, Royaume-Uni, Belgique, Tchécoslovaquie…",
-    recent: true
+    why: "Régime politique dans lequel le pouvoir appartient au peuple. En 1938 : France, Royaume-Uni, Belgique, Tchécoslovaquie…"
   },
   {
     q: "Qu’est-ce qu’un parti unique ?",
     choices: ["Le parti qui a remporté les élections libres", "Le seul parti autorisé, qui contrôle l’État", "Le parti politique le plus ancien du pays", "Le parti fondé par le chef de l’armée"],
     answer: 1,
-    why: "Seul parti politique autorisé dans un régime totalitaire. Il contrôle étroitement l’État.",
-    recent: true
+    why: "Seul parti politique autorisé dans un régime totalitaire. Il contrôle étroitement l’État."
   },
   {
     q: "Quel régime totalitaire dirige Mussolini ?",
     choices: ["Le nazisme, en Allemagne", "Le stalinisme, en URSS", "Le franquisme, en Espagne", "Le fascisme, en Italie"],
     answer: 3,
-    why: "Trois totalitarismes sur la carte de 1938 : fascisme (Mussolini), stalinisme (Staline), nazisme (Hitler).",
-    recent: true
+    why: "Trois totalitarismes sur la carte de 1938 : fascisme (Mussolini), stalinisme (Staline), nazisme (Hitler)."
   },
   {
     q: "En quelle année Mussolini arrive-t-il au pouvoir, d’après la carte du manuel ?",
     choices: ["1917", "1922", "1924", "1933"],
     answer: 1,
-    why: "Mussolini 1922, Staline 1924, Hitler 1933.",
-    recent: true
+    why: "Mussolini 1922, Staline 1924, Hitler 1933."
   },
   {
     q: "Quelle limite le traité de Versailles fixe-t-il à l’armée allemande ?",
     choices: ["100 000 hommes", "1 million d’hommes", "10 000 hommes", "500 000 hommes"],
     answer: 0,
-    why: "L’armée ne devra pas dépasser 100 000 hommes ; la fabrication et l’importation de chars sont interdites.",
-    recent: true
+    why: "L’armée ne devra pas dépasser 100 000 hommes ; la fabrication et l’importation de chars sont interdites."
   },
   {
     q: "Quel pourcentage des voix obtient le parti nazi en juillet 1932 ?",
     choices: ["2,6 %", "18,3 %", "37,3 %", "51 %"],
     answer: 2,
-    why: "2,6 % en 1928, 18,3 % en 1930, 37,3 % en juillet 1932, pendant que le chômage explose.",
-    recent: true
+    why: "2,6 % en 1928, 18,3 % en 1930, 37,3 % en juillet 1932, pendant que le chômage explose."
   },
   {
     q: "À quoi sert l’incendie du Reichstag aux nazis, en février 1933 ?",
     choices: ["À reconstruire un parlement plus moderne à Berlin", "À interdire le parti communiste et abolir les libertés", "À faire élire Hitler président de la République", "À signer une alliance militaire avec l’Union soviétique"],
     answer: 1,
-    why: "Ils attribuent abusivement l’incendie à un communiste pour interdire le parti et abolir les libertés fondamentales.",
-    recent: true
+    why: "Ils attribuent abusivement l’incendie à un communiste pour interdire le parti et abolir les libertés fondamentales."
   },
   {
     q: "Quand et où Hitler rédige-t-il Mein Kampf ?",
     choices: ["Au front, pendant la Première Guerre mondiale, en 1916", "À la chancellerie, après janvier 1933", "En exil en Autriche, après 1918", "En prison, après son coup d’État manqué de 1923"],
     answer: 3,
-    why: "Après une tentative de coup d’État en 1923, il rédige Mein Kampf en prison.",
-    recent: true
+    why: "Après une tentative de coup d’État en 1923, il rédige Mein Kampf en prison."
   },
   {
     q: "Qu’est-ce que le Komintern, créé par Lénine en 1919 ?",
     choices: ["La police politique chargée de surveiller les opposants", "Le grand programme économique quinquennal de l’URSS", "La IIIe Internationale, qui coordonne les partis communistes", "L’armée révolutionnaire des bolcheviks pendant la guerre civile"],
     answer: 2,
-    why: "Pour permettre une révolution communiste mondiale.",
-    recent: true
+    why: "Pour permettre une révolution communiste mondiale."
   },
   {
     q: "Qu’est-ce que le « Grand tournant » de 1929 ?",
     choices: ["Staline décide de collectiviser les terres", "Lénine signe la paix séparée avec l’Allemagne", "Hitler est nommé chancelier", "Staline lance la Grande Terreur"],
     answer: 0,
-    why: "Staline décide d’exproprier les paysans et de collectiviser les terres. La dékoulakisation est décidée la même année.",
-    recent: true
+    why: "Staline décide d’exproprier les paysans et de collectiviser les terres. La dékoulakisation est décidée la même année."
   },
   {
     q: "Qu’est-ce qu’un kolkhoze ?",
     choices: ["Un camp de travaux forcés", "Une exploitation agricole collective", "Un paysan aisé opposé à la collectivisation", "Une grande usine d’armement"],
     answer: 1,
-    why: "Exploitation agricole appartenant à un groupe de paysans qui mettent en commun terres, bétail et outils.",
-    recent: true
+    why: "Exploitation agricole appartenant à un groupe de paysans qui mettent en commun terres, bétail et outils."
   },
   {
     q: "À quel âge entre-t-on aux Jeunesses hitlériennes, d’après le manuel ?",
     choices: ["6 ans", "10 ans", "14 ans", "18 ans"],
     answer: 2,
-    why: "Initiation dès 6 ans, Jeune Peuple à 10 ans, Jeunesses hitlériennes de 14 à 18 ans.",
-    recent: true
+    why: "Initiation dès 6 ans, Jeune Peuple à 10 ans, Jeunesses hitlériennes de 14 à 18 ans."
   },
   {
     q: "Comment s’appellent les Jeunesses communistes en URSS ?",
     choices: ["Les Pionniers", "Les Enfants d’Octobre", "Les kolkhoziens", "Les Komsomols"],
     answer: 3,
-    why: "Enfants d’Octobre jusqu’à 9 ans, Pionniers de 10 à 14 ans, puis Komsomols.",
+    why: "Enfants d’Octobre jusqu’à 9 ans, Pionniers de 10 à 14 ans, puis Komsomols."
+  },
+  {
+    q: "Que conclut le cahier de la suspension des libertés d’opinion, de presse et de réunion, en 1933 ?",
+    choices: ["La République de Weimar en sort renforcée", "Les élections deviennent plus fréquentes", "Il n’y a plus de démocratie", "Le président Hindenburg démissionne"],
+    answer: 2,
+    why: "Plus de liberté d’opinion, de presse, de réunion, « donc plus de démocratie ».",
+    recent: true
+  },
+  {
+    q: "Quel est le premier camp de concentration nazi, ouvert dès 1933 ?",
+    choices: ["Auschwitz", "Buchenwald", "Ravensbrück", "Dachau"],
+    answer: 3,
+    why: "Dachau ouvre dès 1933. Les autres camps cités ouvrent plus tard.",
+    recent: true
+  },
+  {
+    q: "Qui est envoyé à Dachau dès 1933, d’après le cahier ?",
+    choices: ["Les opposants : communistes, syndicalistes, socialistes", "Les prisonniers de guerre français et britanniques", "Les grands industriels qui refusent de produire des armes", "Les soldats allemands qui ont déserté en 1918"],
+    answer: 0,
+    why: "Les opposants allemands sont éliminés : communistes, syndicalistes, socialistes, opposants de toutes sortes.",
+    recent: true
+  },
+  {
+    q: "Que se fait voter Hitler en mars 1933 ?",
+    choices: ["Les lois de Nuremberg", "Les pleins pouvoirs", "L’annexion de l’Autriche", "Le titre de président du Reich"],
+    answer: 1,
+    why: "En mars 1933, Hitler se fait voter les pleins pouvoirs.",
+    recent: true
+  },
+  {
+    q: "Que se passe-t-il en juillet 1933, d’après le cahier ?",
+    choices: ["La Rhénanie est remilitarisée", "Hindenburg meurt et Hitler lui succède", "Un seul parti est désormais toléré", "Hitler est nommé chancelier du Reich"],
+    answer: 2,
+    why: "En juillet 1933, un seul parti est toléré : le parti nazi.",
+    recent: true
+  },
+  {
+    q: "Quelles fonctions Hitler cumule-t-il à la mort de Hindenburg, en août 1934 ?",
+    choices: ["Chancelier et président du Reich", "Chancelier et ministre de la Propagande", "Président du Reich et chef de la Gestapo", "Chancelier et empereur d’Allemagne"],
+    answer: 0,
+    why: "Il cumule les fonctions de chancelier et de président du Reich : il est le seul dirigeant de l’Allemagne.",
+    recent: true
+  },
+  {
+    q: "Que signifie le titre Mein Kampf ?",
+    choices: ["Mon peuple", "Mon combat", "Mon pays", "Ma victoire"],
+    answer: 1,
+    why: "Mein Kampf, « Mon combat » : le livre où Hitler expose son idéologie.",
+    recent: true
+  },
+  {
+    q: "Sur quoi repose l’idéologie nazie, d’après le cahier ?",
+    choices: ["Sur l’égalité de tous les citoyens", "Sur la lutte des classes ouvrières", "Sur la paix entre les peuples d’Europe", "Sur l’inégalité des races"],
+    answer: 3,
+    why: "Elle repose sur l’inégalité des races, l’affirmation d’une race supérieure (les Aryens).",
+    recent: true
+  },
+  {
+    q: "Qu’est-ce que l’« espace vital » (Lebensraum) dans l’idéologie nazie ?",
+    choices: ["Une zone démilitarisée le long du Rhin", "Les colonies perdues par l’Allemagne en 1919", "Des territoires à conquérir à l’Est", "Un quartier réservé aux membres du parti"],
+    answer: 2,
+    why: "La « race supérieure » doit conquérir des territoires à l’Est, par la guerre si nécessaire.",
+    recent: true
+  },
+  {
+    q: "Quelle est la première mesure contre les Juifs citée par le cahier, en 1933 ?",
+    choices: ["Le boycott des magasins juifs", "Les lois de Nuremberg", "La nuit de cristal", "L’opération T4"],
+    answer: 0,
+    why: "1933 : boycott des magasins juifs, les SA en interdisent l’entrée.",
+    recent: true
+  },
+  {
+    q: "Dans quel ordre ces persécutions se suivent-elles, de 1933 à 1938 ?",
+    choices: ["Lois de Nuremberg, boycott des magasins, nuit de cristal", "Boycott des magasins, lois de Nuremberg, nuit de cristal", "Nuit de cristal, boycott des magasins, lois de Nuremberg", "Boycott des magasins, nuit de cristal, lois de Nuremberg"],
+    answer: 1,
+    why: "1933 : boycott. 1935 : lois de Nuremberg. 1938 : nuit de cristal. Cela empire au fil des années.",
+    recent: true
+  },
+  {
+    q: "En quelle année les lois de Nuremberg sont-elles adoptées ?",
+    choices: ["1933", "1934", "1935", "1938"],
+    answer: 2,
+    why: "1935 : elles séparent les Juifs des non-Juifs et remettent en cause la citoyenneté des Juifs.",
+    recent: true
+  },
+  {
+    q: "Quel mot le cahier emploie-t-il pour qualifier la nuit de cristal ?",
+    choices: ["Un autodafé", "Un putsch", "Un boycott", "Un pogrom"],
+    answer: 3,
+    why: "« Le pogrom de la nuit de cristal » (Kristallnacht), en 1938.",
+    recent: true
+  },
+  {
+    q: "À partir de quel âge l’embrigadement de la jeunesse est-il obligatoire, d’après le cahier ?",
+    choices: ["10 ans", "6 ans", "14 ans", "18 ans"],
+    answer: 0,
+    why: "C’est obligatoire dès l’âge de 10 ans : le Jungvolk, puis la Hitlerjugend.",
+    recent: true
+  },
+  {
+    q: "Dans quelle organisation les jeunes Allemands entrent-ils avant la Hitlerjugend ?",
+    choices: ["Les Pionniers", "Le Jungvolk", "Les Komsomols", "Les Enfants d’Octobre"],
+    answer: 1,
+    why: "Le Jungvolk, puis la Hitlerjugend (les Jeunesses hitlériennes). Les trois autres sont soviétiques.",
+    recent: true
+  },
+  {
+    q: "Qu’est-ce qu’un autodafé, d’après le cahier ?",
+    choices: ["Un défilé militaire devant le Führer", "Un procès truqué contre des opposants politiques", "Un rassemblement où l’on brûle des livres", "Un discours de Hitler diffusé à la radio"],
+    answer: 2,
+    why: "On brûle les livres jugés indésirables dans de grands autodafés, des rassemblements autour d’un feu.",
+    recent: true
+  },
+  {
+    q: "Dans quelle ville la population est-elle fanatisée lors de grands rassemblements, d’après le cahier ?",
+    choices: ["Prague", "Brest-Litovsk", "Vienne", "Nuremberg"],
+    answer: 3,
+    why: "La population est fanatisée dans de grands rassemblements à Nuremberg.",
+    recent: true
+  },
+  {
+    q: "Quelles personnes l’opération T4, citée dans le cahier, doit-elle éliminer ?",
+    choices: ["Les handicapés mentaux", "Les chefs de la SA", "Les députés communistes", "Les soldats tchécoslovaques"],
+    answer: 0,
+    why: "Pour les nazis, une « race pure » ne peut tolérer de handicapés mentaux : l’opération T4 les éliminera par le gaz.",
+    recent: true
+  },
+  {
+    q: "Quelles forces imposent la terreur dans l’Allemagne nazie, d’après le cahier ?",
+    choices: ["La Gestapo jusqu’en 1934, puis la SA", "La SA jusqu’en 1934, puis la SS et la Gestapo", "Le NKVD jusqu’en 1934, puis la SS", "L’armée jusqu’en 1934, puis la police municipale"],
+    answer: 1,
+    why: "La terreur s’impose grâce à la SA (jusqu’en 1934), puis la SS et la Gestapo. L’opposition est éliminée.",
+    recent: true
+  },
+  {
+    q: "Que fait Hitler dès 1933, d’après la partie « La marche à la guerre » ?",
+    choices: ["Il envahit la Pologne", "Il annexe l’Autriche", "Il viole le traité de Versailles", "Il signe un traité de paix avec la France"],
+    answer: 2,
+    why: "Dès 1933, Hitler viole le traité de Versailles.",
+    recent: true
+  },
+  {
+    q: "Que devient la production industrielle allemande entre 1933 et 1938, d’après le cahier ?",
+    choices: ["Elle recule d’un tiers", "Elle est divisée par deux", "Elle reste au même niveau", "Elle double"],
+    answer: 3,
+    why: "Avec le réarmement, la production industrielle double entre 1933 et 1938 et le chômage recule.",
+    recent: true
+  },
+  {
+    q: "Qu’est-ce que l’Anschluss, en mars 1938 ?",
+    choices: ["L’annexion de l’Autriche", "L’invasion de la Pologne", "L’occupation de Prague", "La remilitarisation de la Rhénanie"],
+    answer: 0,
+    why: "L’Anschluss est l’annexion de l’Autriche dans un grand Reich germanophone.",
+    recent: true
+  },
+  {
+    q: "Quelle région de Tchécoslovaquie Hitler revendique-t-il en septembre 1938 ?",
+    choices: ["La Rhénanie", "Les Sudètes", "L’Alsace-Lorraine", "Le couloir de Dantzig"],
+    answer: 1,
+    why: "En septembre 1938, Hitler revendique les Sudètes, en Tchécoslovaquie.",
+    recent: true
+  },
+  {
+    q: "Comment la France et le Royaume-Uni réagissent-ils quand Hitler revendique les Sudètes ?",
+    choices: ["Ils déclarent la guerre à l’Allemagne", "Ils envoient des troupes à Prague", "Ils cèdent face à Hitler", "Ils occupent la Rhénanie"],
+    answer: 2,
+    why: "Malgré l’accord qui les lie à ce pays agressé, la France et le Royaume-Uni cèdent.",
+    recent: true
+  },
+  {
+    q: "Quelle ville les nazis envahissent-ils en mars 1939 ?",
+    choices: ["Vienne", "Varsovie", "Dantzig", "Prague"],
+    answer: 3,
+    why: "Dès mars 1939, les nazis envahissent Prague. Ensuite, Hitler a les yeux tournés vers la Pologne.",
+    recent: true
+  },
+  {
+    q: "Quel mot ne faut-il jamais employer dans un devoir, d’après la méthodologie du cahier ?",
+    choices: ["« Etc. »", "« Or »", "« Cependant »", "« Pourtant »"],
+    answer: 0,
+    why: "Ne jamais employer « etc. ». Or, cependant et pourtant sont au contraire des mots de liaison conseillés.",
+    recent: true
+  },
+  {
+    q: "Comment faut-il prouver la Terreur dans un devoir sur Staline, d’après la méthodologie ?",
+    choices: ["Par une seule date, apprise par cœur", "Par des exemples précis et nombreux", "Par son avis personnel sur Staline", "Par la description d’une affiche"],
+    answer: 1,
+    why: "« La Terreur est à prouver par des exemples précis et nombreux » : NKVD, goulag, Grande Terreur, procès truqués…",
+    recent: true
+  },
+  {
+    q: "Lequel de ces mots fait partie du vocabulaire spécifique à utiliser dans un devoir sur Staline ?",
+    choices: ["Anschluss", "Diktat", "Culte de la personnalité", "Führer"],
+    answer: 2,
+    why: "Exemples du cahier : propagande, Terreur, culte de la personnalité, goulags. Les trois autres mots concernent l’Allemagne.",
+    recent: true
+  },
+  {
+    q: "Par quoi commence l’étape 1 de la fiche « Apprendre à rédiger un brouillon » ?",
+    choices: ["Rédiger tout de suite l’introduction", "Recopier le sujet au propre", "Écrire la conclusion du devoir", "Repérer et définir les mots-clés du sujet"],
+    answer: 3,
+    why: "Étape 1 : repérer et définir les mots-clés, repérer les bornes chronologiques ou géographiques, identifier la partie de la leçon.",
+    recent: true
+  },
+  {
+    q: "Quand rédige-t-on l’introduction au brouillon, d’après la fiche méthode ?",
+    choices: ["À la fin du raisonnement", "Dès la lecture du sujet", "Avant de chercher un plan", "Avant de noter les mots-clés"],
+    answer: 0,
+    why: "« J’ai rédigé mon introduction à la fin de mon raisonnement au brouillon » : c’est l’étape 4.",
+    recent: true
+  },
+  {
+    q: "Comment organiser ses idées pour trouver un plan, d’après la fiche méthode ?",
+    choices: ["Par ordre alphabétique des mots-clés", "Par thèmes ou selon un ordre chronologique", "De l’idée la plus longue à la plus courte", "Dans l’ordre où elles viennent en tête"],
+    answer: 1,
+    why: "Étape 3 : « j’ai organisé mes idées par thèmes ? selon un ordre chronologique ? ».",
+    recent: true
+  },
+  {
+    q: "Dans quel niveau la grille d’évaluation classe-t-elle un brouillon entièrement rédigé ?",
+    choices: ["Insuffisant", "Satisfaisant", "Fragile", "Très bonne maîtrise"],
+    answer: 2,
+    why: "« Brouillon entièrement rédigé ou dans lequel il manque au moins 2 étapes » : fragile, 2 points sur 5.",
+    recent: true
+  },
+  {
+    q: "Sur combien de points le contenu du développement construit est-il noté dans la grille ?",
+    choices: ["5 points", "15 points", "20 points", "10 points"],
+    answer: 3,
+    why: "Travail au brouillon sur 5, qualité de la langue sur 5, contenu sur 10.",
     recent: true
   }
 ];
@@ -668,56 +868,104 @@ QUIZ.extra = [
     q: "Que se passe-t-il dans la nuit du 27 février 1933 en Allemagne ?",
     choices: ["L’incendie du Reichstag", "La Nuit de cristal", "La Nuit des longs couteaux", "L’ouverture du camp de Dachau"],
     answer: 0,
-    why: "Le parlement brûle. Les nazis accusent les communistes, qui sont arrêtés en masse, et les libertés sont suspendues.",
-    recent: true
+    why: "Le parlement brûle. Les nazis accusent les communistes, qui sont arrêtés en masse, et les libertés sont suspendues."
   },
   {
     q: "Que décident les lois de Nuremberg de 1935 ?",
     choices: ["Elles donnent les pleins pouvoirs à Hitler", "Elles interdisent le parti communiste", "Elles retirent aux Juifs la citoyenneté allemande", "Elles rendent obligatoires les Jeunesses hitlériennes"],
     answer: 2,
-    why: "Septembre 1935 : les Juifs perdent la citoyenneté allemande, les mariages avec des « Aryens » sont interdits.",
-    recent: true
+    why: "Septembre 1935 : les Juifs perdent la citoyenneté allemande, les mariages avec des « Aryens » sont interdits."
   },
   {
     q: "Qu’est-ce que la Nuit de cristal, en novembre 1938 ?",
     choices: ["L’élimination des chefs de la SA", "Un pogrom contre les Juifs d’Allemagne", "Un défilé aux flambeaux pour Hitler", "L’ouverture des Jeux olympiques de Berlin"],
     answer: 1,
-    why: "Du 9 au 10 novembre 1938 : synagogues incendiées, magasins pillés, environ 30 000 Juifs envoyés dans des camps.",
-    recent: true
+    why: "Du 9 au 10 novembre 1938 : synagogues incendiées, magasins pillés, environ 30 000 Juifs envoyés dans des camps."
   },
   {
     q: "Qui est le ministre de la Propagande de Hitler ?",
     choices: ["Himmler", "Göring", "Hindenburg", "Goebbels"],
     answer: 3,
-    why: "Goebbels, à partir de mars 1933 : radio, cinéma, grands rassemblements.",
-    recent: true
+    why: "Goebbels, à partir de mars 1933 : radio, cinéma, grands rassemblements."
   },
   {
     q: "Quel titre Hitler prend-il à la mort de Hindenburg, en août 1934 ?",
     choices: ["Führer et chancelier du Reich", "Président de la République", "Kaiser", "Reichsmarschall"],
     answer: 0,
-    why: "Il cumule les fonctions de président et de chancelier. L’armée lui prête serment personnellement.",
-    recent: true
+    why: "Il cumule les fonctions de président et de chancelier. L’armée lui prête serment personnellement."
   },
   {
     q: "Qu’est-ce que la Nuit des longs couteaux, le 30 juin 1934 ?",
     choices: ["L’incendie du parlement allemand", "L’arrestation de tous les députés communistes du Reichstag", "L’élimination des chefs de la SA et d’autres rivaux", "L’attaque des magasins juifs dans toute l’Allemagne"],
     answer: 2,
-    why: "Hitler fait assassiner les chefs de la SA, la milice du parti, et d’autres rivaux.",
-    recent: true
+    why: "Hitler fait assassiner les chefs de la SA, la milice du parti, et d’autres rivaux."
   },
   {
     q: "Qui est accusé de l’incendie du Reichstag et exécuté en 1934 ?",
     choices: ["Ernst Röhm, chef de la SA", "Marinus van der Lubbe", "Léon Trotski", "Heinrich Hoffmann"],
     answer: 1,
-    why: "Un jeune communiste néerlandais. Les nazis s’en servent pour interdire le parti communiste.",
-    recent: true
+    why: "Un jeune communiste néerlandais. Les nazis s’en servent pour interdire le parti communiste."
   },
   {
     q: "Combien de temps Hitler reste-t-il en prison après le putsch de 1923 ?",
     choices: ["Cinq ans, toute sa peine", "Deux semaines", "Dix ans", "Environ neuf mois"],
     answer: 3,
-    why: "Condamné à cinq ans, il n’en fait que neuf mois et y dicte Mein Kampf.",
+    why: "Condamné à cinq ans, il n’en fait que neuf mois et y dicte Mein Kampf."
+  },
+  {
+    q: "Quel jour de 1933 le boycott des magasins juifs a-t-il lieu ?",
+    choices: ["Le 30 janvier", "Le 1er avril", "Le 27 février", "Le 10 mai"],
+    answer: 1,
+    why: "Le 1er avril 1933. Le 10 mai 1933, c’est la date des grands autodafés.",
+    recent: true
+  },
+  {
+    q: "Qui dirige la SS ?",
+    choices: ["Heinrich Himmler", "Joseph Goebbels", "Ernst Röhm", "Paul von Hindenburg"],
+    answer: 0,
+    why: "Himmler dirige la SS, qui contrôle la police et les camps. Röhm dirigeait la SA, Goebbels la propagande.",
+    recent: true
+  },
+  {
+    q: "D’où vient le nom de l’opération T4 ?",
+    choices: ["Du nom d’un gaz de combat", "Des quatre médecins qui la dirigent", "D’une adresse à Berlin", "Du quatrième plan de quatre ans"],
+    answer: 2,
+    why: "Tiergartenstraße 4, à Berlin. De 1939 à 1941, environ 70 000 personnes handicapées ou malades mentales sont assassinées.",
+    recent: true
+  },
+  {
+    q: "Que rétablit Hitler en mars 1935, en violation du traité de Versailles ?",
+    choices: ["L’empire colonial allemand", "La République de Weimar", "Le parti communiste", "Le service militaire obligatoire"],
+    answer: 3,
+    why: "Le service militaire obligatoire, interdit par le traité de Versailles.",
+    recent: true
+  },
+  {
+    q: "Quand la Rhénanie est-elle remilitarisée ?",
+    choices: ["En mars 1936", "En janvier 1933", "En mars 1938", "En septembre 1939"],
+    answer: 0,
+    why: "Le 7 mars 1936, l’armée allemande entre en Rhénanie. Le cahier écrit « dès 1935 » : c’est à retoucher.",
+    recent: true
+  },
+  {
+    q: "Quelle conférence, en septembre 1938, donne les Sudètes à l’Allemagne ?",
+    choices: ["La conférence de Yalta", "La conférence de Munich", "Le congrès de Nuremberg", "La conférence de Versailles"],
+    answer: 1,
+    why: "À Munich, les 29 et 30 septembre 1938, Chamberlain et Daladier cèdent à Hitler, sans les Tchécoslovaques.",
+    recent: true
+  },
+  {
+    q: "Que signent l’Allemagne et l’URSS le 23 août 1939 ?",
+    choices: ["Les accords de Munich", "Une alliance contre le Japon", "Un pacte de non-agression", "Le traité de Brest-Litovsk"],
+    answer: 2,
+    why: "Le pacte germano-soviétique, avec un accord secret pour se partager la Pologne.",
+    recent: true
+  },
+  {
+    q: "Quel événement, le 1er septembre 1939, déclenche la Seconde Guerre mondiale en Europe ?",
+    choices: ["L’entrée des nazis à Prague", "L’annexion de l’Autriche", "L’incendie du Reichstag", "L’invasion de la Pologne"],
+    answer: 3,
+    why: "L’Allemagne envahit la Pologne. Le 3 septembre, le Royaume-Uni et la France lui déclarent la guerre.",
     recent: true
   }
 ];

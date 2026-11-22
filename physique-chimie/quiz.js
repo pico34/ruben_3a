@@ -262,182 +262,268 @@ QUIZ.cahier = [
     q: "Manuel : le noyau atomique est combien de fois plus petit que l’atome ?",
     choices: ["1 000 fois", "10 000 fois", "100 000 fois", "1 000 000 de fois"],
     answer: 2,
-    why: "Atome 10⁻¹⁰ m, noyau 10⁻¹⁵ m : un rapport de 10⁵ = 100 000.",
-    recent: true
+    why: "Atome 10⁻¹⁰ m, noyau 10⁻¹⁵ m : un rapport de 10⁵ = 100 000."
   },
   {
     q: "Manuel : quel est l’ordre de grandeur de la dimension du noyau ?",
     choices: ["10⁻⁹ m", "10⁻¹⁰ m", "10⁻¹⁵ m", "10⁻²⁷ m"],
     answer: 2,
-    why: "10⁻¹⁵ m pour le noyau. 10⁻¹⁰ m, c’est l’atome entier.",
-    recent: true
+    why: "10⁻¹⁵ m pour le noyau. 10⁻¹⁰ m, c’est l’atome entier."
   },
   {
     q: "Manuel : comment appelle-t-on les particules qui constituent le noyau ?",
     choices: ["Les électrons", "Les nucléons", "Les ions", "Les isotopes"],
     answer: 1,
-    why: "Les nucléons : protons et neutrons.",
-    recent: true
+    why: "Les nucléons : protons et neutrons."
   },
   {
     q: "Manuel : quelle est la charge du proton et celle du neutron ?",
     choices: ["Proton positif, neutron négatif", "Proton positif, neutron neutre", "Proton neutre, neutron positif", "Proton négatif, neutron neutre"],
     answer: 1,
-    why: "Protons chargés positivement, neutrons électriquement neutres.",
-    recent: true
+    why: "Protons chargés positivement, neutrons électriquement neutres."
   },
   {
     q: "Manuel : quelle part de la masse d’un atome se trouve dans son noyau ?",
     choices: ["Environ la moitié", "Plus de 99 %", "Moins de 1 %", "Environ 90 %"],
     answer: 1,
-    why: "La masse des électrons est négligeable devant celle des nucléons.",
-    recent: true
+    why: "La masse des électrons est négligeable devant celle des nucléons."
   },
   {
     q: "Manuel : à quoi est égal le nombre de protons Z d’un atome ?",
     choices: ["Au nombre de neutrons", "Au nombre d’électrons", "Au nombre de nucléons", "Au nombre de masse"],
     answer: 1,
-    why: "L’atome est électriquement neutre : autant de protons que d’électrons.",
-    recent: true
+    why: "L’atome est électriquement neutre : autant de protons que d’électrons."
   },
   {
     q: "Manuel : le noyau de lithium a 7 nucléons et 3 protons. Combien de neutrons ?",
     choices: ["3", "4", "7", "10"],
     answer: 1,
-    why: "N = A − Z = 7 − 3 = 4.",
-    recent: true
+    why: "N = A − Z = 7 − 3 = 4."
   },
   {
     q: "Manuel : dans le symbole ⁶³₂₉Cu, que représente 63 ?",
     choices: ["Le nombre de protons", "Le nombre de nucléons", "Le nombre de neutrons", "Le nombre d’électrons"],
     answer: 1,
-    why: "En haut à gauche, A = 63 nucléons. En bas, Z = 29 protons. N = 34.",
-    recent: true
+    why: "En haut à gauche, A = 63 nucléons. En bas, Z = 29 protons. N = 34."
   },
   {
     q: "Manuel : où s’écrivent A et Z dans le symbole d’un noyau ?",
     choices: ["A en haut à droite, Z en bas à droite", "A en haut à gauche, Z en bas à gauche", "Z en haut à gauche, A en bas à gauche", "A en haut à gauche, Z en bas à droite"],
     answer: 1,
-    why: "Tous les deux à gauche du symbole, A au-dessus de Z. À droite en haut, c’est la charge d’un ion.",
-    recent: true
+    why: "Tous les deux à gauche du symbole, A au-dessus de Z. À droite en haut, c’est la charge d’un ion."
   },
   {
     q: "Manuel : qu’est-ce qu’un élément chimique ?",
     choices: ["L’ensemble des atomes qui ont la même masse", "L’ensemble des atomes, ions… qui ont le même Z", "L’ensemble des atomes qui ont le même nombre de nucléons", "Un atome qui ne peut pas se transformer"],
     answer: 1,
-    why: "Même nombre de protons, donc même numéro atomique Z. Cu, Cu²⁺ et CuO contiennent l’élément cuivre.",
-    recent: true
+    why: "Même nombre de protons, donc même numéro atomique Z. Cu, Cu²⁺ et CuO contiennent l’élément cuivre."
   },
   {
     q: "Manuel : quand deux atomes sont-ils isotopes ?",
     choices: ["Même A, Z différents", "Même Z, A différents", "Même Z et même A", "Même nombre de neutrons"],
     answer: 1,
-    why: "Même nombre de protons, nombres de nucléons différents : carbone 12, 13 et 14.",
-    recent: true
+    why: "Même nombre de protons, nombres de nucléons différents : carbone 12, 13 et 14."
   },
   {
     q: "Manuel : pourquoi le carbone 12 (¹²₆C) et le carbone 14 (¹⁴₆C) sont-ils isotopes ?",
     choices: ["Ils ont 6 neutrons chacun, mais pas le même nombre Z", "Ils ont tous deux Z = 6 protons, mais 6 et 8 neutrons", "Ils ont tous les deux le même nombre de masse A = 12", "L’un est un atome neutre alors que l’autre est un ion"],
     answer: 1,
-    why: "Deux isotopes ont le même nombre de protons (ici Z = 6), mais des nombres de neutrons différents (6 et 8, donc A = 12 et A = 14).",
-    recent: true
+    why: "Deux isotopes ont le même nombre de protons (ici Z = 6), mais des nombres de neutrons différents (6 et 8, donc A = 12 et A = 14)."
   },
   {
     q: "Manuel : un élément chimique peut-il se transformer en un autre lors d’une transformation chimique ?",
     choices: ["Oui, si on chauffe assez fort", "Non, jamais", "Oui, c’est le principe de la combustion", "Oui, mais seulement pour les métaux"],
     answer: 1,
-    why: "Les atomes se réarrangent mais ne disparaissent pas : l’élément reste le même.",
-    recent: true
+    why: "Les atomes se réarrangent mais ne disparaissent pas : l’élément reste le même."
   },
   {
     q: "Chapitre 3 : de quoi est formée une molécule ?",
     choices: ["D’un atome qui a perdu ou gagné plusieurs électrons", "D’au moins deux atomes reliés par des liaisons", "D’un noyau entouré de ses électrons", "D’un mélange de plusieurs corps purs"],
     answer: 1,
-    why: "Au moins deux atomes, reliés ensemble par des liaisons chimiques.",
-    recent: true
+    why: "Au moins deux atomes, reliés ensemble par des liaisons chimiques."
   },
   {
     q: "Comment représente-t-on une molécule ?",
     choices: ["Par un symbole et un numéro atomique Z", "Par une formule et un modèle moléculaire", "Par sa masse volumique et son volume", "Par un dessin de son noyau et de ses électrons"],
     answer: 1,
-    why: "La formule, comme CO₂, et le modèle moléculaire avec des boules.",
-    recent: true
+    why: "La formule, comme CO₂, et le modèle moléculaire avec des boules."
   },
   {
     q: "Dans l’écriture réactifs → produits, où sont les réactifs ?",
     choices: ["À droite de la flèche", "À gauche de la flèche", "Des deux côtés de la flèche", "Au-dessus de la flèche"],
     answer: 1,
-    why: "Réactifs à gauche, produits à droite, séparés par des +.",
-    recent: true
+    why: "Réactifs à gauche, produits à droite, séparés par des +."
   },
   {
     q: "Que deviennent les atomes au cours d’une réaction chimique ?",
     choices: ["Ils disparaissent et d’autres sont créés", "Ils se réarrangent sans disparaître", "Ils se transforment en électrons", "Ils perdent tous leur noyau"],
     answer: 1,
-    why: "Les atomes se réarrangent mais ne disparaissent pas. C’est pour cela qu’on équilibre.",
-    recent: true
+    why: "Les atomes se réarrangent mais ne disparaissent pas. C’est pour cela qu’on équilibre."
   },
   {
     q: "Quelle est l’équation de la combustion complète du carbone ?",
     choices: ["C + O₂ → CO₂", "C + O → CO", "C + O₂ → CO", "C₂ + O₂ → CO₂"],
     answer: 0,
-    why: "Carbone + dioxygène → dioxyde de carbone. 1 C et 2 O de chaque côté.",
-    recent: true
+    why: "Carbone + dioxygène → dioxyde de carbone. 1 C et 2 O de chaque côté."
   },
   {
     q: "Dans C₅H₁₂ + 8 O₂ → 5 CO₂ + 6 H₂O, que sont les nombres 8, 5 et 6 ?",
     choices: ["Des indices", "Des coefficients", "Des numéros atomiques", "Des nombres de masse"],
     answer: 1,
-    why: "Les coefficients, écrits devant les formules, servent à équilibrer. Les indices sont les petits chiffres dans les formules.",
-    recent: true
+    why: "Les coefficients, écrits devant les formules, servent à équilibrer. Les indices sont les petits chiffres dans les formules."
   },
   {
     q: "Quels coefficients équilibrent C₅H₁₂ + … O₂ → … CO₂ + … H₂O ?",
     choices: ["8, 5 et 6", "5, 5 et 12", "6, 5 et 8", "8, 6 et 5"],
     answer: 0,
-    why: "C : 5 = 5. H : 12 = 6 × 2. O : 8 × 2 = 16 = 5 × 2 + 6.",
-    recent: true
+    why: "C : 5 = 5. H : 12 = 6 × 2. O : 8 × 2 = 16 = 5 × 2 + 6."
   },
   {
     q: "Que veut dire « une équation de réaction est équilibrée » ?",
     choices: ["Il y a autant de molécules à gauche qu’à droite", "Mêmes atomes, en même nombre, de chaque côté", "Il y a autant de réactifs que de produits formés", "Les coefficients sont tous égaux à 1"],
     answer: 1,
-    why: "Les mêmes atomes figurent, en même nombre, dans les réactifs et dans les produits.",
-    recent: true
+    why: "Les mêmes atomes figurent, en même nombre, dans les réactifs et dans les produits."
   },
   {
     q: "L’équation C₅H₁₂ + O₂ → CO₂ + H₂O est-elle équilibrée ?",
     choices: ["Oui, puisque les atomes sont tous présents des deux côtés", "Non : par exemple 5 C à gauche et 1 seul à droite", "Oui, car il y a deux réactifs et deux produits", "Non : il manque le carbone dans les produits"],
     answer: 1,
-    why: "Les atomes sont les mêmes mais pas en même nombre. Il faut les coefficients 8, 5 et 6.",
-    recent: true
+    why: "Les atomes sont les mêmes mais pas en même nombre. Il faut les coefficients 8, 5 et 6."
   },
   {
     q: "Pour équilibrer une équation, que ne faut-il jamais modifier ?",
     choices: ["Les coefficients devant les formules", "Les indices dans les formules", "L’ordre des réactifs", "Le sens de la flèche"],
     answer: 1,
-    why: "Changer un indice, c’est changer de molécule : CO₃ n’est pas CO₂.",
-    recent: true
+    why: "Changer un indice, c’est changer de molécule : CO₃ n’est pas CO₂."
   },
   {
     q: "Qui a dit « Rien ne se perd, rien ne se crée, tout se transforme » ?",
     choices: ["Rutherford", "Lavoisier", "Thomson", "Perrin"],
     answer: 1,
-    why: "Lavoisier, en 1777 d’après le cahier. La phrase résume la conservation de la masse.",
-    recent: true
+    why: "Lavoisier, en 1777 d’après le cahier. La phrase résume la conservation de la masse."
   },
   {
     q: "Que dit la conservation de la masse ?",
     choices: ["La masse des produits formés est toujours plus grande", "Masse des réactifs disparus = masse des produits formés", "La masse des réactifs est toujours plus grande", "La masse diminue car des gaz s’échappent"],
     answer: 1,
-    why: "La masse des réactifs disparus est égale à la masse des produits formés.",
-    recent: true
+    why: "La masse des réactifs disparus est égale à la masse des produits formés."
   },
   {
     q: "12 g de carbone brûlent complètement avec 32 g de dioxygène. Quelle masse de CO₂ se forme ?",
     choices: ["20 g", "44 g", "32 g", "12 g"],
     answer: 1,
-    why: "Conservation de la masse : 12 + 32 = 44 g.",
+    why: "Conservation de la masse : 12 + 32 = 44 g."
+  },
+  {
+    q: "Comment s’appelle l’énergie qu’un système possède du fait de son mouvement ?",
+    choices: ["L’énergie potentielle", "L’énergie thermique", "L’énergie cinétique", "L’énergie mécanique"],
+    answer: 2,
+    why: "L’énergie cinétique est liée au mouvement. L’énergie potentielle, elle, est liée à l’altitude.",
+    recent: true
+  },
+  {
+    q: "Quelle relation donne l’énergie cinétique Ec ?",
+    choices: ["Ec = ½ × m × v", "Ec = m × g × h", "Ec = 2 × m × v²", "Ec = ½ × m × v²"],
+    answer: 3,
+    why: "Ec = ½ × m × v² : la moitié de la masse multipliée par le carré de la vitesse.",
+    recent: true
+  },
+  {
+    q: "Dans Ec = ½ × m × v², en quelles unités s’expriment m et v ?",
+    choices: ["m en kg et v en m/s", "m en g et v en m/s", "m en kg et v en km/h", "m en g et v en km/h"],
+    answer: 0,
+    why: "Masse en kg, vitesse en m/s : on obtient alors Ec en joules (J).",
+    recent: true
+  },
+  {
+    q: "La vitesse d’un système double. Que devient son énergie cinétique ?",
+    choices: ["Elle double", "Elle ne change pas", "Elle est divisée par 2", "Elle quadruple"],
+    answer: 3,
+    why: "Ec est proportionnelle au carré de la vitesse : 2 × 2 = 4.",
+    recent: true
+  },
+  {
+    q: "Quand un véhicule freine, que devient son énergie cinétique ?",
+    choices: ["Elle se transforme en énergie thermique", "Elle se transforme en énergie potentielle", "Elle se transforme en énergie mécanique", "Elle disparaît sans se transformer"],
+    answer: 0,
+    why: "En freinant, l’énergie cinétique se transforme en énergie thermique au niveau des freins.",
+    recent: true
+  },
+  {
+    q: "Pour passer d’une vitesse en km/h à une vitesse en m/s, que fait-on ?",
+    choices: ["On multiplie par 3,6", "On divise par 3,6", "On divise par 60", "On multiplie par 1 000"],
+    answer: 1,
+    why: "km/h ÷ 3,6 → m/s. Dans l’autre sens, m/s × 3,6 → km/h.",
+    recent: true
+  },
+  {
+    q: "Une voiture roule à 72 km/h. Quelle est sa vitesse en m/s ?",
+    choices: ["259,2 m/s", "7,2 m/s", "20 m/s", "12 m/s"],
+    answer: 2,
+    why: "72 ÷ 3,6 = 20 m/s.",
+    recent: true
+  },
+  {
+    q: "Comment s’appelle l’énergie de position que possède un objet placé en altitude ?",
+    choices: ["L’énergie cinétique", "L’énergie de mouvement", "L’énergie thermique", "L’énergie potentielle"],
+    answer: 3,
+    why: "L’énergie potentielle dépend de l’altitude de l’objet par rapport au sol.",
+    recent: true
+  },
+  {
+    q: "Quelle relation donne l’énergie potentielle de pesanteur Ep ?",
+    choices: ["Ep = m × g × h", "Ep = ½ × m × h²", "Ep = m × g / h", "Ep = m × v × h"],
+    answer: 0,
+    why: "Ep = m × g × h, avec m en kg, g en N/kg et h en m.",
+    recent: true
+  },
+  {
+    q: "Quelle valeur de l’intensité de la pesanteur g le cahier donne-t-il ?",
+    choices: ["3,6 N/kg", "9,81 N/kg", "9,81 kg/N", "98,1 N/kg"],
+    answer: 1,
+    why: "g = 9,81 N/kg, parfois arrondi à 10 N/kg.",
+    recent: true
+  },
+  {
+    q: "Quelle relation définit l’énergie mécanique Em ?",
+    choices: ["Em = Ec − Ep", "Em = Ec × Ep", "Em = Ec + Ep", "Em = Ec / Ep"],
+    answer: 2,
+    why: "L’énergie mécanique est la somme de l’énergie potentielle et de l’énergie cinétique.",
+    recent: true
+  },
+  {
+    q: "Pendant une chute libre, comment évoluent l’énergie potentielle Ep et l’énergie cinétique Ec ?",
+    choices: ["Ep augmente et Ec diminue", "Ep diminue et Ec augmente", "Ep et Ec diminuent toutes les deux", "Ep et Ec augmentent toutes les deux"],
+    answer: 1,
+    why: "L’altitude diminue, donc Ep diminue ; la vitesse augmente, donc Ec augmente. L’énergie potentielle est convertie en énergie cinétique.",
+    recent: true
+  },
+  {
+    q: "Au cours d’une chute sans frottements, que fait l’énergie mécanique ?",
+    choices: ["Elle augmente peu à peu", "Elle diminue peu à peu", "Elle s’annule au sol", "Elle reste constante"],
+    answer: 3,
+    why: "Elle se conserve : la diminution de l’énergie potentielle est compensée par l’augmentation de l’énergie cinétique.",
+    recent: true
+  },
+  {
+    q: "Sur le graphique du cahier (chute d’un objet), que représente la courbe qui descend jusqu’à zéro ?",
+    choices: ["L’énergie potentielle Epp", "L’énergie cinétique Ec", "L’énergie mécanique Ec + Epp", "La vitesse de l’objet"],
+    answer: 0,
+    why: "L’altitude diminue pendant la chute, donc l’énergie potentielle diminue. La courbe Ec monte, et Ec + Epp reste presque horizontale.",
+    recent: true
+  },
+  {
+    q: "Un objet de 2 kg se déplace à 3 m/s. Quelle est son énergie cinétique ?",
+    choices: ["3 J", "6 J", "9 J", "18 J"],
+    answer: 2,
+    why: "Ec = ½ × m × v² = ½ × 2 × 3² = ½ × 2 × 9 = 9 J.",
+    recent: true
+  },
+  {
+    q: "Un objet de 2 kg est à 5 m du sol. Avec g = 10 N/kg, quelle est son énergie potentielle ?",
+    choices: ["17 J", "100 J", "250 J", "20 J"],
+    answer: 1,
+    why: "Ep = m × g × h = 2 × 10 × 5 = 100 J.",
     recent: true
   }
 ];
@@ -507,36 +593,31 @@ QUIZ.extra = [
     q: "En quelle année James Chadwick a-t-il découvert le neutron ?",
     choices: ["1897", "1911", "1932", "1935"],
     answer: 2,
-    why: "En bombardant du béryllium avec des particules alpha. L’exercice 22 du manuel raconte l’histoire.",
-    recent: true
+    why: "En bombardant du béryllium avec des particules alpha. L’exercice 22 du manuel raconte l’histoire."
   },
   {
     q: "Combien de neutrons dans l’aluminium 27 (Z = 13) ?",
     choices: ["13", "14", "27", "40"],
     answer: 1,
-    why: "N = A − Z = 27 − 13 = 14.",
-    recent: true
+    why: "N = A − Z = 27 − 13 = 14."
   },
   {
     q: "À quoi sert le carbone 14 ?",
     choices: ["À colorer les précipités", "À dater des restes très anciens", "À mesurer la masse volumique des roches", "À conduire le courant dans les solutions"],
     answer: 1,
-    why: "C’est un isotope radioactif qui se transforme lentement.",
-    recent: true
+    why: "C’est un isotope radioactif qui se transforme lentement."
   },
   {
     q: "Quelle est la demi-vie du carbone 14, utilisé pour dater ?",
     choices: ["573 ans", "5 730 ans", "57 300 ans", "5,73 millions d’années"],
     answer: 1,
-    why: "Tous les 5 730 ans, la moitié des noyaux de carbone 14 s’est transformée en azote 14.",
-    recent: true
+    why: "Tous les 5 730 ans, la moitié des noyaux de carbone 14 s’est transformée en azote 14."
   },
   {
     q: "Quel isotope est utilisé dans les centrales nucléaires ?",
     choices: ["L’uranium 234", "L’uranium 235", "L’uranium 238", "Le carbone 14"],
     answer: 1,
-    why: "92 protons et 143 neutrons. Sa fission libère de l’énergie.",
-    recent: true
+    why: "92 protons et 143 neutrons. Sa fission libère de l’énergie."
   },
   {
     q: "Quand un atome devient un ion, qu’est-ce qui change ?",
@@ -572,35 +653,72 @@ QUIZ.extra = [
     q: "Pourquoi le sel NaCl n’est-il pas une molécule ?",
     choices: ["Parce qu’il contient deux sortes d’atomes différents", "C’est un cristal ionique, un empilement d’ions", "Parce qu’il se dissout dans l’eau", "Parce que ses atomes ne sont pas reliés"],
     answer: 1,
-    why: "NaCl est un empilement d’ions Na⁺ et Cl⁻. La formule donne seulement la proportion des ions.",
-    recent: true
+    why: "NaCl est un empilement d’ions Na⁺ et Cl⁻. La formule donne seulement la proportion des ions."
   },
   {
     q: "Dans un modèle moléculaire, de quelle couleur est l’atome d’oxygène ?",
     choices: ["Noir", "Blanc", "Rouge", "Bleu"],
     answer: 2,
-    why: "C noir, H blanc, O rouge, N bleu, Cl vert.",
-    recent: true
+    why: "C noir, H blanc, O rouge, N bleu, Cl vert."
   },
   {
     q: "Quel gaz dangereux se forme lors d’une combustion incomplète ?",
     choices: ["Le dioxyde de carbone CO₂", "Le monoxyde de carbone CO", "Le diazote N₂", "Le dioxygène O₂"],
     answer: 1,
-    why: "Par manque de dioxygène. Le CO est invisible, inodore et très toxique.",
-    recent: true
+    why: "Par manque de dioxygène. Le CO est invisible, inodore et très toxique."
   },
   {
     q: "Avec quoi teste-t-on la présence de dioxyde de carbone ?",
     choices: ["Le nitrate d’argent, qui noircit", "L’eau de chaux, qui se trouble", "La soude", "Une flamme qui s’éteint"],
     answer: 1,
-    why: "Le CO₂ trouble l’eau de chaux, qui devient blanchâtre.",
-    recent: true
+    why: "Le CO₂ trouble l’eau de chaux, qui devient blanchâtre."
   },
   {
     q: "Qu’est-il arrivé à Lavoisier en 1794 ?",
     choices: ["Il a reçu le prix Nobel", "Il a été guillotiné", "Il a publié son traité", "Il a découvert l’oxygène"],
     answer: 1,
-    why: "Pendant la Révolution. Son Traité élémentaire de chimie date de 1789.",
+    why: "Pendant la Révolution. Son Traité élémentaire de chimie date de 1789."
+  },
+  {
+    q: "Une voiture de 1 000 kg roule à 72 km/h, soit 20 m/s. Quelle est son énergie cinétique ?",
+    choices: ["10 000 J", "200 000 J", "400 000 J", "2 592 000 J"],
+    answer: 1,
+    why: "Ec = ½ × 1 000 × 20² = 200 000 J, soit 200 kJ. Avec 72 au lieu de 20, on trouverait 2 592 000 J : il faut convertir en m/s.",
+    recent: true
+  },
+  {
+    q: "Sur une même route, la vitesse d’une voiture double. Que devient sa distance de freinage ?",
+    choices: ["Elle double aussi", "Elle reste la même", "Elle est multipliée par 4", "Elle est multipliée par 8"],
+    answer: 2,
+    why: "Les freins doivent transformer toute l’énergie cinétique, proportionnelle au carré de la vitesse : 2 × 2 = 4.",
+    recent: true
+  },
+  {
+    q: "De quoi se compose la distance d’arrêt d’un véhicule ?",
+    choices: ["Distance de réaction + distance de freinage", "Distance de freinage − distance de réaction", "Distance de freinage × temps de réaction", "Distance de réaction, et rien d’autre"],
+    answer: 0,
+    why: "Le véhicule avance pendant que le conducteur réagit (environ 1 s), puis pendant qu’il freine.",
+    recent: true
+  },
+  {
+    q: "Sans frottements, un objet est lâché de 5 m de haut. Avec g = 10 N/kg, à quelle vitesse arrive-t-il au sol ?",
+    choices: ["50 m/s", "5 m/s", "100 m/s", "10 m/s"],
+    answer: 3,
+    why: "m × g × h = ½ × m × v², donc v² = 2 × g × h = 2 × 10 × 5 = 100, et v = 10 m/s (36 km/h). La masse n’intervient pas.",
+    recent: true
+  },
+  {
+    q: "Une balle de 0,5 kg est lâchée à 2 m du sol, sans frottements (g = 10 N/kg). Que vaut son énergie cinétique à mi-hauteur ?",
+    choices: ["0 J", "2,5 J", "5 J", "10 J"],
+    answer: 2,
+    why: "Au départ, Em = Ep = 0,5 × 10 × 2 = 10 J. À 1 m du sol, Ep = 5 J, donc Ec = 10 − 5 = 5 J.",
+    recent: true
+  },
+  {
+    q: "Avec les frottements de l’air, que devient l’énergie mécanique d’un objet qui tombe ?",
+    choices: ["Elle diminue", "Elle augmente", "Elle reste constante", "Elle double"],
+    answer: 0,
+    why: "Une partie est convertie en énergie thermique. L’énergie mécanique ne se conserve que sans frottements.",
     recent: true
   }
 ];

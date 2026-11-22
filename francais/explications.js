@@ -124,5 +124,53 @@ QUIZ.expliquer = [
     reponse: "Œdipe explique l’énigme du Sphinx est une huile sur toile du peintre néo-classique Ingres, peinte en 1808 et conservée au musée du Louvre. Œdipe, nu, en pleine lumière, le pied posé sur un rocher, pointe le doigt vers le Sphinx, tapi dans l’ombre : corps de femme, pattes de lion, ailes d’aigle. Au sol, des ossements de victimes ; au fond, un compagnon s’enfuit et l’on aperçoit Thèbes. Le tableau montre la victoire de l’intelligence humaine sur l’irrationnel, mais cette victoire n’est qu’apparente : Œdipe a déjà tué son père Laïos (le parricide) et va épouser sa mère Jocaste (l’inceste).",
     cles: ["1808", "Louvre", "lumière", "corps de femme", "Thèbes", "apparente"],
     recent: true
+  },
+  {
+    q: "Explique comment réunir deux phrases en une seule grâce à une proposition subordonnée relative. Prends un exemple dans le mythe d’Œdipe.",
+    reponse: "La première phrase devient la proposition principale, et la seconde une proposition subordonnée relative. Dans la seconde, on repère le mot qui reprend l’antécédent et on le remplace par un pronom relatif, placé juste après cet antécédent. Par exemple, « Œdipe a épousé Jocaste. Elle était sa mère. Il a eu quatre enfants avec elle. » devient : « Œdipe a épousé Jocaste, qui était sa mère et avec laquelle il a eu quatre enfants. » Le sujet « elle » est remplacé par qui, et « avec elle » par avec laquelle. Le mot antécédent vient du latin ante, « avant » : c’est le nom placé juste avant la relative.",
+    cles: ["proposition principale", "subordonnée relative", "antécédent", "pronom relatif", "avec laquelle"],
+    recent: true
+  },
+  {
+    q: "Comment choisir un pronom relatif composé ? Donne des exemples.",
+    reponse: "Un pronom relatif composé, comme lequel, duquel ou auquel, s’accorde en genre et en nombre avec son antécédent. Il faut aussi repérer la préposition demandée par le verbe ou par l’expression. Avec « à », on obtient auquel, à laquelle, auxquels, auxquelles : « les tragédies auxquelles les spectateurs assistaient », car on assiste à une tragédie. Avec « de », on obtient duquel, de laquelle, desquels, desquelles : « l’espace au centre duquel le chœur évoluait ». Avec les autres prépositions, on garde lequel, laquelle, lesquels, lesquelles : « des chaussures avec lesquelles les acteurs se grandissaient ».",
+    cles: ["genre et en nombre", "antécédent", "préposition", "auxquelles", "duquel"],
+    recent: true
+  },
+  {
+    q: "Résume la scène entre Œdipe et le devin Tirésias dans Œdipe roi de Sophocle.",
+    reponse: "Thèbes est ravagée par la peste : pour apaiser la colère d’Apollon, il faut retrouver et châtier l’assassin de Laïos. Œdipe supplie donc le devin aveugle Tirésias de l’aider. Mais Tirésias refuse de parler : « De moi, tu ne sauras rien. » Œdipe s’emporte et l’accuse d’avoir lui-même tramé le crime. Poussé à parler, le devin lui dit alors la vérité : « c’est toi l’assassin cherché ». Œdipe refuse de l’entendre, le traite de charlatan et se moque de sa cécité.",
+    cles: ["peste", "assassin de Laïos", "Tirésias", "refuse de parler", "charlatan"],
+    recent: true
+  },
+  {
+    q: "En quoi la violence d’Œdipe face à Tirésias traduit-elle son déni et son aveuglement ?",
+    reponse: "La colère d’Œdipe est d’abord le signe de son déni, c’est-à-dire de son refus d’entendre une vérité insupportable. Ses répliques deviennent courtes et vives, pleines de points d’exclamation et d’interrogation, d’insultes et de menaces. En accusant le devin, il cherche à se protéger d’une révélation qu’il refuse d’admettre : il est lui-même le coupable qu’il recherche. Cette agressivité montre aussi son aveuglement : pris au piège de son orgueil, il oppose les ténèbres où vit Tirésias à la clarté du jour qu’il voit lui-même. C’est l’ironie tragique : le devin, bien qu’aveugle, détient la force du vrai, tandis qu’Œdipe, qui croit tout voir, agit sans le savoir. Sa violence n’est donc pas une preuve de force, mais le symptôme de sa faiblesse face au destin.",
+    cles: ["déni", "vérité insupportable", "orgueil", "ironie tragique", "force du vrai", "faiblesse face au destin"],
+    recent: true
+  },
+  {
+    q: "Présente le vocabulaire de la colère : cite plusieurs mots et explique leurs nuances.",
+    reponse: "La colère a plusieurs degrés et plusieurs nuances. L’irritation est une colère mêlée d’impatience, et l’exaspération une irritation extrême. L’indignation est la colère que l’on ressent devant une injustice ; la révolte est un sursaut de colère et de résistance. La fureur et la rage désignent une colère extrême, qui fait perdre le contrôle de soi, et l’emportement une colère incontrôlée et véhémente. Le courroux est un terme littéraire. Enfin, subir les foudres de quelqu’un, c’est essuyer ses reproches : dans la scène étudiée, Tirésias subit les foudres d’Œdipe.",
+    cles: ["impatience", "indignation", "injustice", "fureur", "courroux", "foudres"],
+    recent: true
+  },
+  {
+    q: "Quels liens de temps peut-on établir entre deux faits ? Donne un exemple pour chacun.",
+    reponse: "Entre deux faits, on peut établir trois liens de temporalité. La simultanéité : les deux faits se passent en même temps, comme dans « Tandis que la peste sévit à Thèbes, Créon va à Delphes interroger la prêtresse d’Apollon ». L’antériorité : le fait principal précède l’autre, comme dans « Avant de vaincre le Sphinx, Œdipe avait déjà tué son père ». La postériorité : le fait principal suit l’autre, comme dans « Après avoir vaincu le Sphinx, Œdipe est proclamé roi de Thèbes et épouse sa mère ».",
+    cles: ["simultanéité", "antériorité", "postériorité", "fait principal"],
+    recent: true
+  },
+  {
+    q: "Explique la différence entre la cause, la conséquence, l’opposition et la concession, avec des exemples sur Œdipe.",
+    reponse: "Ce sont quatre liens logiques entre deux faits. La cause donne la raison du fait principal : « Œdipe subit la punition promise, parce qu’il est coupable. » La conséquence en donne le résultat : « Œdipe est coupable, de sorte qu’il subit lui-même la punition promise. » L’opposition met face à face deux faits contraires : « Œdipe est coupable, alors que celui qu’il suspecte de complot, Créon, est innocent. » La concession relie deux faits dont l’un aurait dû empêcher l’autre, et qui pourtant coexistent : « Œdipe ne comprend pas la vérité, bien que le devin Tirésias la lui ait expliquée clairement. »",
+    cles: ["parce qu’", "de sorte qu’", "alors que", "bien que", "coexistent"],
+    recent: true
+  },
+  {
+    q: "Quelle est la différence entre des propositions juxtaposées, coordonnées et subordonnées ?",
+    reponse: "Quand une phrase contient deux propositions, elles peuvent être indépendantes ou non. Elles sont indépendantes si elles sont juxtaposées, c’est-à-dire séparées par une simple ponctuation : « Œdipe aime ses enfants ; il ne veut plus les voir. » Elles le sont aussi si elles sont coordonnées par mais, ou, et, donc, or, ni, car. En revanche, si elles sont reliées par un mot subordonnant, l’une est la proposition principale et l’autre la proposition subordonnée : « Bien qu’Œdipe aime ses enfants, il ne veut plus les voir. » Ici, « bien que » est le mot subordonnant, et la subordonnée exprime la concession.",
+    cles: ["indépendantes", "juxtaposées", "coordonnées", "mot subordonnant", "proposition principale"],
+    recent: true
   }
 ];
