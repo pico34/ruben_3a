@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 404 318" role="img" aria-labelledby="titre description" font-family="Arial, sans-serif" font-size="18" fill="#243748">
+  <title id="titre">Énergies pendant la chute d’un objet</title>
+  <desc id="description">D’après le relevé du cahier, l’énergie potentielle diminue, l’énergie cinétique augmente et leur somme reste voisine de 0,52 joule. Les deux courbes se croisent vers 0,18 seconde à 0,26 joule.</desc>
+  <rect width="404" height="318" fill="white"/>
+  <g stroke="#d9e2eb" fill="none">
+    <path d="M56 62H376 M56 102H376 M56 142H376 M56 182H376 M56 222H376"/>
+    <path d="M136 54V262 M216 54V262 M296 54V262 M376 54V262"/>
+  </g>
+  <path d="M56 37V262H392 M51 45L56 36L61 45 M384 257L393 262L384 267" fill="none" stroke="#243748" stroke-width="2" stroke-linejoin="round"/>
+  <text x="14" y="23" font-weight="bold">Énergie (J)</text>
+  <text x="385" y="309" text-anchor="end" font-weight="bold">Temps (s)</text>
+  <g text-anchor="end">
+    <text x="45" y="68">0,5</text>
+    <text x="45" y="108">0,4</text>
+    <text x="45" y="148">0,3</text>
+    <text x="45" y="188">0,2</text>
+    <text x="45" y="228">0,1</text>
+    <text x="45" y="268">0</text>
+  </g>
+  <g text-anchor="middle">
+    <text x="56" y="285">0</text>
+    <text x="136" y="285">0,1</text>
+    <text x="216" y="285">0,2</text>
+    <text x="296" y="285">0,3</text>
+    <text x="376" y="285">0,4</text>
+  </g>
+  <g fill="none" stroke-width="4" stroke-linecap="round">
+    <path d="M56 54H360" stroke="#1f6b45" stroke-dasharray="10 7"/>
+    <path d="M56 62C108 75 154 123 200 158S309 262 360 262" stroke="#1d4e89"/>
+    <path d="M56 254C108 241 154 193 200 158S309 54 360 54" stroke="#9c2f2f"/>
+  </g>
+  <g font-size="20" font-weight="bold">
+    <text x="365" y="35" text-anchor="end" fill="#1f6b45">E<tspan dy="5" font-size="16">m</tspan><tspan dy="-5"> = E</tspan><tspan dy="5" font-size="16">c</tspan><tspan dy="-5"> + E</tspan><tspan dy="5" font-size="16">pp</tspan></text>
+    <text x="86" y="119" fill="#1d4e89">E<tspan dy="5" font-size="16">pp</tspan></text>
+    <text x="86" y="204" fill="#9c2f2f">E<tspan dy="5" font-size="16">c</tspan></text>
+  </g>
+  <path d="M139 158H200V262" fill="none" stroke="#52677b" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <circle cx="200" cy="158" r="5" fill="white" stroke="#243748" stroke-width="3"/>
+  <text x="74" y="164" font-weight="bold">0,26 J</text>
+</svg>

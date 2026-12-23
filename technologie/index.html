@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,680&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../cahier.css?v=26" />
+  <link rel="stylesheet" href="../cahier.css?v=27" />
 </head>
 <body data-vue="complet" data-matiere="technologie">
   <div class="wrap">
@@ -133,22 +133,11 @@
         <article class="card" data-recent>
           <span class="tag">Séquence 1 · séance 2 · fiche ressource</span>
           <h2>Le schéma : les six étapes de la démarche de projet</h2>
-          <p>Titre de la fiche : « Étapes simplifiées de la démarche de projet associées au cycle de vie du produit ». À gauche, un schéma fléché descend de la case « IDÉE » jusqu’à la sixième étape. À droite, un texte explique chaque case.</p>
-          <ol class="timeline">
-            <li><time>Départ</time><p><strong>Idée.</strong> Au départ d’un projet il y a toujours une idée, quelle qu’elle soit.</p></li>
-            <li><time>1</time><p><span class="rouge">Analyser le besoin</span></p></li>
-            <li><time>Validé ?</time><p>Losange « Le besoin est validé ». <strong>Non</strong> : la flèche remonte à la case « IDÉE ». <strong>Oui</strong> : on passe à l’étape 2.</p></li>
-            <li><time>2</time><p><span class="rouge">Réaliser le cahier des charges</span></p></li>
-            <li><time>3</time><p><span class="rouge">Concevoir (Prototype)</span></p></li>
-            <li><time>4</time><p><span class="rouge">Produire</span></p></li>
-            <li><time>5</time><p><span class="rouge">Commercialiser</span></p></li>
-            <li><time>6</time><p><span class="rouge">Éliminer le produit (Recycler)</span></p></li>
-          </ol>
-          <p class="note">Tes annotations sur la fiche : un cœur et « DNB » (le diplôme national du brevet) en haut, donc une fiche à bien connaître ; et « Vb à l’infinitif », pour rappeler que chaque étape se nomme avec un verbe à l’infinitif. Tu as aussi colorié en bleu la case de l’étape 1.</p>
-          <figure class="figure">
-            <img src="../drive/files/1XfuxpL4yJl34lEgZFx3ouk0TLFBJujD4/pages/page-4.png" alt="Fiche ressource : schéma fléché des six étapes de la démarche de projet, de l’idée à l’élimination du produit, avec le texte explicatif de chaque étape surligné en rose" />
-            <figcaption>La fiche ressource de la séance 2 : le schéma des six étapes à gauche, les explications à droite, avec tes mots surlignés.</figcaption>
+          <figure class="figure schema">
+            <img src="demarche-projet.svg" alt="Départ : une idée. 1. Analyser le besoin. S’il n’est pas validé, revenir à l’idée. S’il est validé : 2. Réaliser le cahier des charges. 3. Concevoir un prototype. 4. Produire. 5. Commercialiser. 6. Éliminer le produit (recycler)." width="520" />
+            <figcaption>Si le besoin n’est pas validé, on peut arrêter le projet ou revenir à l’idée de départ pour la modifier. On analyse alors de nouveau le besoin avant de passer à l’étape 2.</figcaption>
           </figure>
+          <p class="note">Pour le brevet (DNB), retiens les six verbes à l’infinitif. L’idée est le point de départ, pas une étape numérotée.</p>
         </article>
 
         <article class="card" data-recent>
@@ -211,10 +200,13 @@
           </ol>
           <p>Ton classement correspond à la fiche ressource : chaque paragraphe reprend les mots de son étape (besoin, fonctions et environnement, solutions et prototypes, fabrication et contrôles, publicité et SAV, recyclage). Quand plusieurs paragraphes portent le même numéro, ils sont rangés ici dans l’ordre de la fiche ressource.</p>
           <p class="note">Dans les cases, tu as écrit les noms en version courte : Analyser, Réaliser, Concevoir, Produire, Commercialiser, Recycler. Les noms complets sont ceux du schéma : Analyser le besoin, Réaliser le cahier des charges, Concevoir (Prototype), Produire, Commercialiser, Éliminer le produit (Recycler). Tu as surligné en bleu « prototypes », « pour les fabriquer », « les conditions », « endroit » et « environnement », et souligné « effectuer des contrôles (dimensions, caractéristiques, qualité…) ».</p>
-          <figure class="figure">
-            <img src="../drive/files/1XfuxpL4yJl34lEgZFx3ouk0TLFBJujD4/pages/page-5.png" alt="Fiche élève n° 1 : le texte en désordre sur la démarche de projet de la voiture, avec un numéro d’étape entouré dans chaque paragraphe et le nom des six étapes écrit dans les cases de gauche" />
-            <figcaption>La fiche élève n° 1 : le texte en désordre, tes numéros entourés à droite de chaque paragraphe et les six étapes nommées à gauche.</figcaption>
-          </figure>
+          <details class="source-cahier">
+            <summary>Voir le document original : les paragraphes de l’exercice sur la voiture</summary>
+            <figure class="figure">
+              <img loading="lazy" src="../drive/files/1XfuxpL4yJl34lEgZFx3ouk0TLFBJujD4/pages/page-5.png" alt="Fiche élève n° 1 : le texte en désordre sur la démarche de projet de la voiture, avec un numéro d’étape entouré dans chaque paragraphe et le nom des six étapes écrit dans les cases de gauche" />
+              <figcaption>La fiche élève n° 1 : le texte en désordre, tes numéros entourés à droite de chaque paragraphe et les six étapes nommées à gauche.</figcaption>
+            </figure>
+          </details>
         </article>
 
         <article class="card" data-recent>
@@ -287,6 +279,6 @@
     </footer>
   </div>
 
-  <script src="../cahier.js?v=26"></script>
+  <script src="../cahier.js?v=27"></script>
 </body>
 </html>

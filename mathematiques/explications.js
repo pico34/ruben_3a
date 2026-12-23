@@ -95,9 +95,9 @@ QUIZ.expliquer = [
     cles: ["même base", "ajoute les exposants", "soustrait les exposants", "multiplie les exposants", "7³ × 7² = 7⁵"]
   },
   {
-    q: "Qu’est-ce que l’écriture scientifique d’un nombre, et comment la trouve-t-on ?",
-    reponse: "C’est l’écriture a × 10ᵏ, avec 1 ≤ a < 10 et k un entier relatif : un seul chiffre non nul avant la virgule, puis une puissance de dix. Pour la trouver, on place la virgule juste après le premier chiffre non nul, puis on compte de combien de rangs on l’a déplacée. Pour 149 597 870 km, la virgule recule de 8 rangs : 1,49 × 10⁸ km. Pour 0,000 000 000 126 m, elle avance de 10 rangs : 1,26 × 10⁻¹⁰ m, exposant négatif.",
-    cles: ["a × 10ᵏ", "1 ≤ a < 10", "premier chiffre non nul", "rangs", "1,49 × 10⁸"]
+    q: "Qu’est-ce que l’écriture scientifique d’un nombre strictement positif, et comment la trouve-t-on ?",
+    reponse: "C’est l’écriture a × 10ᵏ, avec 1 ≤ a < 10 et k un entier relatif : un seul chiffre non nul avant la virgule, puis une puissance de dix. Pour la trouver, on place la virgule juste après le premier chiffre non nul, puis on compte de combien de rangs on l’a déplacée. Pour 149 597 870 km, la virgule recule de 8 rangs : 1,4959787 × 10⁸ km. Pour 0,000 000 000 126 m, elle avance de 10 rangs : 1,26 × 10⁻¹⁰ m, exposant négatif.",
+    cles: ["a × 10ᵏ", "1 ≤ a < 10", "premier chiffre non nul", "rangs", "1,4959787 × 10⁸"]
   },
   {
     q: "À quoi servent les préfixes comme giga ou nano ? Donne un exemple de chaque.",
@@ -143,6 +143,48 @@ QUIZ.expliquer = [
     q: "Explique l’erreur : « −3z(9 − 3z) = −27z − 9z² ».",
     reponse: "Le début est juste : −3z × 9 = −27z. L’erreur est dans le second produit : on multiplie −3z par −3z. Or −3 × (−3) = +9, car le produit de deux nombres négatifs est positif, et z × z = z² : on obtient donc −3z × (−3z) = +9z². Le bon résultat est −27z + 9z². C’est pour cela que la fiche prévient « Attention aux signes » : dans le tableau, on recopie chaque terme de la parenthèse avec son signe avant de multiplier.",
     cles: ["−3z × 9 = −27z", "deux nombres négatifs", "positif", "+9z²", "−27z + 9z²", "avec son signe"],
+    recent: true
+  },
+  {
+    q: "Qu’est-ce qu’un algorithme ? Explique comment Scratch peut transformer un nombre saisi en un résultat.",
+    reponse: "Un algorithme est une suite ordonnée d’instructions pour accomplir une tâche. Dans Scratch, j’assemble les blocs pour former un script. Avec « demander et attendre », je récupère le nombre saisi dans le bloc réponse. Je mets la variable n à cette valeur, puis je répète trois fois « ajouter 2 à n ». Si je pars de 5, la boucle donne 7, puis 9, puis 11. Pour un nombre de départ x, le résultat est x + 6.",
+    cles: ["suite ordonnée d’instructions", "script", "bloc réponse", "variable n", "la boucle", "x + 6"],
+    recent: true
+  },
+  {
+    q: "Dans Scratch, distingue « s’orienter à 90° » et « tourner de 90° vers la droite » pour un lutin qui regarde déjà à droite.",
+    reponse: "S’orienter fixe une direction sur la scène : 90° désigne la droite. Le lutin regarde donc toujours à droite. Tourner dépend de la direction de départ : un quart de tour dans le sens des aiguilles d’une montre le fait passer de 90° à 180°, vers le bas. Dans les deux cas, sa position ne change pas tant qu’il n’avance pas.",
+    cles: ["fixe une direction", "90° désigne la droite", "direction de départ", "180°, vers le bas", "sa position ne change pas"],
+    recent: true
+  },
+  {
+    q: "Comment utilises-tu la double distributivité pour développer et réduire (5x + 3)(2x − 1) ?",
+    reponse: "Je multiplie chaque terme de la première parenthèse par chaque terme de la seconde, avec son signe. Avec 5x, j’obtiens 10x² et −5x. Avec 3, j’obtiens 6x et −3. J’additionne les quatre produits et je réduis les termes de même nature : −5x + 6x = x. Le résultat est 10x² + x − 3.",
+    cles: ["chaque terme", "avec son signe", "quatre produits", "−5x + 6x = x", "10x² + x − 3"],
+    recent: true
+  },
+  {
+    q: "Pourquoi trouve-t-on un double produit dans (a + b)² et dans (a − b)² ? Donne les deux identités.",
+    reponse: "Un carré est un produit de deux facteurs identiques. Dans (a + b)(a + b), les deux produits croisés sont ab et ba. Leur somme est 2ab, le double produit. Donc (a + b)² = a² + 2ab + b². Dans (a − b)(a − b), les produits croisés valent chacun −ab mais (−b)² = b². Ainsi (a − b)² = a² − 2ab + b².",
+    cles: ["deux facteurs identiques", "produits croisés", "double produit", "a² + 2ab + b²", "(−b)² = b²", "a² − 2ab + b²"],
+    recent: true
+  },
+  {
+    q: "Explique pourquoi (a + b)(a − b) et (a − b)² ne se développent pas de la même façon.",
+    reponse: "Dans le produit de la somme par la différence, j’obtiens a² − ab + ab − b². Les termes −ab et +ab sont opposés : ils s’annulent. Il reste la différence des carrés, a² − b². Dans le carré de la différence, les deux termes en ab ont le même signe et le dernier terme est un carré. Le résultat est a² − 2ab + b².",
+    cles: ["a² − ab + ab − b²", "ils s’annulent", "a² − b²", "le même signe", "a² − 2ab + b²"],
+    recent: true
+  },
+  {
+    q: "Comment prouver que deux programmes donnent toujours le même résultat ? Comment réfuter cette conjecture ?",
+    reponse: "Je note x le même nombre de départ et je développe séparément les deux expressions. Si elles ont la même forme développée et réduite, elles sont équivalentes pour tout x. Un essai réussi ne suffit pas : x² et 2x donnent tous deux 4 pour x = 2. En revanche, pour x = 3, j’obtiens 9 et 6. Ce seul contre-exemple suffit à réfuter la conjecture.",
+    cles: ["même nombre de départ", "développe séparément", "même forme développée et réduite", "pour tout x", "9 et 6", "contre-exemple"],
+    recent: true
+  },
+  {
+    q: "Comment reconnais-tu deux triangles semblables ? Explique comment passer de l’un à l’autre.",
+    reponse: "Les angles correspondants ont la même mesure. On peut aussi vérifier que les côtés correspondants sont proportionnels. Pour trouver le coefficient, je divise une longueur d’arrivée par la longueur de départ correspondante, dans la même unité. Si les côtés de 4, 6 et 8 cm deviennent 6, 9 et 12 cm, les trois rapports valent 1,5. C’est un agrandissement. En sens inverse, le coefficient est 4/6 = 2/3 : c’est une réduction.",
+    cles: ["angles correspondants", "même mesure", "côtés correspondants sont proportionnels", "longueur d’arrivée", "agrandissement", "réduction"],
     recent: true
   },
 ];

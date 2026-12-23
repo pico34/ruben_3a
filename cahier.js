@@ -2,6 +2,7 @@
   const MATIERES = [
     { slug: "histoire-geographie", nom: "Histoire" },
     { slug: "geographie", nom: "Géographie", court: "Géo" },
+    { slug: "emc", nom: "EMC" },
     { slug: "francais", nom: "Français" },
     { slug: "mathematiques", nom: "Maths" },
     { slug: "physique-chimie", nom: "Physique-chimie" },
@@ -133,11 +134,10 @@
       });
       haut.appendChild(lienHaut);
       liste.appendChild(haut);
-      let n = 0;
-      document.querySelectorAll(".wrap .card h2").forEach((titre) => {
+      document.querySelectorAll(".wrap .card h2").forEach((titre, index) => {
         if (!titre.offsetParent) return;
-        n += 1;
-        if (!titre.id) titre.id = "titre-" + n;
+        // La numérotation reste unique quand on change de vue ou filtre les nouveautés.
+        if (!titre.id) titre.id = "titre-" + (index + 1);
         const item = el("li");
         const lien = el("a", { href: "#" + titre.id }, titre.textContent);
         const card = titre.closest(".card");
@@ -186,6 +186,37 @@
   }
   mesurer();
   if (window.ResizeObserver) new ResizeObserver(mesurer).observe(barre);
+
+  // La même image vectorielle reste nette dans le cours et en grand format.
+  const schemas = document.querySelectorAll(".schema > img");
+  if (schemas.length) {
+    const lecteur = el("dialog", { class: "lecteur-schema", "aria-label": "Schéma agrandi" });
+    const fermer = el("button", { type: "button" }, "Fermer ×");
+    const cadre = el("div", { tabindex: "0" });
+    const grand = el("img");
+    cadre.appendChild(grand);
+    lecteur.append(fermer, cadre);
+    body.appendChild(lecteur);
+    fermer.addEventListener("click", () => lecteur.close());
+    lecteur.addEventListener("click", (e) => {
+      if (e.target === lecteur) lecteur.close();
+    });
+    schemas.forEach((image) => {
+      const titre = image.closest(".card").querySelector("h2").textContent;
+      const bouton = el("button", {
+        type: "button", class: "ouvrir-schema", "aria-haspopup": "dialog",
+        "aria-label": "Agrandir : " + titre + " — " + image.alt
+      });
+      image.replaceWith(bouton);
+      bouton.append(image, el("span", {}, "Agrandir"));
+      bouton.addEventListener("click", () => {
+        grand.alt = image.alt;
+        grand.src = image.src;
+        lecteur.showModal();
+        cadre.scrollTo(0, 0);
+      });
+    });
+  }
 
   function shuffle(list) {
     const copy = list.slice();

@@ -92,38 +92,32 @@ QUIZ.expliquer = [
   {
     q: "Définis : l’énoncé, l’énonciateur, le destinataire et la situation d’énonciation.",
     reponse: "Un énoncé est ce que dit une personne, à l’écrit ou à l’oral : un message. L’énonciateur, ou émetteur, est celui qui s’exprime ; le destinataire est celui à qui il s’adresse. La situation d’énonciation est l’ensemble des circonstances dans lesquelles le message est émis : qui parle ? à qui ? où ? quand ? dans quel but ? Sans elle, une phrase comme « J’arrive demain. Soyez là pour m’ouvrir ! » reste incompréhensible : on ne sait ni qui arrive, ni quel jour.",
-    cles: ["message", "énonciateur", "destinataire", "circonstances", "qui parle"],
-    recent: true
+    cles: ["message", "énonciateur", "destinataire", "circonstances", "qui parle"]
   },
   {
     q: "Explique la différence entre un énoncé ancré dans la situation d’énonciation et un énoncé coupé, avec un exemple de récit de naissance.",
     reponse: "Un énoncé coupé de la situation d’énonciation se comprend sans connaître les circonstances dans lesquelles il est émis : c’est le cas des récits historiques et des textes documentaires. Pour couper le récit de sa naissance du moment de l’énonciation, on emploie une date précise et le passé simple : « Le 3 mars 1950, je vins au monde dans une petite ville du Nord. » À l’inverse, un énoncé ancré dépend de la situation d’énonciation : il utilise des repères liés au présent et le passé composé, comme « Il y a bien longtemps, je suis venu au monde dans une petite ville du Nord. »",
-    cles: ["coupé", "ancré", "passé simple", "passé composé"],
-    recent: true
+    cles: ["coupé", "ancré", "passé simple", "passé composé"]
   },
   {
     q: "Quelles sont les marques d’énonciation ? Donne des exemples.",
     reponse: "Les marques d’énonciation sont les mots qui renvoient à la situation d’énonciation. Il y a d’abord les marques de personne, qui désignent les interlocuteurs : les pronoms personnels je, tu, nous, vous, mais aussi les déterminants et pronoms possessifs correspondants, mon, ma, les nôtres, les vôtres. Il y a ensuite les marques de lieu ou de temps : ici, maintenant, hier, demain, la semaine dernière, la semaine prochaine. Ces mots changent de sens selon qui parle, où et quand.",
-    cles: ["marques de personne", "je", "possessifs", "marques de lieu ou de temps", "demain"],
-    recent: true
+    cles: ["marques de personne", "je", "possessifs", "marques de lieu ou de temps", "demain"]
   },
   {
     q: "Raconte le mythe d’Œdipe en quelques phrases.",
     reponse: "Laïos, roi de Thèbes, abandonne son fils parce que l’oracle a prédit que l’enfant le tuerait et épouserait sa mère. Recueilli à Corinthe par Polybe et Mérope, Œdipe apprend la prophétie et fuit pour protéger ceux qu’il croit ses parents. À un carrefour, en Phocide, il tue un vieil homme : Laïos. Il délivre Thèbes du Sphinx en répondant « l’Homme » à son énigme, reçoit la couronne et épouse la reine Jocaste, sa mère. Des années plus tard, la peste frappe la ville ; le devin Tirésias révèle la vérité. Jocaste se pend, Œdipe s’arrache les yeux avec les agrafes d’or de sa robe.",
-    cles: ["Laïos", "Corinthe", "Sphinx", "Jocaste", "Tirésias"],
-    recent: true
+    cles: ["Laïos", "Corinthe", "Sphinx", "Jocaste", "Tirésias"]
   },
   {
     q: "Pourquoi le mythe d’Œdipe illustre-t-il l’idée qu’on n’échappe pas à son destin ?",
     reponse: "Tout le mythe repose sur un paradoxe : chaque personnage tente d’éviter la prophétie de l’oracle, et c’est justement cela qui la réalise. Laïos abandonne son fils pour ne pas être tué par lui : Œdipe grandit donc loin de Thèbes, sans connaître son père. Œdipe fuit Corinthe pour ne pas tuer Polybe, et c’est sur la route de sa fuite qu’il tue Laïos puis épouse Jocaste. En fuyant son destin, Œdipe a couru exactement à sa rencontre : l’être humain ne peut échapper à sa condition.",
-    cles: ["oracle", "fuyant son destin", "à sa rencontre", "condition"],
-    recent: true
+    cles: ["oracle", "fuyant son destin", "à sa rencontre", "condition"]
   },
   {
     q: "Décris le tableau d’Ingres, Œdipe explique l’énigme du Sphinx, et explique ce qu’il représente.",
     reponse: "Œdipe explique l’énigme du Sphinx est une huile sur toile du peintre néo-classique Ingres, peinte en 1808 et conservée au musée du Louvre. Œdipe, nu, en pleine lumière, le pied posé sur un rocher, pointe le doigt vers le Sphinx, tapi dans l’ombre : corps de femme, pattes de lion, ailes d’aigle. Au sol, des ossements de victimes ; au fond, un compagnon s’enfuit et l’on aperçoit Thèbes. Le tableau montre la victoire de l’intelligence humaine sur l’irrationnel, mais cette victoire n’est qu’apparente : Œdipe a déjà tué son père Laïos (le parricide) et va épouser sa mère Jocaste (l’inceste).",
-    cles: ["1808", "Louvre", "lumière", "corps de femme", "Thèbes", "apparente"],
-    recent: true
+    cles: ["1808", "Louvre", "lumière", "corps de femme", "Thèbes", "apparente"]
   },
   {
     q: "Explique comment réunir deux phrases en une seule grâce à une proposition subordonnée relative. Prends un exemple dans le mythe d’Œdipe.",
@@ -171,6 +165,72 @@ QUIZ.expliquer = [
     q: "Quelle est la différence entre des propositions juxtaposées, coordonnées et subordonnées ?",
     reponse: "Quand une phrase contient deux propositions, elles peuvent être indépendantes ou non. Elles sont indépendantes si elles sont juxtaposées, c’est-à-dire séparées par une simple ponctuation : « Œdipe aime ses enfants ; il ne veut plus les voir. » Elles le sont aussi si elles sont coordonnées par mais, ou, et, donc, or, ni, car. En revanche, si elles sont reliées par un mot subordonnant, l’une est la proposition principale et l’autre la proposition subordonnée : « Bien qu’Œdipe aime ses enfants, il ne veut plus les voir. » Ici, « bien que » est le mot subordonnant, et la subordonnée exprime la concession.",
     cles: ["indépendantes", "juxtaposées", "coordonnées", "mot subordonnant", "proposition principale"],
+    recent: true
+  },
+  {
+    q: "Dans Œdipe roi, distingue le messager et le berger. Pourquoi parle-t-on de reconnaissance ?",
+    reponse: "Le messager de Corinthe annonce la mort de Polybe et révèle à Œdipe qu’il a été adopté. Le berger de Thèbes est le vieux serviteur qui lui avait remis le nourrisson. Sous les menaces du roi, il finit par parler. La reconnaissance est le moment où Œdipe découvre sa véritable identité : en enquêtant sur le meurtre de Laïos, il a découvert sa propre histoire.",
+    cles: ["messager de Corinthe", "adopté", "berger de Thèbes", "reconnaissance", "véritable identité"],
+    recent: true
+  },
+  {
+    q: "Comment le rythme d’un dialogue peut-il faire sentir la pression d’un interrogatoire ?",
+    reponse: "Dans une stichomythie, les personnages alternent des répliques très courtes, souvent un vers chacun. Une question suit presque aussitôt la réponse précédente. Le témoin a peu de temps pour réfléchir ou se dérober. Le rythme s’accélère et la tension augmente pour le spectateur.",
+    cles: ["stichomythie", "répliques très courtes", "un vers chacun", "tension"],
+    recent: true
+  },
+  {
+    q: "Comment le dénouement d’Œdipe roi montre-t-il à la fois la fatalité et la liberté du héros ?",
+    reponse: "Dans l’exodos, la partie finale de la tragédie, Œdipe paraît aveugle devant le chœur. Il attribue ses malheurs à Apollon : c’est la part de la fatalité. Mais il précise qu’il a lui-même porté le coup qui lui a ôté la vue. Il assume son geste et demande l’exil. Même dans le malheur, il revendique donc une part de liberté.",
+    cles: ["exodos", "Apollon", "fatalité", "lui-même", "exil", "liberté"],
+    recent: true
+  },
+  {
+    q: "Explique le rôle du chœur dans l’exodos en distinguant le pathétique et la catharsis.",
+    reponse: "Les plaintes d’Œdipe font partager sa souffrance : c’est le registre pathétique. Le chœur éprouve de l’horreur devant le spectacle du roi aveugle et de la compassion pour lui. Il relaie les émotions du public. La catharsis désigne, chez Aristote, la purification des passions du spectateur par la terreur et la pitié.",
+    cles: ["registre pathétique", "horreur", "compassion", "catharsis", "terreur et la pitié"],
+    recent: true
+  },
+  {
+    q: "Distingue modes personnels et impersonnels, puis explique la différence entre mode, temps et valeur.",
+    reponse: "Selon le classement du cours, les modes personnels varient selon la personne : indicatif, subjonctif, impératif et conditionnel. Les modes impersonnels sont l’infinitif, le participe et le gérondif, par exemple « écouter », « écoutant » et « en écoutant ». Dans « Aidez-moi ! », le mode est l’impératif, le temps est le présent et la valeur peut être une supplication si le personnage est en danger.",
+    cles: ["modes personnels", "modes impersonnels", "gérondif", "impératif", "présent", "supplication"],
+    recent: true
+  },
+  {
+    q: "Passe de « Si je savais, je répondrais » à une hypothèse non réalisée dans le passé. Justifie les deux temps.",
+    reponse: "Dans la première phrase, « si je savais » est à l’imparfait de l’indicatif et « je répondrais » au conditionnel présent. Pour imaginer un autre passé, je dis : « Si j’avais su, j’aurais répondu. » La condition est au plus-que-parfait de l’indicatif et la conséquence au conditionnel passé. Je regarde les auxiliaires : « avais » est à l’imparfait, « aurais » au conditionnel présent.",
+    cles: ["imparfait de l’indicatif", "conditionnel présent", "Si j’avais su", "plus-que-parfait", "conditionnel passé"],
+    recent: true
+  },
+  {
+    q: "Présente la situation d’Antigone et de Créon dans la pièce de Jean Anouilh. Que signifient « oui » et « non » pour eux ?",
+    reponse: "Dans Antigone, en 1944, Anouilh reprend une tragédie de Sophocle. Antigone veut donner une sépulture à son frère Polynice malgré l’interdiction de son oncle Créon. En disant « oui » au pouvoir, Créon accepte de maintenir l’ordre dans la cité, même quand sa tâche lui déplaît. Antigone veut garder la liberté de dire « non » au risque de sa vie.",
+    cles: ["1944", "Sophocle", "sépulture", "Polynice", "maintenir l’ordre", "liberté"],
+    recent: true
+  },
+  {
+    q: "Donne quatre fonctions de l’adjectif qualificatif en faisant varier la place et la construction de « calme ».",
+    reponse: "Dans « un témoin calme », l’adjectif est épithète du nom « témoin ». Dans « Calme, le témoin répond », il est détaché par une virgule, en apposition au groupe « le témoin ». Dans « le témoin semble calme », le verbe d’état relie l’attribut du sujet au témoin. Dans « je le trouve calme », « calme » qualifie le pronom « le » : c’est l’attribut du COD.",
+    cles: ["épithète", "apposition", "verbe d’état", "attribut du sujet", "attribut du COD"],
+    recent: true
+  },
+  {
+    q: "Formule une même demande avec trois types de phrases. Précise le mode du verbe à chaque fois.",
+    reponse: "« Attendez votre tour ! » est une phrase de type injonctif à l’impératif. « Vous attendrez votre tour » est de type déclaratif : le futur de l’indicatif sert ici à donner une consigne. « Pourriez-vous attendre votre tour ? » est de type interrogatif : le conditionnel rend la demande plus polie. L’intention reste la même malgré les différences de construction.",
+    cles: ["injonctif", "impératif", "déclaratif", "futur de l’indicatif", "interrogatif", "conditionnel"],
+    recent: true
+  },
+  {
+    q: "Comment interdire l’accès à une salle de quatre façons, en restant dans le type injonctif ?",
+    reponse: "Je peux employer l’impératif pour m’adresser aux visiteurs : « N’entrez pas ! » À la troisième personne, je choisis le subjonctif : « Que personne n’entre ! » Sur un panneau, je peux employer l’infinitif : « Ne pas entrer. » Enfin, « Accès interdit » est une phrase non verbale : aucun verbe n’est à conjuguer.",
+    cles: ["impératif", "troisième personne", "subjonctif", "infinitif", "phrase non verbale"],
+    recent: true
+  },
+  {
+    q: "Au brevet, comment préparer puis écrire une scène de théâtre à partir d’un extrait ?",
+    reponse: "Je relève les contraintes du sujet et le moment de l’action. Au brouillon, je choisis qui parle, à qui et dans quel but. Je prévois une progression des émotions et une fin. Je place le nom du personnage avant chaque réplique. Mes didascalies, au présent, précisent un geste, le ton ou un déplacement sans raconter une autre scène. Je respecte l’unité de temps et je relis à voix haute pour vérifier le rythme.",
+    cles: ["contraintes", "brouillon", "progression", "réplique", "didascalies", "au présent", "unité de temps"],
     recent: true
   }
 ];

@@ -9,10 +9,6 @@ from pathlib import Path
 from urllib.request import Request, urlopen
 
 FOLDER_ID = "1Hf0Bhup5K98DuPfMqAYCZ0nri-MregCO"
-FOLDER_URL = (
-    "https://drive.google.com/drive/folders/"
-    "1Hf0Bhup5K98DuPfMqAYCZ0nri-MregCO?usp=sharing"
-)
 
 ROOT = Path(__file__).resolve().parent
 DRIVE = ROOT / "drive"
@@ -109,7 +105,6 @@ def main() -> None:
 
     status = {
         "folderName": folder_name,
-        "folderUrl": FOLDER_URL,
         "syncedAt": datetime.now().astimezone().isoformat(timespec="minutes"),
         "files": listed,
     }

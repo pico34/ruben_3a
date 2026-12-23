@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 270" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" role="img" aria-labelledby="titre description">
+  <title id="titre">Les tranchées vues en coupe</title>
+  <desc id="description">Dans chaque camp, l’artillerie se trouve derrière la troisième ligne. Les assauts partent des premières lignes, de part et d’autre du no man’s land couvert de barbelés.</desc>
+  <defs>
+    <g id="camp" stroke="currentColor" stroke-width="3" stroke-linejoin="round">
+      <path d="M6 130H54V174H80V130H96V174H122V130H138V174H164V130" fill="none"/>
+      <path d="M6 130H54V174H80V130H96V174H122V130H138V174H164V130V182H6Z" fill="currentColor" fill-opacity=".12" stroke="none"/>
+      <path d="M18 116L43 93L50 101L24 124Z" fill="currentColor"/>
+      <circle cx="20" cy="119" r="10" fill="white"/>
+      <circle cx="20" cy="119" r="3" fill="currentColor" stroke="none"/>
+      <path d="M151 120Q157 77 202 83" stroke="#9c2f2f" stroke-width="4" fill="none"/>
+      <path d="M191 73L205 83L189 91" fill="#9c2f2f" stroke="none"/>
+    </g>
+    <path id="barbeles" d="M0 0l11 11M11 0L0 11" fill="none" stroke="#9c2f2f" stroke-width="3" stroke-linecap="round"/>
+  </defs>
+  <rect width="432" height="270" fill="white"/>
+  <g fill="#1d4e89" font-weight="bold">
+    <text x="58" y="28">Artillerie</text>
+    <text x="216" y="28" fill="#9c2f2f">No man’s land</text>
+    <text x="374" y="28" fill="#1f6b45">Artillerie</text>
+  </g>
+  <g fill="none" stroke-width="2">
+    <path d="M42 37L32 84" stroke="#1d4e89"/>
+    <path d="M390 37L400 84" stroke="#1f6b45"/>
+    <path d="M164 51V41H268V51" stroke="#9c2f2f"/>
+  </g>
+  <use href="#camp" color="#1d4e89"/>
+  <use href="#camp" color="#1f6b45" transform="translate(432 0) scale(-1 1)"/>
+  <path d="M164 130H183Q194 151 205 130H227Q238 151 249 130H268V182H164Z" fill="#9c2f2f" fill-opacity=".08"/>
+  <path d="M164 130H183Q194 151 205 130H227Q238 151 249 130H268" fill="none" stroke="#9c2f2f" stroke-width="3"/>
+  <use href="#barbeles" x="168" y="117"/>
+  <use href="#barbeles" x="210.5" y="117"/>
+  <use href="#barbeles" x="253" y="117"/>
+  <g font-weight="bold">
+    <g fill="#1d4e89">
+      <text x="67" y="201">3ᵉ</text>
+      <text x="109" y="201">2ᵉ</text>
+      <text x="151" y="201">1ʳᵉ</text>
+      <text x="109" y="224">Lignes de tranchées</text>
+    </g>
+    <g fill="#1f6b45">
+      <text x="281" y="201">1ʳᵉ</text>
+      <text x="323" y="201">2ᵉ</text>
+      <text x="365" y="201">3ᵉ</text>
+      <text x="323" y="224">Lignes de tranchées</text>
+    </g>
+  </g>
+  <g fill="#9c2f2f" text-anchor="start">
+    <path d="M83 249H103V243L116 251L103 259V253H83Z"/>
+    <text x="124" y="257">Assauts</text>
+    <use href="#barbeles" x="243" y="245"/>
+    <text x="265" y="257">Barbelés</text>
+  </g>
+</svg>

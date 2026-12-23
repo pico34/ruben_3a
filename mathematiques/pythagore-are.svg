@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 452" role="img" aria-labelledby="titre description"
+     font-family="Arial, sans-serif" font-size="23" font-weight="bold" text-anchor="middle">
+  <title id="titre">Les trois carrés du triangle ARE rectangle en R</title>
+  <desc id="description">Les côtés RE et RA, de longueurs x et y, portent les carrés d’aires x² et y². Sur l’hypoténuse AE de longueur z, le carré a pour aire z², égale à x² + y².</desc>
+  <rect width="400" height="452" fill="white"/>
+
+  <g stroke-width="3" stroke-linejoin="round">
+    <rect x="120" y="280" width="156" height="156" stroke="#1d4e89" fill="#1d4e89" fill-opacity=".1"/>
+    <rect x="16" y="176" width="104" height="104" stroke="#1f6b45" fill="#1f6b45" fill-opacity=".1"/>
+    <polygon points="120,176 224,20 380,124 276,280" stroke="#9c2f2f" fill="#9c2f2f" fill-opacity=".09"/>
+    <path d="M120 261H139V280" stroke="#1d4e89" fill="none"/>
+  </g>
+
+  <g fill="#1d4e89">
+    <text x="107" y="166">A</text>
+    <text x="104" y="305">R</text>
+    <text x="295" y="302">E</text>
+    <text x="198" y="305">x</text>
+    <text x="198" y="370" font-size="34">x²</text>
+  </g>
+  <g fill="#1f6b45">
+    <text x="104" y="234">y</text>
+    <text x="64" y="239" font-size="34">y²</text>
+  </g>
+  <g fill="#9c2f2f">
+    <text x="208" y="218">z</text>
+    <text x="250" y="161" font-size="34">z²</text>
+  </g>
+</svg>

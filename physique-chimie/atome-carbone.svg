@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 408 286" role="img" aria-labelledby="titre description" font-family="Arial, sans-serif" font-size="18" fill="#243748">
+  <title id="titre">L’atome neutre de carbone 12</title>
+  <desc id="description">Le noyau contient six protons positifs et six neutrons sans charge. Les six électrons négatifs autour du noyau compensent la charge des six protons. Le noyau est représenté très agrandi.</desc>
+  <defs>
+    <g id="electron">
+      <circle r="11" fill="#1d4e89"/>
+      <path d="M-5 0H5" stroke="white" stroke-width="2.5"/>
+    </g>
+    <g id="proton">
+      <circle r="10" fill="#9c2f2f"/>
+      <path d="M-5 0H5 M0 -5V5" stroke="white" stroke-width="2"/>
+    </g>
+    <circle id="neutron" r="9" fill="#deeee5" stroke="#1f6b45" stroke-width="2"/>
+  </defs>
+  <rect width="408" height="286" fill="white"/>
+  <text x="204" y="24" text-anchor="middle" font-size="21" font-weight="bold">Atome de carbone 12</text>
+  <circle cx="115" cy="144" r="104" fill="#eff5fb"/>
+  <use xlink:href="#electron" x="49" y="99"/>
+  <use xlink:href="#electron" x="142" y="63"/>
+  <use xlink:href="#electron" x="191" y="116"/>
+  <use xlink:href="#electron" x="179" y="198"/>
+  <use xlink:href="#electron" x="96" y="223"/>
+  <use xlink:href="#electron" x="44" y="174"/>
+  <g transform="translate(115 144)">
+    <use xlink:href="#proton" x="-11" y="-38"/>
+    <use xlink:href="#neutron" x="11" y="-38"/>
+    <use xlink:href="#neutron" x="-22" y="-19"/>
+    <use xlink:href="#proton" y="-19"/>
+    <use xlink:href="#proton" x="22" y="-19"/>
+    <use xlink:href="#neutron" x="-11"/>
+    <use xlink:href="#neutron" x="11"/>
+    <use xlink:href="#proton" x="-22" y="19"/>
+    <use xlink:href="#neutron" y="19"/>
+    <use xlink:href="#proton" x="22" y="19"/>
+    <use xlink:href="#neutron" x="-11" y="38"/>
+    <use xlink:href="#proton" x="11" y="38"/>
+  </g>
+  <path d="M153 63H232" stroke="#1d4e89" stroke-width="1.8"/>
+  <text x="242" y="69" fill="#1d4e89" font-weight="bold">6 électrons</text>
+  <path d="M151 96H159V192H151 M159 144H208L230 122H237" stroke="#52677b" stroke-width="1.8" fill="none"/>
+  <text x="246" y="128" font-weight="bold">Noyau</text>
+  <use xlink:href="#proton" x="250" y="157"/>
+  <text x="270" y="163" fill="#9c2f2f">6 protons</text>
+  <use xlink:href="#neutron" x="250" y="190"/>
+  <text x="270" y="196" fill="#1f6b45">6 neutrons</text>
+  <text x="204" y="274" text-anchor="middle" font-weight="bold">6 charges + et 6 charges − : atome neutre</text>
+</svg>

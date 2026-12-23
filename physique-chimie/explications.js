@@ -169,5 +169,35 @@ QUIZ.expliquer = [
     reponse: "Dans la relation Ec = ½ × m × v², la masse doit être en kg et la vitesse en m/s. On commence donc par convertir la vitesse : pour passer des km/h aux m/s, on divise par 3,6. Ensuite, on met la vitesse au carré, on multiplie par la masse, puis on prend la moitié. Le résultat est une énergie, en joules. Dans l’autre sens, pour passer des m/s aux km/h, on multiplie par 3,6.",
     cles: ["Ec = ½ × m × v²", "convertir", "divise par 3,6", "au carré", "joules", "multiplie par 3,6"],
     recent: true
+  },
+  {
+    q: "Explique comment tu construis une chaîne énergétique. Prends l’exemple d’une lampe qui éclaire et chauffe.",
+    reponse: "Je place le convertisseur au centre : ici, la lampe. La flèche d’entrée indique l’énergie électrique reçue. Je trace deux flèches de sortie : l’une pour l’énergie lumineuse, l’autre pour l’énergie thermique. Pour vérifier le bilan, j’additionne les énergies obtenues : je dois retrouver l’énergie reçue.",
+    cles: ["convertisseur", "flèche d’entrée", "énergie électrique", "deux flèches de sortie", "énergie lumineuse", "énergie thermique"],
+    recent: true
+  },
+  {
+    q: "Dans l’exercice 10, comment la voiture peut-elle avoir plus d’énergie cinétique que la camionnette, deux fois plus lourde ?",
+    reponse: "La voiture a une masse de 1 000 kg et roule à 35 m/s. La camionnette a une masse de 2 000 kg et roule à 20 m/s. Pour comparer les énergies cinétiques, je compare les produits m × v², car le facteur ½ est commun. La vitesse de la voiture est 1,75 fois plus grande. Le carré de ce rapport vaut environ 3,06 : il compense le facteur deux sur la masse. La voiture possède donc 612 500 J, contre 400 000 J pour la camionnette.",
+    cles: ["m × v²", "1,75 fois", "carré de ce rapport", "612 500 J", "400 000 J"],
+    recent: true
+  },
+  {
+    q: "Un véhicule ralentit sans s’arrêter. Comment calcules-tu l’énergie cinétique perdue si la masse est en tonnes et les vitesses en km/h ?",
+    reponse: "Je multiplie la masse en tonnes par 1 000 pour obtenir des kilogrammes. Je divise les deux vitesses par 3,6 pour obtenir des m/s. Je calcule séparément l’énergie initiale et l’énergie finale avec Ec = ½ × m × v². L’énergie perdue est la différence entre les deux énergies, en joules. Comme le véhicule roule encore, son énergie finale n’est pas nulle.",
+    cles: ["par 1 000", "par 3,6", "Ec = ½ × m × v²", "différence entre les deux énergies", "joules"],
+    recent: true
+  },
+  {
+    q: "Comment déduis-tu une vitesse de l’énergie mécanique et de l’altitude, à un point du trajet ?",
+    reponse: "Je repère le niveau de référence utilisé pour mesurer la hauteur h. Je calcule Ep = m × g × h puis Ec = Em − Ep à ce point. Comme Ec = ½ × m × v², je multiplie Ec par deux et je divise par la masse en kg. Je prends la racine carrée de ce quotient : v = √(2 × Ec / m). La vitesse est en m/s. Pour l’exprimer en km/h, je la multiplie par 3,6.",
+    cles: ["niveau de référence", "Ep = m × g × h", "Ec = Em − Ep", "racine carrée", "v = √(2 × Ec / m)", "m/s"],
+    recent: true
+  },
+  {
+    q: "Sur un graphique des énergies, comment vérifies-tu la conservation de l’énergie mécanique ? Que signifie le croisement des courbes Ec et Ep ?",
+    reponse: "Je lis les deux énergies au même instant sur une verticale et je calcule leur somme. Je recommence à plusieurs instants : si la somme reste constante, la courbe de l’énergie mécanique est horizontale. Au croisement, Ec et Ep ont la même valeur. Chacune vaut alors la moitié de l’énergie mécanique.",
+    cles: ["au même instant", "somme reste constante", "horizontale", "même valeur", "la moitié"],
+    recent: true
   }
 ];

@@ -525,6 +525,62 @@ QUIZ.cahier = [
     answer: 1,
     why: "Ep = m × g × h = 2 × 10 × 5 = 100 J.",
     recent: true
+  },
+  {
+    q: "Une lampe éclaire et chauffe. Quelles formes d’énergie indique-t-on sur ses deux flèches de sortie ?",
+    choices: ["Électrique et lumineuse", "Chimique et thermique", "Lumineuse et thermique", "Thermique et électrique"],
+    answer: 2,
+    why: "La lumière et l’échauffement sont les deux effets observés. L’énergie électrique est reçue par la lampe : elle figure sur la flèche d’entrée.",
+    recent: true
+  },
+  {
+    q: "Pour calculer des énergies cinétiques, quelles masses remplacent 1,2 t et 250 g, dans cet ordre ?",
+    choices: ["1 200 kg et 0,25 kg", "1 200 kg et 2,50 kg", "120 kg et 0,025 kg", "120 kg et 0,250 kg"],
+    answer: 0,
+    why: "1,2 × 1 000 = 1 200 kg et 250 ÷ 1 000 = 0,25 kg. Le gramme et la tonne ne se convertissent pas dans le même sens.",
+    recent: true
+  },
+  {
+    q: "Pour un chariot de 40 kg lancé à 27 km/h, quel calcul donne Ec en joules ?",
+    choices: ["½ × 40 × (27 × 3,6)²", "½ × 40 × (27² ÷ 3,6)", "½ × 40 × (27 ÷ 3,6)", "½ × 40 × (27 ÷ 3,6)²"],
+    answer: 3,
+    why: "On convertit d’abord : 27 ÷ 3,6 = 7,5 m/s. Puis on élève cette vitesse au carré : 20 × 7,5² = 1 125 J.",
+    recent: true
+  },
+  {
+    q: "Exercice 10 du cahier : le scooter de 170 kg roule à 19 m/s. Quelle énergie cinétique obtient-on ?",
+    choices: ["61 370 J", "30 685 J", "1 615 J", "3 230 J"],
+    answer: 1,
+    why: "La vitesse est déjà en m/s. On calcule 170 ÷ 2 = 85 et 19² = 361, d’où Ec = 85 × 361 = 30 685 J. Oublier le facteur ½ donnerait 61 370 J.",
+    recent: true
+  },
+  {
+    q: "Dans le cahier, la voiture (1 000 kg à 35 m/s) a plus d’énergie cinétique que la camionnette (2 000 kg à 20 m/s). Quelle grandeur est plus grande pour la voiture ?",
+    choices: ["Le produit m × v", "Le produit m² × v", "Le quotient m / v", "Le produit m × v²"],
+    answer: 3,
+    why: "Le facteur ½ est commun. Pour la voiture, m × v² vaut 1 225 000, contre 800 000 pour la camionnette. Les énergies valent donc 612 500 J et 400 000 J.",
+    recent: true
+  },
+  {
+    q: "Sur une piste sans frottements, Em vaut 65 J. À un passage où Ep vaut 24 J, que vaut Ec ?",
+    choices: ["89 J", "65 J", "41 J", "24 J"],
+    answer: 2,
+    why: "L’énergie mécanique comprend déjà l’énergie de position. On soustrait : Ec = Em − Ep = 65 − 24 = 41 J.",
+    recent: true
+  },
+  {
+    q: "Une luge de 8 kg possède une énergie cinétique de 144 J. Quelle est sa vitesse ?",
+    choices: ["36 m/s", "6 m/s", "12 m/s", "3 m/s"],
+    answer: 1,
+    why: "v² = 2 × Ec / m = 2 × 144 / 8 = 36. La vitesse est la racine carrée de 36, soit 6 m/s.",
+    recent: true
+  },
+  {
+    q: "Sur un graphique, les courbes Ec et Ep se croisent à 18 J. Quelle valeur lit-on alors sur la courbe Em ?",
+    choices: ["36 J", "18 J", "9 J", "0 J"],
+    answer: 0,
+    why: "Au croisement, chacune des deux énergies vaut 18 J au même instant. Leur somme vaut 18 + 18 = 36 J.",
+    recent: true
   }
 ];
 
@@ -719,6 +775,34 @@ QUIZ.extra = [
     choices: ["Elle diminue", "Elle augmente", "Elle reste constante", "Elle double"],
     answer: 0,
     why: "Une partie est convertie en énergie thermique. L’énergie mécanique ne se conserve que sans frottements.",
+    recent: true
+  },
+  {
+    q: "La masse d’un chariot est doublée et sa vitesse divisée par deux. Quelle fraction de son énergie cinétique initiale possède-t-il alors ?",
+    choices: ["Le quart", "La moitié", "Le double", "La totalité"],
+    answer: 1,
+    why: "La masse apporte un facteur 2, la vitesse un facteur (½)² = ¼. Au total, 2 × ¼ = ½.",
+    recent: true
+  },
+  {
+    q: "Au démarrage, un moteur reçoit 4 800 J et l’énergie cinétique du véhicule augmente de 1 200 J. Si le reste sert uniquement à l’échauffement, combien cela représente-t-il ?",
+    choices: ["6 000 J", "1 200 J", "4 800 J", "3 600 J"],
+    answer: 3,
+    why: "Les deux sorties doivent redonner l’entrée : 4 800 − 1 200 = 3 600 J d’énergie thermique.",
+    recent: true
+  },
+  {
+    q: "Une voiture de 1 200 kg ralentit de 20 à 10 m/s. Quelle énergie cinétique a-t-elle perdue ?",
+    choices: ["180 kJ", "240 kJ", "60 kJ", "300 kJ"],
+    answer: 0,
+    why: "Avant : 600 × 20² = 240 000 J. Après : 600 × 10² = 60 000 J. La différence vaut 180 000 J, soit 180 kJ. On soustrait les deux énergies.",
+    recent: true
+  },
+  {
+    q: "Un pendule oscille sans frottements. Il passe à 3 m/s à une certaine hauteur en descendant. À quelle vitesse repasse-t-il à cette hauteur en remontant ?",
+    choices: ["1,5 m/s", "6 m/s", "3 m/s", "9 m/s"],
+    answer: 2,
+    why: "À la même hauteur, Ep est la même. Comme Em se conserve, Ec = Em − Ep est identique aux deux passages. La vitesse a donc la même valeur, même si le sens du mouvement vertical change.",
     recent: true
   }
 ];

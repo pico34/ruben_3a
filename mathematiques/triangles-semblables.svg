@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="0 0 400 374" role="img" aria-labelledby="titre description"
+     font-family="Arial, sans-serif" font-size="21" font-weight="bold" text-anchor="middle">
+  <title id="titre">Agrandissement du triangle ABC en DEF</title>
+  <desc id="description">Les angles portent un arc en A et D, deux arcs en B et E, trois en C et F. Les côtés AC, BC et AB mesurent 4, 6 et 8 cm. Les côtés DF, EF et DE mesurent 6, 9 et 12 cm.</desc>
+  <rect width="400" height="374" fill="white"/>
+
+  <defs>
+    <!-- Base de 200 unités ; les deux autres côtés mesurent 100 et 150 unités. -->
+    <g id="triangle" stroke-width="2.4" stroke-linejoin="round" fill="none">
+      <polygon points="0,0 200,0 68.75,-72.61844" stroke="#1d4e89" fill="#1d4e89" fill-opacity=".05"/>
+      <path d="M24 0A24 24 0 0 0 16.5 -17.4284" stroke="#1f6b45"/>
+      <path d="M176 0A24 24 0 0 1 179 -11.6189 M169 0A31 31 0 0 1 172.875 -15.0078" stroke="#1d4e89"/>
+      <path transform="translate(68.75 -72.61844)" stroke="#9c2f2f"
+            d="M-8.25 8.7142A12 12 0 0 0 10.5 5.8095 M-12.375 13.0713A18 18 0 0 0 15.75 8.7142
+               M-16.5 17.4284A24 24 0 0 0 21 11.6189"/>
+    </g>
+  </defs>
+  <use xlink:href="#triangle" transform="translate(100 118)"/>
+  <use xlink:href="#triangle" transform="translate(50 326) scale(1.5)"/>
+
+  <g fill="#1d4e89">
+    <text x="84" y="126" fill="#1f6b45">A</text>
+    <text x="317" y="126">B</text>
+    <text x="169" y="33" fill="#9c2f2f">C</text>
+    <text x="105" y="70">4 cm</text>
+    <text x="256" y="70">6 cm</text>
+    <text x="200" y="147">8 cm</text>
+
+    <text x="33" y="334" fill="#1f6b45">D</text>
+    <text x="367" y="334">E</text>
+    <text x="153" y="204" fill="#9c2f2f">F</text>
+    <text x="72" y="258">6 cm</text>
+    <text x="274" y="258">9 cm</text>
+    <text x="200" y="356">12 cm</text>
+  </g>
+</svg>

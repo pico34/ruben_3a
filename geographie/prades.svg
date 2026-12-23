@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 484 337" width="968" height="674" font-family="Arial, sans-serif">
+  <title>Évolution de Prades-le-Lez entre 1960 et 2025</title>
+  <desc>Le village de 1960 est à l’est du Lez. En 2025, le bâti a gagné du terrain au nord-est, autour de l’ancien village et sur la rive opposée.</desc>
+  <defs>
+    <clipPath id="cadre"><rect x="10" y="10" width="464" height="182" rx="6"/></clipPath>
+    <pattern id="bati" patternUnits="userSpaceOnUse" width="10" height="10">
+      <path fill="#fffaf3" fill-opacity=".85" d="M0 0H10V10H0Z"/>
+      <circle cx="3" cy="3" r="1.55" fill="#943c30"/>
+      <circle cx="8" cy="8" r="1.55" fill="#943c30"/>
+    </pattern>
+  </defs>
+  <g clip-path="url(#cadre)">
+    <rect width="484" height="202" fill="#fae9a6"/>
+    <path d="M0 4H94Q139 43 154 98L169 148 139 192Q79 126 0 108ZM254 2H327L310 87Z" fill="#96c99c"/>
+    <g stroke="#923e33" stroke-width="1.6" fill="url(#bati)">
+      <path d="M6 25Q118 39 144 129Q147 177 121 171Q57 108 6 80Z"/>
+      <path d="M228 192Q214 80 270 53Q298 51 323 92Q342 102 361 117Q387 135 365 192Z"/>
+      <path d="M352 6Q322 69 344 86Q354 93 367 77Q392 56 485 95V2Z"/>
+    </g>
+    <path d="M265 62Q236 91 245 142Q247 160 261 156L266 131Q284 132 280 112Q278 82 265 62" fill="#79452f"/>
+    <path d="M258 0C257 51 209 43 201 91S163 116 197 202" fill="none" stroke="#2877ac" stroke-width="7"/>
+    <text x="167" y="88" font-size="15" font-weight="bold" fill="#164b76" transform="rotate(-62 167 88)">Le Lez</text>
+    <g transform="translate(434 20)" fill="#1c344d">
+      <circle cx="12" cy="19" r="24" fill="#fff" opacity=".93"/>
+      <text x="12" y="14" text-anchor="middle" font-weight="bold" font-size="14">N</text>
+      <path d="M12 17 20 37 12 33 4 37Z"/>
+    </g>
+    <text x="431" y="166" text-anchor="middle" fill="#193550" font-size="15" font-weight="bold">500 m</text>
+    <path d="M412 172V178H450V172" fill="none" stroke="#193550" stroke-width="2"/>
+  </g>
+  <rect x="10" y="10" width="464" height="182" rx="6" fill="none" stroke="#697c84"/>
+  <g fill="#163550" font-size="16">
+    <g font-weight="bold">
+      <text x="12" y="221">L’urbanisation</text>
+      <text x="242" y="221">Les autres espaces</text>
+    </g>
+    <rect x="13" y="236" width="23" height="16" rx="2" fill="#79452f"/>
+    <text x="46" y="250">Village en 1960</text>
+    <rect x="13" y="267" width="23" height="16" rx="2" fill="url(#bati)" stroke="#923e33"/>
+    <text x="46" y="281">Espaces bâtis en 2025</text>
+    <rect x="242" y="236" width="23" height="16" rx="2" fill="#96c99c"/>
+    <text x="275" y="250">Forêt et garrigue</text>
+    <rect x="242" y="267" width="23" height="16" rx="2" fill="#fae9a6"/>
+    <text x="275" y="281">Espaces agricoles</text>
+    <path d="M242 310q5-10 11-4t12-4" fill="none" stroke="#2877ac" stroke-width="4"/>
+    <text x="275" y="312">Cours d’eau</text>
+  </g>
+</svg>

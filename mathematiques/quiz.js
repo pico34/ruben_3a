@@ -499,16 +499,16 @@ QUIZ.cahier = [
     why: "10³ × 10⁹ = 10¹². « Mille milliards de mille sabords » : 10³ × 10⁹ × 10³ = 10¹⁵."
   },
   {
-    q: "Dans l’écriture scientifique a × 10ᵏ, le nombre a vérifie…",
+    q: "Dans l’écriture scientifique a × 10ᵏ d’un nombre strictement positif, le nombre a vérifie…",
     choices: ["0 ≤ a < 1", "1 ≤ a < 10", "1 < a ≤ 10", "0 < a < 100"],
     answer: 1,
     why: "a a un seul chiffre non nul avant la virgule : 1 ≤ a < 10, et k est un entier relatif."
   },
   {
-    q: "La distance Terre-Soleil, 149 597 870 km, s’écrit en écriture scientifique (arrondie)…",
-    choices: ["1,49 × 10³ km", "1,49 × 10⁹ km", "1,49 × 10⁸ km", "149 × 10⁶ km"],
+    q: "Quelle est l’écriture scientifique de 149 597 870 km, arrondie à trois chiffres significatifs ?",
+    choices: ["1,49 × 10⁸ km", "1,50 × 10⁹ km", "1,50 × 10⁸ km", "1,49 × 10⁷ km"],
     answer: 2,
-    why: "La virgule recule de 8 rangs : 1,49 × 10⁸ = 149 000 000 (149 × 10⁶ n’est pas une écriture scientifique car 149 ≥ 10). Le 10³ barré sur la fiche ne ferait que 1 490 km."
+    why: "149 597 870 = 1,4959787 × 10⁸. Le quatrième chiffre significatif est 5 : on arrondit 1,4959787 à 1,50. Écrire 1,49 serait tronquer."
   },
   {
     q: "En écriture scientifique, le rayon d’un atome de fer (0,000 000 000 126 m) s’écrit…",
@@ -641,6 +641,111 @@ QUIZ.cahier = [
     answer: 2,
     why: "On ajoute l’opposé : −5b + 3 − b² − 6b + 2,1. Puis on réduit : −5b − 6b = −11b et 3 + 2,1 = 5,1.",
     recent: true
+  },
+  {
+    q: "Quelle description correspond à un algorithme ?",
+    choices: ["Une liste des résultats possibles d’un calcul", "Une suite ordonnée de consignes pour une tâche", "Un relevé des valeurs prises par une variable", "Un ensemble de données à saisir au départ"],
+    answer: 1,
+    why: "L’algorithme décrit les actions et leur ordre. Dans Scratch, on les traduit en blocs pour construire un script.",
+    recent: true
+  },
+  {
+    q: "Scratch : un lutin part de (−20 ; 15), s’oriente à 0° puis avance de 30 pas. Où arrive-t-il ?",
+    choices: ["(10 ; 15)", "(−20 ; −15)", "(−50 ; 15)", "(−20 ; 45)"],
+    answer: 3,
+    why: "À 0°, le lutin regarde vers le haut : x reste à −20 et y passe de 15 à 15 + 30 = 45.",
+    recent: true
+  },
+  {
+    q: "Scratch : le lutin regarde à gauche. Il tourne de 90° dans le sens des aiguilles d’une montre. Où regarde-t-il ?",
+    choices: ["Vers le haut", "Vers le bas", "Vers la droite", "Vers la gauche"],
+    answer: 0,
+    why: "La direction de départ est −90°. Un quart de tour dans le sens horaire donne −90° + 90° = 0°, vers le haut.",
+    recent: true
+  },
+  {
+    q: "Scratch : on saisit 7, puis le script exécute « mettre n à réponse » et « répéter 3 fois : ajouter 4 à n ». Combien vaut n à la fin ?",
+    choices: ["11", "12", "19", "33"],
+    answer: 2,
+    why: "On initialise n une seule fois à 7. La boucle ajoute 4 trois fois : 7 → 11 → 15 → 19.",
+    recent: true
+  },
+  {
+    q: "Scratch : « mettre n à 8 ; si n > 8 alors ajouter 3 à n ». Après le test, le script ajoute 2 à n dans tous les cas. Combien vaut n ?",
+    choices: ["11", "10", "13", "8"],
+    answer: 1,
+    why: "8 n’est pas strictement supérieur à 8. On saute l’ajout de 3, puis on exécute l’ajout de 2 : 8 + 2 = 10.",
+    recent: true
+  },
+  {
+    q: "Dans (4x − 3)(2x + 5), quels produits faut-il additionner avant de réduire ?",
+    choices: ["8x² + 20x + 6x − 15", "8x² − 20x − 6x + 15", "8x² + 20x − 6x + 15", "8x² + 20x − 6x − 15"],
+    answer: 3,
+    why: "4x multiplie 2x et 5, puis −3 multiplie 2x et 5. Les deux derniers produits sont négatifs.",
+    recent: true
+  },
+  {
+    q: "Quelle est la forme développée et réduite de (−x + 2)(3 − 5x) ?",
+    choices: ["5x² − 13x + 6", "5x² − 7x + 6", "−5x² − 13x + 6", "5x² + 7x − 6"],
+    answer: 0,
+    why: "−3x + 5x² + 6 − 10x = 5x² − 13x + 6. Le produit de −x par −5x est positif ou nul.",
+    recent: true
+  },
+  {
+    q: "Quelle expression est égale à (3x + 4)² pour tout x ?",
+    choices: ["9x² + 12x + 16", "3x² + 24x + 16", "9x² + 24x + 16", "9x² + 24x + 8"],
+    answer: 2,
+    why: "Le carré de 3x est 9x², le double produit vaut 2 × 3x × 4 = 24x et le carré de 4 vaut 16.",
+    recent: true
+  },
+  {
+    q: "Développe (7 − 2t)².",
+    choices: ["49 − 14t + 4t²", "49 − 28t + 4t²", "49 − 28t − 4t²", "49 + 28t + 4t²"],
+    answer: 1,
+    why: "Le double produit est soustrait : −2 × 7 × 2t = −28t. Le dernier carré est (−2t)² = 4t².",
+    recent: true
+  },
+  {
+    q: "Que vaut (0,5x + 3)(0,5x − 3) après développement et réduction ?",
+    choices: ["0,25x² + 9", "0,50x² − 9", "0,25x² − 6", "0,25x² − 9"],
+    answer: 3,
+    why: "Les termes en x s’annulent. Il reste la différence des carrés : (0,5x)² − 3² = 0,25x² − 9.",
+    recent: true
+  },
+  {
+    q: "Quel programme est équivalent à 3(2x − 1) − (x − 7) pour tout x ?",
+    choices: ["Multiplier par 5 puis ajouter 4", "Multiplier par 5 puis retirer 10", "Multiplier par 7 puis ajouter 4", "Multiplier par 7 puis retirer 10"],
+    answer: 0,
+    why: "3(2x − 1) − (x − 7) = 6x − 3 − x + 7 = 5x + 4. La forme développée et réduite donne les deux opérations.",
+    recent: true
+  },
+  {
+    q: "On affirme que x² + 2 = 3x pour tout x. Quelle paire de valeurs fournit deux contre-exemples ?",
+    choices: ["x = 0 et x = 1", "x = 1 et x = 2", "x = 0 et x = 3", "x = 2 et x = 3"],
+    answer: 2,
+    why: "À 0, on obtient 2 et 0 ; à 3, on obtient 11 et 9. Chacun de ces deux écarts suffit à réfuter l’affirmation. À 1 et à 2, l’égalité est vérifiée.",
+    recent: true
+  },
+  {
+    q: "Deux triangles ont des angles de 35°, 65° et 80° chacun. Que peut-on affirmer de leurs côtés correspondants ?",
+    choices: ["Ils ont tous des longueurs égales", "Ils ont des longueurs proportionnelles", "Leurs longueurs ont le même écart", "Leurs longueurs ont la même somme"],
+    answer: 1,
+    why: "Les trois paires d’angles égaux assurent la similitude. Un même coefficient relie les longueurs, mais il ne vaut pas forcément 1.",
+    recent: true
+  },
+  {
+    q: "Quel triangle est semblable à un triangle de côtés 6, 8 et 10 cm ?",
+    choices: ["9, 11 et 13 cm", "9, 12 et 14 cm", "8, 10 et 12 cm", "9, 12 et 15 cm"],
+    answer: 3,
+    why: "9/6 = 12/8 = 15/10 = 1,5. Il faut le même rapport pour les trois côtés, pas la même différence.",
+    recent: true
+  },
+  {
+    q: "Dans une réduction, un côté de 12 cm devient un côté de 9 cm. Que devient un côté de 16 cm ?",
+    choices: ["12 cm", "13 cm", "21 cm", "15 cm"],
+    answer: 0,
+    why: "Le coefficient de réduction est 9/12 = 0,75. On multiplie 16 par 0,75, ce qui donne 12 cm, au lieu de soustraire 3 cm.",
+    recent: true
   }
 ];
 
@@ -766,10 +871,10 @@ QUIZ.extra = [
     why: "Les ordinateurs comptent en puissances de 2, et 2¹⁰ = 1 024 ≈ 1 000. Officiellement, 1 024 octets, c’est un kibioctet."
   },
   {
-    q: "Quel est l’ordre de grandeur de la distance Terre-Soleil, 1,49 × 10⁸ km ?",
+    q: "Quel est l’ordre de grandeur de la distance Terre-Soleil, environ 1,50 × 10⁸ km ?",
     choices: ["10⁶ km", "10⁸ km", "10¹⁰ km", "10⁹ km"],
     answer: 1,
-    why: "Comme 1,49 est proche de 1, l’ordre de grandeur est donné par la puissance de dix de l’écriture scientifique : 10⁸ km."
+    why: "1,50 est plus proche de 1 que de 10. La distance est de l’ordre de 10⁸ km."
   },
   {
     q: "Développe et réduis (x + 3)(x + 5).",
@@ -811,6 +916,34 @@ QUIZ.extra = [
     choices: ["Les deux expressions sont forcément équivalentes", "C’est bon signe, mais ce n’est pas une preuve", "Le développement contient forcément une erreur", "Il faut refaire le test avec la même valeur"],
     answer: 1,
     why: "Une seule valeur ne prouve rien : x² et 2x valent tous les deux 4 pour x = 2, sans être équivalentes. En revanche, deux résultats différents prouvent une erreur.",
+    recent: true
+  },
+  {
+    q: "Pour calculer 63 × 57 de tête, quelle écriture utilise la différence de deux carrés ?",
+    choices: ["60² + 3²", "60² − 6²", "60² − 3²", "60² + 6²"],
+    answer: 2,
+    why: "63 et 57 sont à 3 de 60 : (60 + 3)(60 − 3) = 60² − 3² = 3 600 − 9 = 3 591.",
+    recent: true
+  },
+  {
+    q: "Quelle décomposition permet de calculer 39² en partant de 40² ?",
+    choices: ["1 600 − 80 + 1", "1 600 − 40 + 1", "1 600 − 80 − 1", "1 600 + 80 − 1"],
+    answer: 0,
+    why: "(40 − 1)² = 40² − 2 × 40 × 1 + 1² = 1 521. On soustrait le double produit et on ajoute le dernier carré.",
+    recent: true
+  },
+  {
+    q: "Scratch : pour tracer un triangle équilatéral en trois pas de même longueur, de quel angle le lutin doit-il tourner entre deux côtés ?",
+    choices: ["60°", "90°", "180°", "120°"],
+    answer: 3,
+    why: "Le lutin effectue trois rotations identiques pour un tour complet : 360° / 3 = 120°. L’angle intérieur, lui, vaut 60°.",
+    recent: true
+  },
+  {
+    q: "Un script trace un triangle de périmètre 54 pas. On multiplie chaque longueur par 1,5 sans changer les rotations. Que devient le périmètre ?",
+    choices: ["36 pas", "81 pas", "72 pas", "57 pas"],
+    answer: 1,
+    why: "La somme des trois longueurs est multipliée par le même coefficient que chaque côté : 54 × 1,5 = 81 pas.",
     recent: true
   }
 ];

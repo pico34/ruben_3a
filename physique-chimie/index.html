@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,680&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../cahier.css?v=26" />
+  <link rel="stylesheet" href="../cahier.css?v=27" />
 </head>
 <body data-vue="complet" data-matiere="physique-chimie">
   <div class="wrap">
@@ -20,7 +20,8 @@
         Partie II, « L’énergie, ses transferts et ses conversions » : le chapitre 4, l’énergie cinétique et l’énergie potentielle.
         Autour du chapitre 2 s’ajoutent les pages du manuel sur le chapitre 9 (« Des atomes aux ions ») et sur le chapitre 13 (« Le noyau atomique »).
         La lecture complète reprend les expériences et les calculs du cahier. La synthèse garde les formules et les résultats.
-        L’extra va plus loin que le cahier, sur les mêmes notions.
+        <strong>23 décembre 2026 · Chapitre 4 :</strong> compare les énergies de trois véhicules, construis une chaîne énergétique et retrouve une vitesse à partir d’une énergie.
+        La vue Complet reprend les deux feuilles de classe ; la vue Extra propose cinq exercices originaux avec corrigés à déplier.
       </p>
       <div class="toolbar" role="group" aria-label="Version de la lecture">
         <button type="button" data-vue="complet" aria-pressed="true">Complet</button>
@@ -123,6 +124,16 @@
             <li>Vitesses : de km/h à m/s, on divise par 3,6 ; de m/s à km/h, on multiplie par 3,6.</li>
           </ul>
         </article>
+        <article class="card" data-recent>
+          <h2>Chapitre 4 — Les réflexes en exercice</h2>
+          <ul class="bullets">
+            <li><strong>Convertir avant de calculer :</strong> 1 t = 1 000 kg ; 1 g = 0,001 kg. Mets la vitesse en m/s avant de l’élever au carré. Arrondis à la fin.</li>
+            <li><strong>Comparer :</strong> à vitesse égale, compare les masses. Si les vitesses diffèrent, compare les produits m × v². Dans le cahier, la voiture a plus d’énergie cinétique que la camionnette pourtant deux fois plus lourde.</li>
+            <li><strong>Tracer une chaîne :</strong> énergie reçue → convertisseur → énergies obtenues. Prévois plusieurs flèches de sortie si nécessaire.</li>
+            <li><strong>Retrouver une vitesse :</strong> choisis la hauteur zéro. Si E<sub>m</sub> se conserve, calcule E<sub>c</sub> = E<sub>m</sub> − E<sub>p</sub> au point étudié, puis <strong>v = √(2 × E<sub>c</sub> / m)</strong> en m/s.</li>
+            <li><strong>Vérifier un graphique :</strong> à chaque instant, les deux valeurs E<sub>c</sub> et E<sub>p</sub> doivent s’additionner pour donner E<sub>m</sub>.</li>
+          </ul>
+        </article>
       </section>
     </div>
 
@@ -148,10 +159,13 @@
           </div>
           <p>Ton observation : l’eau ne se mélange pas avec l’huile. On obtient un mélange hétérogène. L’huile reste au-dessus de l’eau car sa masse volumique est plus petite.</p>
           <p>La grandeur qui explique ce comportement est la masse volumique.</p>
-          <figure class="figure">
-            <img src="../drive/files/105UYypqi8ePc80v-wrX5gILBMHtfbObi/pages/page-01.png" alt="Fiche de masse volumique avec les calculs eau et huile" />
-            <figcaption>Pages 1 et 2 de la fiche, avec les calculs et le schéma du tube à essai.</figcaption>
-          </figure>
+          <details class="source-cahier">
+            <summary>Voir le document original : la masse volumique de l’eau et de l’huile</summary>
+            <figure class="figure">
+              <img loading="lazy" src="../drive/files/105UYypqi8ePc80v-wrX5gILBMHtfbObi/pages/page-01.png" alt="Fiche de masse volumique avec les calculs eau et huile" />
+              <figcaption>Pages 1 et 2 de la fiche, avec les calculs et le schéma du tube à essai.</figcaption>
+            </figure>
+          </details>
         </article>
 
         <article class="card">
@@ -161,10 +175,17 @@
           <p>Sur le schéma du cahier, le volume passe de 12,5 mL à 16 mL. Volume de l’objet : V = 16 − 12,5 = 3,5 mL.</p>
           <p class="note">Retouche : le protocole parle de 80 mL d’eau mais le schéma montre 12,5 mL, à vérifier. Le résultat (6,71 g/mL) est loin de la vraie masse volumique du laiton, environ 8,5 g/mL : il y a sans doute une erreur de lecture du volume.</p>
           <p>ρ = 23,5 / 3,5 ≈ 6,71 g/mL. La masse volumique de cet objet est d’environ 6,71 g/mL.</p>
-          <figure class="figure">
-            <img src="../drive/files/105UYypqi8ePc80v-wrX5gILBMHtfbObi/pages/page-02.png" alt="Schéma du laiton et exercices de masse volumique" />
-            <figcaption>Déplacement d’eau pour le laiton, puis le tableau d’exercices déjà calculé.</figcaption>
+          <figure class="figure schema">
+            <img src="deplacement-laiton.svg" alt="L’eau passe de 12,5 à 16 mL quand on immerge le laiton de 23,5 g. Le volume déplacé est de 3,5 mL." width="520" />
+            <figcaption>Lis le bas du ménisque à hauteur des yeux. Avec les valeurs du dessin du cahier, le volume du laiton est de 16 − 12,5 = 3,5 mL.</figcaption>
           </figure>
+          <details class="source-cahier">
+            <summary>Vérifier les volumes sur la fiche d’origine</summary>
+            <figure class="figure">
+              <img loading="lazy" src="../drive/files/105UYypqi8ePc80v-wrX5gILBMHtfbObi/pages/page-02.png" alt="Le protocole imprimé indique 80 mL, le dessin manuscrit indique 12,5 mL au départ et 16 mL à la fin." />
+              <figcaption>À gauche, le protocole et les lectures notées à la main. À droite, le tableau d’exercices.</figcaption>
+            </figure>
+          </details>
           <h3>Calculs déjà faits sur la fiche</h3>
           <ul class="bullets">
             <li>20 g et 25 mL : ρ = 20 / 25 = 0,8 g/mL.</li>
@@ -188,13 +209,13 @@
             <li>Tous les atomes sont répertoriés dans la classification périodique des éléments. Ils sont classés selon leur numéro atomique Z.</li>
           </ul>
           <p>Z correspond au nombre de protons dans le noyau. Le nombre de nucléons, aussi appelé nombre de masse, est noté A. Le nombre de neutrons est noté N. A = Z + N, donc N = A − Z.</p>
-          <figure class="figure">
-            <img src="../drive/files/105UYypqi8ePc80v-wrX5gILBMHtfbObi/pages/page-07.png" alt="Schéma atomes et noyaux avec protons, neutrons et électrons" />
-            <figcaption>Schéma du cahier. Protons positifs, électrons négatifs, neutrons neutres. Exemple noté : Z = 8, N = 24, A = 32. Retouche : ces valeurs ne correspondent à aucun atome réel (l’oxygène a Z = 8, N = 8, A = 16 ; le soufre a Z = 16, N = 16, A = 32), sans doute mal recopiées.</figcaption>
+          <figure class="figure schema">
+            <img src="atome-carbone.svg" alt="Atome de carbone 12 : six électrons négatifs entourent un noyau de six protons positifs et six neutrons sans charge." width="520" />
+            <figcaption>Le carbone 12 possède 6 protons et 6 électrons : leurs charges se compensent. Le noyau est très agrandi pour distinguer ses 12 nucléons.</figcaption>
           </figure>
-          <figure class="figure">
-            <img src="../drive/files/105UYypqi8ePc80v-wrX5gILBMHtfbObi/pages/page-08.png" alt="Notation symbolique d’un noyau et isotopes du carbone" />
-            <figcaption>Notation <sup>A</sup><sub>Z</sub>X. Les carbones 12, 13 et 14 sont des isotopes de l’élément carbone.</figcaption>
+          <figure class="figure schema">
+            <img src="isotopes-carbone.svg" alt="Les noyaux de carbone 12, 13 et 14 ont tous 6 protons et respectivement 6, 7 et 8 neutrons." width="520" />
+            <figcaption>À gauche de C, lis le nombre de nucléons A en haut et le nombre de protons Z en bas. Pour le carbone 14, cela donne 14 − 6 = 8 neutrons.</figcaption>
           </figure>
           <p>Exemple recopié, l’atome de cuivre : <sup>63</sup><sub>29</sub>Cu. Z = 29, A = 63, N = 63 − 29 = 34 neutrons.</p>
           <p>La feuille d’exercices du chapitre 2, atome de sodium et lingot d’or, est dans le scan. Elle n’est pas encore remplie.</p>
@@ -227,10 +248,13 @@
           <h3>Document 2 : représenter un atome</h3>
           <p>La sphère qui représente un atome est essentiellement constituée de vide. Au centre, un noyau très petit, chargé positivement. Autour, des électrons encore plus petits. Le manuel dessine l’hydrogène (1 charge + au noyau, 1 électron), le carbone (6 et 6) et l’oxygène (8 et 8).</p>
           <p>Questions a à d de l’exploitation (dessiner les modèles de Thomson et de Perrin, dire lequel a été retenu, ce qui distingue des atomes différents, à quoi correspond le numéro Z) : pas encore remplies.</p>
-          <figure class="figure">
-            <img src="../drive/files/1IbUYFUvwp1ojflba3AxFFOnbRs6Ug_-Q/pages/page-3.png" alt="Manuel : représentations des atomes d’hydrogène, de carbone et d’oxygène" />
-            <figcaption>Document 2 du manuel : noyau positif au centre, électrons autour, beaucoup de vide.</figcaption>
-          </figure>
+          <details class="source-cahier">
+            <summary>Voir le document original : les modèles d’atomes</summary>
+            <figure class="figure">
+              <img loading="lazy" src="../drive/files/1IbUYFUvwp1ojflba3AxFFOnbRs6Ug_-Q/pages/page-3.png" alt="Manuel : représentations des atomes d’hydrogène, de carbone et d’oxygène" />
+              <figcaption>Document 2 du manuel : noyau positif au centre, électrons autour, beaucoup de vide.</figcaption>
+            </figure>
+          </details>
         </article>
 
         <article class="card">
@@ -243,10 +267,13 @@
             <li><strong>Le noyau est chargé positivement. Le numéro atomique Z indique le nombre de charges positives du noyau.</strong> Exemple du manuel : le néon, Ne, Z = 10.</li>
             <li><strong>Un atome est électriquement neutre.</strong> La charge positive du noyau est compensée par les charges négatives, portées chacune par un électron.</li>
           </ul>
-          <figure class="figure">
-            <img src="../drive/files/15dViwuvcH7-Oqfo_9WpCy39pO2p9mExZ/pages/page-1.png" alt="Manuel : cours sur la constitution d’un atome et de l’atome à l’ion" />
-            <figcaption>Page 114 du manuel : modèle de l’atome de néon, ions magnésium et chlorure, tableau d’ions.</figcaption>
-          </figure>
+          <details class="source-cahier">
+            <summary>Voir le document original : les atomes et les ions</summary>
+            <figure class="figure">
+              <img loading="lazy" src="../drive/files/15dViwuvcH7-Oqfo_9WpCy39pO2p9mExZ/pages/page-1.png" alt="Manuel : cours sur la constitution d’un atome et de l’atome à l’ion" />
+              <figcaption>Page 114 du manuel : modèle de l’atome de néon, ions magnésium et chlorure, tableau d’ions.</figcaption>
+            </figure>
+          </details>
         </article>
 
         <article class="card">
@@ -286,10 +313,13 @@
             <li>Un ion est un atome ou un groupe d’atomes qui a perdu ou gagné un ou plusieurs électrons. Un ion est électriquement chargé.</li>
             <li>On identifie un ion présent dans une solution en faisant subir un test caractéristique à un échantillon de la solution.</li>
           </ul>
-          <figure class="figure">
-            <img src="../drive/files/15dViwuvcH7-Oqfo_9WpCy39pO2p9mExZ/pages/page-2.png" alt="Manuel : identification d’ions et je retiens l’essentiel" />
-            <figcaption>Page 115 du manuel : eau salée, précipités obtenus avec la soude, l’essentiel et les mots du chapitre.</figcaption>
-          </figure>
+          <details class="source-cahier">
+            <summary>Voir le document original : l’identification des ions</summary>
+            <figure class="figure">
+              <img loading="lazy" src="../drive/files/15dViwuvcH7-Oqfo_9WpCy39pO2p9mExZ/pages/page-2.png" alt="Manuel : identification d’ions et je retiens l’essentiel" />
+              <figcaption>Page 115 du manuel : eau salée, précipités obtenus avec la soude, l’essentiel et les mots du chapitre.</figcaption>
+            </figure>
+          </details>
         </article>
 
         <article class="card">
@@ -327,10 +357,13 @@
           <p>Exemple du manuel : le noyau de l’atome de lithium possède 7 nucléons, dont 3 protons et 4 neutrons.</p>
           <h3>Masse</h3>
           <p>La masse des électrons est négligeable devant celle des nucléons. <strong>Plus de 99 % de la masse d’un atome est concentrée dans son noyau.</strong></p>
-          <figure class="figure">
-            <img src="../drive/files/18RLKWh4ZEfPR7hysB2-CEroYGcWEoU-R/pages/page-1.png" alt="Manuel, page 162 : description du noyau atomique et structure interne du noyau" />
-            <figcaption>Page 162 du manuel : schéma de l’atome et de son noyau (électrons, protons et neutrons = nucléons), puis Z, A, N et le symbole du noyau de cuivre.</figcaption>
-          </figure>
+          <details class="source-cahier">
+            <summary>Voir le document original : le noyau de cuivre</summary>
+            <figure class="figure">
+              <img loading="lazy" src="../drive/files/18RLKWh4ZEfPR7hysB2-CEroYGcWEoU-R/pages/page-1.png" alt="Manuel, page 162 : description du noyau atomique et structure interne du noyau" />
+              <figcaption>Page 162 du manuel : schéma de l’atome et de son noyau (électrons, protons et neutrons = nucléons), puis Z, A, N et le symbole du noyau de cuivre.</figcaption>
+            </figure>
+          </details>
         </article>
 
         <article class="card">
@@ -367,10 +400,13 @@
           </ul>
           <p><strong>Deux atomes sont isotopes s’ils ont le même numéro atomique Z mais des nombres de masse A différents.</strong> Les isotopes d’un même élément ont souvent les mêmes propriétés chimiques, mais des masses différentes, ce qui permet de les différencier.</p>
           <p>Exemple du manuel : le carbone 12 (<sup>12</sup><sub>6</sub>C), le carbone 13 (<sup>13</sup><sub>6</sub>C) et le carbone 14 (<sup>14</sup><sub>6</sub>C) sont des isotopes de l’élément carbone. Tous ont 6 protons ; ils ont respectivement 6, 7 et 8 neutrons.</p>
-          <figure class="figure">
-            <img src="../drive/files/18RLKWh4ZEfPR7hysB2-CEroYGcWEoU-R/pages/page-4.png" alt="Manuel, page 163 : élément chimique, le cuivre sous différentes formes, isotopes du carbone" />
-            <figcaption>Page 163 du manuel : l’élément cuivre sous trois formes (ion Cu<sup>2+</sup>, métal Cu, oxyde CuO) et les modèles des carbones 12, 13 et 14.</figcaption>
-          </figure>
+          <details class="source-cahier">
+            <summary>Voir le document original : les formes du cuivre et les isotopes du carbone</summary>
+            <figure class="figure">
+              <img loading="lazy" src="../drive/files/18RLKWh4ZEfPR7hysB2-CEroYGcWEoU-R/pages/page-4.png" alt="Manuel, page 163 : élément chimique, le cuivre sous différentes formes, isotopes du carbone" />
+              <figcaption>Page 163 du manuel : l’élément cuivre sous trois formes (ion Cu<sup>2+</sup>, métal Cu, oxyde CuO) et les modèles des carbones 12, 13 et 14.</figcaption>
+            </figure>
+          </details>
           <h3>Je retiens l’essentiel</h3>
           <ul class="bullets">
             <li>Le noyau atomique est 100 000 fois plus petit que l’atome. Les nucléons (protons et neutrons) constituent le noyau atomique, qui concentre la quasi-totalité de la masse d’un atome.</li>
@@ -443,10 +479,13 @@
           <p>La matière est un assemblage d’atomes, mais la façon dont ils s’assemblent est très différente suivant le corps considéré.</p>
           <p><strong>Une molécule est formée d’au moins deux atomes reliés ensemble par des liaisons chimiques.</strong></p>
           <p>On représente une molécule par une <strong>formule</strong> et par un <strong>modèle moléculaire</strong>. Dans la formule, le symbole de chaque atome est suivi d’un indice qui donne son nombre : O<sub>2</sub> contient 2 atomes d’oxygène, CO<sub>2</sub> contient 1 atome de carbone et 2 atomes d’oxygène, C<sub>5</sub>H<sub>12</sub> contient 5 atomes de carbone et 12 atomes d’hydrogène. Quand il n’y a qu’un seul atome, on n’écrit pas l’indice 1.</p>
-          <figure class="figure">
-            <img src="../drive/files/1TylPq0spqf860dfoSw-dqLvEnGWYN0QR/pages/page-1.png" alt="Cahier, chapitre 3 : les molécules et la réaction chimique, combustion du carbone" />
-            <figcaption>Page 1 du chapitre 3 : définition de la molécule, modélisation d’une réaction chimique, équation de la combustion complète du carbone.</figcaption>
-          </figure>
+          <details class="source-cahier">
+            <summary>Voir le document original : les molécules et la réaction chimique</summary>
+            <figure class="figure">
+              <img loading="lazy" src="../drive/files/1TylPq0spqf860dfoSw-dqLvEnGWYN0QR/pages/page-1.png" alt="Cahier, chapitre 3 : les molécules et la réaction chimique, combustion du carbone" />
+              <figcaption>Page 1 du chapitre 3 : définition de la molécule, modélisation d’une réaction chimique, équation de la combustion complète du carbone.</figcaption>
+            </figure>
+          </details>
         </article>
 
         <article class="card">
@@ -468,10 +507,13 @@
             <li>Ajuster les <strong>coefficients</strong>, les nombres écrits devant les formules, jusqu’à ce que les comptes soient égaux. Commencer par le carbone et l’hydrogène, finir par l’oxygène.</li>
             <li>Ne jamais changer les <strong>indices</strong> à l’intérieur d’une formule : écrire CO<sub>3</sub> à la place de CO<sub>2</sub>, ce serait changer de molécule.</li>
           </ul>
-          <figure class="figure">
-            <img src="../drive/files/1TylPq0spqf860dfoSw-dqLvEnGWYN0QR/pages/page-2.png" alt="Cahier, chapitre 3 : combustion du pentane et conservation de la masse" />
-            <figcaption>Page 2 du chapitre 3 : les deux équations du pentane, avec les coefficients 8, 5 et 6 en rouge, puis la phrase de Lavoisier et la conclusion.</figcaption>
-          </figure>
+          <details class="source-cahier">
+            <summary>Voir le document original : la combustion du pentane</summary>
+            <figure class="figure">
+              <img loading="lazy" src="../drive/files/1TylPq0spqf860dfoSw-dqLvEnGWYN0QR/pages/page-2.png" alt="Cahier, chapitre 3 : combustion du pentane et conservation de la masse" />
+              <figcaption>Page 2 du chapitre 3 : les deux équations du pentane, avec les coefficients 8, 5 et 6 en rouge, puis la phrase de Lavoisier et la conclusion.</figcaption>
+            </figure>
+          </details>
         </article>
 
         <article class="card">
@@ -548,10 +590,17 @@
             <li>L’altitude de l’objet par rapport au sol diminue, donc son énergie potentielle diminue.</li>
             <li>La vitesse de l’objet augmente, ce qui fait augmenter son énergie cinétique.</li>
           </ul>
-          <figure class="figure">
-            <img src="../drive/files/11zrtxodUIkVZ4P8-rmhO7j5KLcCWIikb/pages/page-2.png" alt="Cahier, chapitre 4 : énergie mécanique et graphique des énergies pendant la chute d’un objet" />
-            <figcaption>Page 2 du chapitre 4 : la relation E<sub>m</sub> = E<sub>c</sub> + E<sub>p</sub>, puis le graphique des énergies E (en J) en fonction du temps t (en s) pendant la chute. Sur le graphique, l’énergie potentielle est notée Epp.</figcaption>
+          <figure class="figure schema">
+            <img src="energies-chute.svg" alt="Pendant la chute, l’énergie potentielle diminue et l’énergie cinétique augmente. Vers 0,18 s, chacune vaut environ 0,26 J. Leur somme reste proche de 0,52 J." width="520" />
+            <figcaption>Courbes simplifiées d’après le cahier. L’énergie potentielle de pesanteur est notée E<sub>pp</sub>. Les pointillés verts indiquent l’énergie mécanique E<sub>m</sub> = E<sub>c</sub> + E<sub>pp</sub>.</figcaption>
           </figure>
+          <details class="source-cahier">
+            <summary>Comparer les courbes aux mesures du cahier</summary>
+            <figure class="figure">
+              <img loading="lazy" src="../drive/files/11zrtxodUIkVZ4P8-rmhO7j5KLcCWIikb/pages/page-2.png" alt="Graphique d’origine : les points de mesure de l’énergie mécanique sont légèrement dispersés autour de 0,52 J." />
+              <figcaption>Chapitre 4, page 2 : les points de mesure et les courbes du cahier.</figcaption>
+            </figure>
+          </details>
           <h3>Lire le graphique</h3>
           <ul class="bullets">
             <li>La courbe Epp descend : elle part d’environ 0,5 J et arrive à 0 J vers la fin de la chute.</li>
@@ -573,7 +622,86 @@
             <article class="def"><h3>Conservation de l’énergie mécanique</h3><p>Au cours d’une chute sans frottements, l’énergie mécanique est constante.</p></article>
             <article class="def"><h3>Joule (J)</h3><p>Unité de l’énergie. Le cahier donne E<sub>c</sub> et E<sub>p</sub> en J.</p></article>
           </div>
-          <p>Ces pages du chapitre 4 ne contiennent pas d’exercice.</p>
+        </article>
+
+        <article class="card" data-recent>
+          <span class="tag">Chapitre 4 · fiche méthode</span>
+          <h2>Construire une chaîne énergétique et calculer une énergie</h2>
+          <h3>Que devient l’énergie reçue ?</h3>
+          <p>Place le <strong>convertisseur</strong> au centre. Sur la flèche qui entre, écris la forme d’énergie reçue. Sur chaque flèche qui sort, nomme une forme d’énergie obtenue. Cherche un indice dans l’énoncé : une mise en mouvement, une émission de lumière, un échauffement…</p>
+          <p>Exemple : une lampe reçoit de l’énergie électrique. Trace une flèche vers la lampe et deux flèches qui en partent, l’une pour l’énergie lumineuse, l’autre pour l’énergie thermique. Les deux sorties comptent dans le bilan.</p>
+          <h3>Quels nombres mettre dans la formule ?</h3>
+          <ol class="bullets">
+            <li>Délimite le système : la personne seule ou l’ensemble personne et véhicule ? Utilise la masse demandée, en kg. De tonnes en kg, multiplie par 1 000 ; de grammes en kg, divise par 1 000.</li>
+            <li>Note la vitesse en m/s. Si elle est en km/h, garde la division par 3,6 entre parenthèses : c’est <strong>tout le quotient</strong> qu’il faut élever au carré.</li>
+            <li>Écris E<sub>c</sub> = ½ × m × v², remplace les lettres par les nombres, puis arrondis le résultat en joules. Si l’objet ralentit, l’énergie cinétique perdue vaut E<sub>c</sub> avant − E<sub>c</sub> après.</li>
+          </ol>
+        </article>
+
+        <article class="card" data-recent>
+          <span class="tag">Chapitre 4 · première feuille de classe</span>
+          <h2>Course dans la savane, trottinette et camion</h2>
+          <p class="note">À faire sur papier. Les trois énoncés sont reformulés ; la feuille ne donne pas de corrigé.</p>
+          <h3>1. Course dans la savane</h3>
+          <p>Une lionne de 130 kg rattrape un gnou de 250 kg. Tous deux courent à 80 km/h. Calcule l’énergie cinétique de la lionne, puis celle du gnou. Lequel a dû convertir le plus d’énergie pour atteindre cette vitesse en partant du repos ? Justifie avec tes résultats.</p>
+          <p class="note">Piste : repère la donnée commune et ne fais sa conversion qu’une fois.</p>
+          <h3>2. En trottinette</h3>
+          <p>Une personne de 45 kg s’élance en trottinette et atteint 12 km/h. Ses muscles utilisent l’énergie chimique des nutriments en présence de dioxygène. La personne prend de la vitesse et son corps s’échauffe. Représente la chaîne énergétique au démarrage, puis calcule l’énergie cinétique de la personne à cette vitesse.</p>
+          <p class="note">Piste : souligne les deux effets observés. Vérifie de quel système tu connais la masse.</p>
+          <h3>3. En camion</h3>
+          <p>Un camion de 5 tonnes roule à 100 km/h. Il freine jusqu’à l’arrêt et les plaquettes de frein s’échauffent. Représente la chaîne énergétique des plaquettes, puis calcule l’énergie cinétique initiale du camion.</p>
+          <p class="note">Piste : distingue l’instant avant le freinage de l’instant après. Contrôle les deux unités.</p>
+        </article>
+
+        <article class="card" data-recent>
+          <span class="tag">Chapitre 4 · calculs du cahier</span>
+          <h2>Exercice 10 p. 273 — Comparer trois véhicules</h2>
+          <p>Les trois calculs sont déjà écrits dans le cahier. Les vitesses sont en m/s : inutile de les diviser par 3,6.</p>
+          <ul class="bullets">
+            <li><strong>Scooter</strong> de 170 kg à 19 m/s : E<sub>c</sub> = ½ × 170 × 19² = 85 × 361 = <strong>30 685 J</strong>.</li>
+            <li><strong>Voiture</strong> de 1 000 kg à 35 m/s : E<sub>c</sub> = ½ × 1 000 × 35² = 500 × 1 225 = <strong>612 500 J</strong>.</li>
+            <li><strong>Camionnette</strong> de 2 000 kg à 20 m/s : E<sub>c</sub> = ½ × 2 000 × 20² = 1 000 × 400 = <strong>400 000 J</strong>.</li>
+          </ul>
+          <p>La voiture a une masse deux fois plus petite que la camionnette, mais sa vitesse est 1,75 fois plus grande. Or 1,75² ≈ 3,06 : ici, l’effet de la vitesse compense largement celui de la masse. <strong>Si les deux grandeurs varient, compare m × v²</strong> : le facteur ½ est commun.</p>
+          <h3>Autres références du cahier</h3>
+          <p>Exercice 22 : les notes évoquent un choc et une masse de 280 kg. Pour reprendre la comparaison, vérifie d’abord si les vitesses sont identiques. Distingue la masse (kg) du poids, qui est une force (N).</p>
+          <p class="note">Le numéro de page du n° 22 est peu lisible. Du n° 3 p. 273, seul le titre apparaît. Les deux énoncés sont à retrouver dans le manuel.</p>
+        </article>
+
+        <article class="card" data-recent>
+          <span class="tag">Chapitre 4 · fiche méthode</span>
+          <h2>Passer du bilan d’énergie à la vitesse</h2>
+          <ol class="bullets">
+            <li><strong>Choisis une référence.</strong> Décide à quel niveau h = 0 et garde le même zéro tout au long du trajet. Un objet peut passer à cette hauteur tout en se déplaçant.</li>
+            <li><strong>Repère les instants.</strong> Au départ, calcule E<sub>m</sub> en additionnant E<sub>p</sub> et E<sub>c</sub>. « Lâché sans vitesse » précise la vitesse initiale. « Au point le plus haut » ne suffit pas toujours : un ballon peut encore avancer horizontalement.</li>
+            <li><strong>Fais le bilan.</strong> Si seuls la pesanteur et un guidage sans frottements interviennent, E<sub>m</sub> se conserve. Au point étudié, soustrais l’énergie de position à cette somme : E<sub>c</sub> = E<sub>m</sub> − E<sub>p</sub>.</li>
+            <li><strong>Isole v.</strong> Pars de 2 × E<sub>c</sub> = m × v². Divise par m : v² = 2 × E<sub>c</sub> / m. Prends la racine carrée de tout le quotient : <strong>v = √(2 × E<sub>c</sub> / m)</strong>. Tu obtiens des m/s, à multiplier par 3,6 si on demande des km/h.</li>
+          </ol>
+          <h3>Tracer les trois énergies sur un même graphique</h3>
+          <p>Place le temps en secondes sur l’axe horizontal et l’énergie en joules sur l’axe vertical. Repère les instants clés. Pour chacun, place les trois valeurs avec une seule échelle d’énergie. Relie les points d’une même série et ajoute une légende. Si deux courbes se croisent, lis leur valeur commune et vérifie la somme à cet instant.</p>
+        </article>
+
+        <article class="card" data-recent>
+          <span class="tag">Chapitre 4 · deuxième feuille de classe</span>
+          <h2>La pierre et la rivière, puis le skate</h2>
+          <p class="note">Énoncés reformulés et pistes de départ, sans corrigé.</p>
+          <h3>1. La pierre et la rivière</h3>
+          <p>Du haut d’un pont, on lâche une pierre de 150 g à 6 m au-dessus de l’eau. Son énergie de position initiale vaut 9 J. À la surface de l’eau, son énergie de position est nulle.</p>
+          <ol class="bullets">
+            <li>En quelle forme d’énergie l’énergie de position s’est-elle convertie pendant la chute ?</li>
+            <li>En négligeant les frottements de l’air, détermine l’énergie cinétique au niveau de l’eau.</li>
+            <li>Calcule la vitesse de la pierre juste avant son entrée dans l’eau.</li>
+          </ol>
+          <p class="note">Piste : prépare deux colonnes, « au lâcher » et « au niveau de l’eau ». Place les données de l’énoncé avant de choisir les formules.</p>
+          <h3>2. En skate</h3>
+          <p>Un skateur de 60 kg s’élève grâce à une rampe. À son altitude maximale, son énergie de position vaut 2 500 J.</p>
+          <ol class="bullets" type="a">
+            <li>Que vaut son énergie cinétique à l’altitude maximale ? Et au bas de la rampe ?</li>
+            <li>Définis l’énergie mécanique.</li>
+            <li>Sur un même graphique, représente E<sub>p</sub>, E<sub>c</sub> et E<sub>m</sub> pendant le passage d’un côté à l’autre de la rampe.</li>
+            <li>Détermine sa vitesse maximale en m/s, puis en km/h.</li>
+          </ol>
+          <p class="note">Piste : la feuille ne précise pas toutes les hypothèses. Indique où tu places le zéro des hauteurs, si le skateur s’immobilise au sommet et si tu négliges les frottements.</p>
         </article>
       </section>
 
@@ -722,6 +850,57 @@
             <li>Ordre de grandeur : 1 J, c’est à peu près l’énergie potentielle que gagne une pomme de 100 g soulevée d’un mètre (0,1 × 9,81 × 1 ≈ 1 J). L’unité porte le nom du physicien anglais James Prescott Joule (1818-1889).</li>
           </ul>
         </article>
+
+        <article class="card" data-recent>
+          <span class="tag">Extra · chapitre 4 · exercices originaux</span>
+          <h2>Comparer, accélérer, freiner</h2>
+          <p class="note">Écris ton calcul avec les unités avant de déplier chaque corrigé.</p>
+          <h3>1. Deux chiens de course</h3>
+          <p>Deux chiens de 24 kg et de 36 kg courent à 36 km/h. Calcule leurs énergies cinétiques. Le premier accélère jusqu’à 54 km/h, le second garde sa vitesse. Le classement change-t-il ?</p>
+          <details class="a-faire">
+            <summary>Corrigé · Comparer à vitesse égale, puis différente</summary>
+            <p>Au départ, 36 ÷ 3,6 = 10 m/s pour les deux chiens. Le premier possède ½ × 24 × 10² = 1 200 J, le second ½ × 36 × 10² = 1 800 J. À vitesse égale, le plus lourd possède le plus d’énergie cinétique.</p>
+            <p>Ensuite, 54 ÷ 3,6 = 15 m/s. Pour le premier, E<sub>c</sub> = ½ × 24 × 15² = 12 × 225 = <strong>2 700 J</strong>. Il dépasse les 1 800 J du second. Vérification : sa vitesse a été multipliée par 1,5 et son énergie par 1,5² = 2,25.</p>
+          </details>
+          <h3>2. Un départ à vélo</h3>
+          <p>Sur une piste horizontale, l’ensemble vélo et cycliste (72 kg) passe du repos à 18 km/h. Les muscles convertissent 3 600 J d’énergie chimique. Dans ce modèle, seuls le mouvement de l’ensemble et l’échauffement sont pris en compte. Trace la chaîne et chiffre les deux sorties.</p>
+          <details class="a-faire">
+            <summary>Corrigé · Retrouver la part qui chauffe</summary>
+            <p>Chaîne : énergie chimique → muscles → énergie cinétique de l’ensemble et énergie thermique. Dessine deux flèches distinctes à la sortie.</p>
+            <p>La vitesse finale est 18 ÷ 3,6 = 5 m/s. Le départ se fait au repos, donc le gain d’énergie cinétique est ½ × 72 × 5² = <strong>900 J</strong>.</p>
+            <p>Le reste est converti en énergie thermique : 3 600 − 900 = <strong>2 700 J</strong>. Vérification : 900 + 2 700 = 3 600 J, l’énergie reçue.</p>
+          </details>
+          <h3>3. Un bus ralentit</h3>
+          <p>Sur le plat, un bus de 8 t passe de 54 à 18 km/h. Les freins à friction assurent seuls le ralentissement. Représente la chaîne énergétique et calcule l’énergie convertie pendant ce freinage.</p>
+          <details class="a-faire">
+            <summary>Corrigé · Tenir compte de la vitesse finale</summary>
+            <p>Chaîne : énergie cinétique du bus → freins à friction → énergie thermique. La masse vaut 8 × 1 000 = 8 000 kg. Les vitesses valent 54 ÷ 3,6 = 15 m/s et 18 ÷ 3,6 = 5 m/s.</p>
+            <p>Avant : ½ × 8 000 × 15² = 900 000 J. Après : ½ × 8 000 × 5² = 100 000 J. Le bus roule encore : toute son énergie initiale n’a pas été convertie.</p>
+            <p>Les freins ont converti 900 000 − 100 000 = <strong>800 000 J, soit 800 kJ</strong>. Il faut soustraire les énergies, pas mettre la différence des vitesses au carré.</p>
+          </details>
+        </article>
+
+        <article class="card" data-recent>
+          <span class="tag">Extra · chapitre 4 · exercices originaux</span>
+          <h2>Retrouver une vitesse et tracer un bilan</h2>
+          <p class="note">Pour les deux exercices, prends g = 10 N/kg et néglige les frottements.</p>
+          <h3>4. Une balle au-dessus d’un tapis</h3>
+          <p>On lâche sans vitesse une balle de 300 g à 7,2 m au-dessus d’un tapis. Choisis le tapis comme niveau zéro. Calcule l’énergie mécanique initiale, puis l’énergie cinétique et la vitesse à 2,2 m du tapis. À quelle vitesse la balle touche-t-elle le tapis ?</p>
+          <details class="a-faire">
+            <summary>Corrigé · Calculer à deux hauteurs</summary>
+            <p>La masse vaut 300 ÷ 1 000 = 0,300 kg. Au départ, E<sub>c</sub> = 0 J. Donc E<sub>m</sub> = 0,300 × 10 × 7,2 = <strong>21,6 J</strong>. Cette somme se conserve.</p>
+            <p>À 2,2 m, E<sub>p</sub> = 0,300 × 10 × 2,2 = 6,6 J. Il reste pour le mouvement 21,6 − 6,6 = 15 J. Ainsi v = √(2 × 15 / 0,300) = √100 = <strong>10 m/s</strong>.</p>
+            <p>Au contact du tapis, E<sub>p</sub> = 0 J et E<sub>c</sub> = 21,6 J. La vitesse vaut √(2 × 21,6 / 0,300) = √144 = <strong>12 m/s</strong>. Elle a bien augmenté pendant la descente.</p>
+          </details>
+          <h3>5. Le pendule</h3>
+          <p>Une boule de 400 g suspendue à un fil est lâchée au repos, à 0,80 m au-dessus de son point le plus bas. Elle passe en bas à 0,5 s, puis s’arrête un instant de l’autre côté à 1 s. Trace les trois énergies en fonction du temps, en prenant le point bas pour référence. Calcule la vitesse maximale en m/s puis en km/h.</p>
+          <details class="a-faire">
+            <summary>Corrigé · Placer les trois séries de points</summary>
+            <p>Au départ, m = 0,400 kg et v = 0 m/s. L’énergie mécanique vaut 0,400 × 10 × 0,80 = <strong>3,2 J</strong>. Trace une horizontale à 3,2 J de 0 à 1 s.</p>
+            <p>Aux instants 0 s, 0,5 s et 1 s, place pour E<sub>p</sub> les valeurs 3,2 J, 0 J et 3,2 J. Pour E<sub>c</sub> = 3,2 J − E<sub>p</sub>, place 0 J, 3,2 J et 0 J. Relie chaque série par une courbe lisse. Aux deux croisements, chaque énergie vaut 3,2 ÷ 2 = 1,6 J.</p>
+            <p>En bas, E<sub>c</sub> est maximale. La vitesse vaut √(2 × 3,2 / 0,400) = √16 = <strong>4 m/s</strong>, soit 4 × 3,6 = <strong>14,4 km/h</strong>.</p>
+          </details>
+        </article>
       </section>
     </div>
 
@@ -741,11 +920,12 @@
       deux PDF du 2 octobre, pages 109 à 117 du manuel (chapitre 9, « Des atomes aux ions ») ;
       9 pages du manuel numérisées le 19 octobre (chapitre 13, « Le noyau atomique », p. 162-168) ;
       2 pages du cahier numérisées le 19 octobre (chapitre 3, « Les molécules et la réaction chimique ») ;
-      puis 3 pages numérisées le 22 novembre (Partie II, chapitre 4, « L’énergie cinétique et l’énergie potentielle » : deux pages de cours et l’intercalaire de la Partie II).
+      3 pages numérisées le 22 novembre (Partie II, chapitre 4, « L’énergie cinétique et l’énergie potentielle » : deux pages de cours et l’intercalaire de la Partie II) ;
+      7 pages du 23 décembre 2026 : première feuille d’exercices du chapitre 4 (p. 1, reprise p. 7), calculs du cahier (p. 5) et deuxième feuille d’exercices (p. 6). La p. 2 reprend le chapitre 3 d’octobre et les p. 3 et 4 le cours du 22 novembre.
       L’orthographe est corrigée. Les exercices non remplis restent indiqués comme tels.
     </footer>
   </div>
 
-  <script src="../cahier.js?v=26"></script>
+  <script src="../cahier.js?v=27"></script>
 </body>
 </html>

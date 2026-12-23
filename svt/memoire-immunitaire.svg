@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 300" width="864" height="600" font-family="Arial, sans-serif">
+  <title>La mémoire immunitaire : deux contacts avec un même antigène</title>
+  <desc>Après le premier contact, la quantité d’anticorps augmente lentement puis diminue. Après le deuxième contact, elle monte plus rapidement et atteint un niveau plus élevé.</desc>
+  <g font-size="16" font-weight="bold" fill="#20394f">
+    <text x="13" y="21">Quantité d’anticorps dans le sang</text>
+    <text x="357" y="249">Temps</text>
+  </g>
+  <g fill="none" stroke="#20394f" stroke-width="2">
+    <path d="M23 33V226H420M17 41 23 33 29 41M412 220 420 226 412 232"/>
+  </g>
+  <path d="M43 218H78C105 218 106 153 144 153S206 211 250 211C268 211 257 55 306 55S365 61 405 84V225H43Z" fill="#e7f0fa"/>
+  <path d="M43 218H78C105 218 106 153 144 153S206 211 250 211C268 211 257 55 306 55S365 61 405 84" fill="none" stroke="#1d4e89" stroke-width="3.5" stroke-linecap="round"/>
+  <g fill="#1d4e89" font-size="16" font-weight="bold" text-anchor="middle">
+    <text x="134" y="115">Réponse<tspan x="134" dy="19">primaire</tspan></text>
+    <text x="338" y="112">Réponse<tspan x="338" dy="19">secondaire</tspan></text>
+  </g>
+  <g fill="#9c2f2f" font-size="16" font-weight="bold">
+    <path d="M43 232 35 244H41V259H45V244H51ZM246 232 238 244H244V259H248V244H254Z"/>
+    <text x="18" y="280">Premier contact</text>
+    <text x="188" y="280">Deuxième contact</text>
+  </g>
+</svg>

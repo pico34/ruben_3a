@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 364" role="img" aria-labelledby="titre description"
+     font-family="Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle">
+  <title id="titre">Compter les carreaux de la bordure</title>
+  <desc id="description">Le carré a n carreaux de côté, ici 9. Les lignes du haut et du bas comprennent les quatre coins marqués d’un point. Sur chaque côté vertical, il reste n − 2 carreaux entre les coins.</desc>
+  <rect width="400" height="364" fill="white"/>
+
+  <path d="M48 56H336V88H48Z M48 312H336V344H48Z" fill="#1d4e89"/>
+  <path d="M48 88H80V312H48Z M304 88H336V312H304Z" fill="#1f6b45"/>
+  <path d="M112 88V312 M144 88V312 M176 88V312 M208 88V312 M240 88V312 M272 88V312
+           M80 120H304 M80 152H304 M80 184H304 M80 216H304 M80 248H304 M80 280H304"
+        stroke="#1d4e89" stroke-opacity=".4" stroke-width="1.5"/>
+  <path d="M80 56V88 M112 56V88 M144 56V88 M176 56V88 M208 56V88 M240 56V88 M272 56V88 M304 56V88
+           M80 312V344 M112 312V344 M144 312V344 M176 312V344 M208 312V344 M240 312V344 M272 312V344 M304 312V344
+           M48 88H80 M48 120H80 M48 152H80 M48 184H80 M48 216H80 M48 248H80 M48 280H80 M48 312H80
+           M304 88H336 M304 120H336 M304 152H336 M304 184H336 M304 216H336 M304 248H336 M304 280H336 M304 312H336"
+        stroke="white" stroke-width="2"/>
+  <g fill="white">
+    <circle cx="64" cy="72" r="5"/>
+    <circle cx="320" cy="72" r="5"/>
+    <circle cx="64" cy="328" r="5"/>
+    <circle cx="320" cy="328" r="5"/>
+  </g>
+
+  <path d="M48 48V38H336V48" stroke="#1d4e89" stroke-width="2" fill="none"/>
+  <text x="192" y="28" fill="#1d4e89">n carreaux</text>
+  <path d="M344 88H354V312H344" stroke="#1f6b45" stroke-width="2" fill="none"/>
+  <text transform="translate(381 200) rotate(-90)" fill="#1f6b45">n − 2 carreaux</text>
+</svg>

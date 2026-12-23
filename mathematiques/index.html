@@ -8,18 +8,17 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,680&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../cahier.css?v=26" />
+  <link rel="stylesheet" href="../cahier.css?v=27" />
 </head>
 <body data-vue="complet" data-matiere="mathematiques">
   <div class="wrap">
     <header class="top">
-      <p class="kicker">Mathématiques · 3e · Mme Durand</p>
-      <h1>Fractions, racines carrées, Pythagore, fonctions, puissances, calcul littéral</h1>
+      <p class="kicker">Mathématiques · 3e</p>
+      <h1>Fractions, racines carrées, Pythagore, fonctions, puissances, Scratch, calcul littéral et triangles semblables</h1>
       <p class="lede">
-        Le début de l’année en deux cahiers : le cahier de leçons (fractions, racines carrées, théorème de Pythagore, unités, fiches de mémorisation, puissances d’un nombre relatif et puissances de dix,
-        puis le calcul littéral : expressions équivalentes et fiche méthode « Développer », 3 pages numérisées le 22 novembre)
-        et le cahier d’exercices (questions du jour, droite numérique, notion de fonction, problèmes, calcul littéral).
-        La lecture complète suit les pages. La synthèse garde ce qu’il faut savoir. L’extra va plus loin, dans les mêmes notions.
+        Deux cahiers : les leçons et les exercices. Les pages du 23 décembre 2026 ajoutent la lecture de scripts Scratch,
+        la double distributivité, les trois identités remarquables, la comparaison de programmes de calcul et les rappels sur les triangles semblables qui ouvrent le chapitre de Thalès.
+        Dans Complet, entraîne-toi en fin de lecture. La Synthèse rassemble les fiches à revoir et l’Extra propose d’autres applications.
       </p>
       <div class="toolbar" role="group" aria-label="Version de la lecture">
         <button type="button" data-vue="complet" aria-pressed="true">Complet</button>
@@ -71,7 +70,7 @@
             </li>
             <li>
               <time>10<sup>k</sup></time>
-              <p>10<sup>3</sup> = 1 000, 10<sup>−3</sup> = 0,001. Écriture scientifique : a × 10<sup>k</sup>, avec 1 ≤ a &lt; 10. Distance Terre-Soleil : 149 597 870 km ≈ 1,49 × 10<sup>8</sup> km.</p>
+              <p>10<sup>3</sup> = 1 000, 10<sup>−3</sup> = 0,001. Écriture scientifique d’un nombre positif non nul : a × 10<sup>k</sup>, avec 1 ≤ a &lt; 10. Distance Terre-Soleil : 149 597 870 km ≈ 1,50 × 10<sup>8</sup> km.</p>
             </li>
           </ol>
         </article>
@@ -86,8 +85,15 @@
             <li>Trois propriétés : a<sup>m</sup> × a<sup>p</sup> = a<sup>m + p</sup> ; a<sup>r</sup> / a<sup>s</sup> = a<sup>r − s</sup> ; (a<sup>k</sup>)<sup>n</sup> = a<sup>k × n</sup>. Exemples : 7³ × 7² = 7<sup>5</sup> ; 3<sup>5</sup>/3³ = 3² ; 9³/9<sup>5</sup> = 9<sup>−2</sup>.</li>
             <li>Puissances de dix : 10<sup>n</sup> s’écrit 1 suivi de n zéros (10<sup>4</sup> = 10 000) ; 10<sup>−n</sup> a le chiffre 1 au n-ième rang après la virgule (10<sup>−4</sup> = 0,0001).</li>
             <li>Préfixes : kilo 10³, méga 10<sup>6</sup>, giga 10<sup>9</sup>, téra 10<sup>12</sup> ; milli 10<sup>−3</sup>, micro 10<sup>−6</sup>, nano 10<sup>−9</sup>. 1 Go = 10<sup>9</sup> octets ; 1 ng = 10<sup>−9</sup> g.</li>
-            <li>Écriture scientifique : a × 10<sup>k</sup>, avec 1 ≤ a &lt; 10 et k entier relatif. 149 597 870 km ≈ 1,49 × 10<sup>8</sup> km ; 0,000 000 000 126 m = 1,26 × 10<sup>−10</sup> m.</li>
+            <li>Écriture scientifique : a × 10<sup>k</sup>, avec 1 ≤ a &lt; 10 et k entier relatif pour un nombre positif non nul. 149 597 870 km = 1,4959787 × 10<sup>8</sup> km ; 0,000 000 000 126 m = 1,26 × 10<sup>−10</sup> m.</li>
           </ul>
+        </article>
+      </section>
+      <section>
+        <article class="card" data-recent>
+          <h2>Fiche express : lire un script Scratch</h2>
+          <p>Un algorithme est une suite ordonnée d’instructions. Repère le lutin, sa position (x ; y) et sa direction : 0° vers le haut, 90° à droite, −90° à gauche, 180° vers le bas.</p>
+          <p>Lis les blocs dans l’ordre. « Mettre » remplace une valeur, « ajouter » la modifie. Compte les passages dans une boucle et vérifie la condition d’un « si » au moment où tu le rencontres.</p>
         </article>
       </section>
       <section>
@@ -102,6 +108,20 @@
             <li>Soustraire, c’est ajouter l’opposé : (−5b + 3) − (b² + 6b − 2,1) = −5b + 3 − b² − 6b + 2,1 = −b² − 11b + 5,1.</li>
             <li>Dans la consigne « développer », il est implicite que le résultat doit aussi être réduit.</li>
           </ul>
+        </article>
+        <article class="card" data-recent>
+          <h2>Fiche express : développer et prouver</h2>
+          <p>Double distributivité : (a + b)(g + h) = ag + ah + bg + bh. Garde le signe de chaque terme. Trois raccourcis à reconnaître :</p>
+          <ul class="bullets">
+            <li>Carré d’une somme : (a + b)² = a² + 2ab + b².</li>
+            <li>Carré d’une différence : (a − b)² = a² − 2ab + b².</li>
+            <li>Somme par différence : (a + b)(a − b) = a² − b².</li>
+          </ul>
+          <p>Pour prouver une équivalence, développe et réduis séparément les deux expressions. Même forme réduite : même résultat pour tout x. Un seul <strong>contre-exemple</strong> suffit à réfuter une égalité annoncée pour tout x.</p>
+        </article>
+        <article class="card" data-recent>
+          <h2>Fiche express : triangles semblables</h2>
+          <p>Les angles correspondants sont égaux et les côtés correspondants sont proportionnels. Pour passer du premier triangle au second, calcule k = longueur d’arrivée / longueur de départ. Si k &gt; 1, on agrandit ; si 0 &lt; k &lt; 1, on réduit.</p>
         </article>
       </section>
       <section>
@@ -135,10 +155,13 @@
           <h3>II. Fractions égales</h3>
           <p>Propriété : pour tous les nombres a, b et k (b et k non nuls), a/b = (a × k)/(b × k).</p>
           <p>Exemple : 15/7 = (15 × 3)/(7 × 3) = 45/21.</p>
-          <figure class="figure">
-            <img src="../drive/files/1P8SsuaKp4is1-G8GhZaFoQIPsQJPdb7W/pages/page-01.png" alt="Pense-bête sur les fractions : droites graduées et fractions égales" />
-            <figcaption>Pense-bête « Retour sur les fractions ».</figcaption>
-          </figure>
+          <details class="source-cahier">
+            <summary>Voir le document original : les droites graduées</summary>
+            <figure class="figure">
+              <img loading="lazy" src="../drive/files/1P8SsuaKp4is1-G8GhZaFoQIPsQJPdb7W/pages/page-01.png" alt="Pense-bête sur les fractions : droites graduées et fractions égales" />
+              <figcaption>Pense-bête « Retour sur les fractions ».</figcaption>
+            </figure>
+          </details>
         </article>
 
         <article class="card">
@@ -160,10 +183,13 @@
           </div>
           <p>Remarque : au collège, la racine carrée d’un nombre négatif n’est pas définie ; la calculatrice indique un message d’erreur. Certains nombres ne peuvent s’écrire en valeur exacte qu’avec le symbole √, car ils ne sont ni décimaux ni même des fractions (√2, √3…).</p>
           <p class="note">Le titre du cahier est écrit « Carrée parfaits » : c’est « carrés parfaits ».</p>
-          <figure class="figure">
-            <img src="../drive/files/1P8SsuaKp4is1-G8GhZaFoQIPsQJPdb7W/pages/page-04.png" alt="Leçon sur les racines carrées : définitions géométrique et algébrique" />
-            <figcaption>La leçon sur les racines carrées.</figcaption>
-          </figure>
+          <details class="source-cahier">
+            <summary>Voir le document original : les racines carrées</summary>
+            <figure class="figure">
+              <img loading="lazy" src="../drive/files/1P8SsuaKp4is1-G8GhZaFoQIPsQJPdb7W/pages/page-04.png" alt="Leçon sur les racines carrées : définitions géométrique et algébrique" />
+              <figcaption>La leçon sur les racines carrées.</figcaption>
+            </figure>
+          </details>
         </article>
 
         <article class="card">
@@ -213,6 +239,10 @@
           <h3>Le théorème</h3>
           <p>Si un triangle est rectangle, alors le carré de l’hypoténuse est égal à la somme des carrés des deux autres côtés. <span class="rouge">Cette relation s’appelle « l’égalité de Pythagore ».</span></p>
           <p>Dans le triangle ARE rectangle en R, l’égalité de Pythagore s’écrit z² = x² + y², soit AE² = RE² + RA². Sur la figure, les trois carrés construits sur les côtés ont pour aires x², y² et z².</p>
+          <figure class="figure schema">
+            <img src="pythagore-are.svg" alt="Triangle ARE rectangle en R : les carrés construits sur RE = x, RA = y et AE = z ont pour aires respectives x², y² et z²." width="520" />
+            <figcaption>Le carré construit sur l’hypoténuse [AE] a la même aire que les deux autres carrés réunis.</figcaption>
+          </figure>
 
           <h3>1re utilisation : calculer la longueur du 3e côté</h3>
           <p>On sait que le triangle est rectangle et on connaît deux longueurs.</p>
@@ -244,14 +274,20 @@
           <p><strong>Triangle DHB</strong> (DH = 4,1 cm, DB = 5,7 cm, HB = 7 cm). HB² = 7² = 49. DH² + DB² = 4,1² + 5,7² = 49,3. On constate que HB² ≠ DH² + DB². L’égalité de Pythagore n’est pas vérifiée : d’après la contraposée du théorème, DHB n’est pas rectangle.</p>
           <p><strong>Triangle PMR</strong> (PR = 4,8 cm, PM = 3,6 cm, MR = 6 cm). MR² = 6² = 36. PR² + PM² = 4,8² + 3,6² = 36. L’égalité est vérifiée : d’après la réciproque, PMR est rectangle, en P.</p>
           <p class="note">La fiche renvoie aussi à deux vidéos (conjecture et démonstration du théorème), par QR code.</p>
-          <figure class="figure">
-            <img src="../drive/files/1P8SsuaKp4is1-G8GhZaFoQIPsQJPdb7W/pages/page-02.png" alt="Modèles de rédaction du théorème de Pythagore, énoncés 1 et 2" />
-            <figcaption>Modèles de rédaction, première utilisation.</figcaption>
-          </figure>
-          <figure class="figure">
-            <img src="../drive/files/1P8SsuaKp4is1-G8GhZaFoQIPsQJPdb7W/pages/page-03.png" alt="Réciproque et contraposée, triangles DHB et PMR" />
-            <figcaption>Réciproque, contraposée et deux triangles à tester.</figcaption>
-          </figure>
+          <details class="source-cahier">
+            <summary>Voir le document original : les modèles de rédaction</summary>
+            <figure class="figure">
+              <img loading="lazy" src="../drive/files/1P8SsuaKp4is1-G8GhZaFoQIPsQJPdb7W/pages/page-02.png" alt="Modèles de rédaction du théorème de Pythagore, énoncés 1 et 2" />
+              <figcaption>Modèles de rédaction, première utilisation.</figcaption>
+            </figure>
+          </details>
+          <details class="source-cahier">
+            <summary>Voir le document original : la réciproque et la contraposée</summary>
+            <figure class="figure">
+              <img loading="lazy" src="../drive/files/1P8SsuaKp4is1-G8GhZaFoQIPsQJPdb7W/pages/page-03.png" alt="Réciproque et contraposée, triangles DHB et PMR" />
+              <figcaption>Réciproque, contraposée et deux triangles à tester.</figcaption>
+            </figure>
+          </details>
         </article>
 
         <article class="card">
@@ -310,10 +346,13 @@
             <li>Avec un tableau de proportionnalité : 30 m en 48 s, c’est 2 250 m en 3 600 s, soit 2,25 km/h.</li>
             <li>Distances et durées : 240 km en 1 h ; 600 km en 2,5 h ; 180 km en 0,75 h ; 288 km en 1,2 h.</li>
           </ul>
-          <figure class="figure">
-            <img src="../drive/files/1P8SsuaKp4is1-G8GhZaFoQIPsQJPdb7W/pages/page-06.png" alt="Fiche sur les unités d’aire, de volume, les durées et les vitesses" />
-            <figcaption>La fiche des unités.</figcaption>
-          </figure>
+          <details class="source-cahier">
+            <summary>Voir le document original : les unités</summary>
+            <figure class="figure">
+              <img loading="lazy" src="../drive/files/1P8SsuaKp4is1-G8GhZaFoQIPsQJPdb7W/pages/page-06.png" alt="Fiche sur les unités d’aire, de volume, les durées et les vitesses" />
+              <figcaption>La fiche des unités.</figcaption>
+            </figure>
+          </details>
         </article>
 
         <article class="card">
@@ -358,10 +397,13 @@
             <li>Exposants positifs : 2<sup>4</sup> = 16 ; 5³ = 125 ; (−3)³ = −27 ; 1<sup>2020</sup> = 1 ; (−2)<sup>4</sup> = 16 ; 0,3² = 0,09.</li>
           </ul>
           <p class="note">Retouche signalée : la case 0,6² est restée vide. 0,6 × 0,6 = 0,36, comme sur ta fiche de mémorisation des racines carrées. Remarque aussi le signe : (−3)³ = −27 est négatif, mais (−2)<sup>4</sup> = 16 et (−3)<sup>−4</sup> = 1/81 sont positifs.</p>
-          <figure class="figure">
-            <img src="../drive/files/1BaDIlzFVppsWoThIZvhqIEHEz5NHGW4v/pages/page-1.png" alt="Fiche Puissances d’un nombre relatif : échelle des exposants, exemples, propriétés et la rumeur" />
-            <figcaption>Fiche « Puissances d’un nombre relatif », version élève, page 1.</figcaption>
-          </figure>
+          <details class="source-cahier">
+            <summary>Voir le document original : les puissances d’un nombre relatif</summary>
+            <figure class="figure">
+              <img loading="lazy" src="../drive/files/1BaDIlzFVppsWoThIZvhqIEHEz5NHGW4v/pages/page-1.png" alt="Fiche Puissances d’un nombre relatif : échelle des exposants, exemples, propriétés et la rumeur" />
+              <figcaption>Fiche « Puissances d’un nombre relatif », version élève, page 1.</figcaption>
+            </figure>
+          </details>
         </article>
 
         <article class="card">
@@ -424,15 +466,35 @@
           <h3>Écriture scientifique</h3>
           <p>N’importe quel nombre décimal positif non nul peut s’écrire <strong>a × 10<sup>k</sup></strong>, avec <strong>1 ≤ a &lt; 10</strong> et k un entier relatif (ce que tu as écrit en jaune sur la fiche).</p>
           <ul class="bullets">
-            <li>Distance Terre-Soleil : 149 597 870 km (écriture décimale) = 1,49 × 10<sup>8</sup> km (écriture scientifique, arrondie). La valeur exacte serait 1,4959787 × 10<sup>8</sup> km.</li>
+            <li>Distance Terre-Soleil : 149 597 870 km = 1,4959787 × 10<sup>8</sup> km ≈ 1,50 × 10<sup>8</sup> km à trois chiffres significatifs. S’arrêter à 1,49 sans arrondir donne une troncature.</li>
             <li>Rayon d’un atome de fer : 0,000 000 000 126 m (écriture décimale) = 1,26 × 10<sup>−10</sup> m (écriture scientifique).</li>
           </ul>
           <p><strong>Méthode</strong> : on place la virgule juste après le premier chiffre non nul (1,49… ou 1,26), puis on compte de combien de rangs on l’a déplacée. Pour 149 597 870, la virgule recule de 8 rangs vers la gauche : exposant 8. Pour 0,000 000 000 126, elle avance de 10 rangs vers la droite : exposant −10. Vérification : 1,49 × 10<sup>8</sup> = 149 000 000, du bon ordre de grandeur.</p>
           <p class="note">Retouche signalée : pour la distance Terre-Soleil, tu avais d’abord écrit 1,49 × 10³ (barré), puis corrigé en 10<sup>8</sup>. 1,49 × 10³ ne ferait que 1 490 km. Compte toujours les rangs de la virgule : 149 597 870 a 9 chiffres, donc la virgule se déplace de 8 rangs.</p>
-          <figure class="figure">
-            <img src="../drive/files/1BaDIlzFVppsWoThIZvhqIEHEz5NHGW4v/pages/page-2.png" alt="Fiche Puissances de dix : positives, négatives, préfixes, octet, écriture scientifique" />
-            <figcaption>Fiche « Cas particulier : les puissances de dix », version élève, page 2.</figcaption>
-          </figure>
+          <details class="source-cahier">
+            <summary>Voir le document original : les puissances de dix</summary>
+            <figure class="figure">
+              <img loading="lazy" src="../drive/files/1BaDIlzFVppsWoThIZvhqIEHEz5NHGW4v/pages/page-2.png" alt="Fiche Puissances de dix : positives, négatives, préfixes, octet, écriture scientifique" />
+              <figcaption>Fiche « Cas particulier : les puissances de dix », version élève, page 2.</figcaption>
+            </figure>
+          </details>
+        </article>
+
+        <article class="card" data-recent>
+          <span class="tag">Cahier de leçons · fiche d’algorithmique</span>
+          <h2>Scratch : du programme au script</h2>
+          <p>Un <strong>algorithme</strong> est une suite ordonnée d’instructions pour accomplir une tâche. Suivre une recette, construire une figure, piloter un robot ou exécuter un programme de calcul, c’est suivre un algorithme. Dans Scratch, on assemble des blocs pour former un <strong>script</strong>.</p>
+          <h3>Suivre un tracé</h3>
+          <p>Le lutin se déplace sur la scène. Son centre a pour coordonnées (0 ; 0). L’abscisse x augmente vers la droite, de −240 à 240 ; l’ordonnée y augmente vers le haut, de −180 à 180.</p>
+          <p>« S’orienter à » fixe une direction : 0° vers le haut, 90° à droite, −90° à gauche, 180° vers le bas. « Tourner » part de la direction actuelle : regarde le sens de la flèche. Un lutin dirigé à droite qui tourne de 90° dans le sens des aiguilles d’une montre regarde vers le bas. Il n’a pas encore avancé.</p>
+          <h3>Suivre un calcul</h3>
+          <ul class="bullets">
+            <li>« Demander … et attendre » suspend le script. Le bloc <strong>réponse</strong> contient la dernière saisie.</li>
+            <li>Une <strong>variable</strong> garde une valeur en mémoire. « Mettre pas à 0 » l’initialise ; « ajouter 1 à pas » augmente sa valeur de 1.</li>
+            <li>Une <strong>boucle</strong> répète les instructions qu’elle contient. Un <strong>test</strong> « si … alors » ne les exécute que si la condition est vraie.</li>
+            <li>Un bloc personnalisé regroupe des instructions sous un nom pour les réutiliser.</li>
+          </ul>
+          <p class="note">Pour suivre « mettre pas à réponse », puis « répéter 3 fois : ajouter 2 à pas », écris une valeur par étape. Si tu saisis 5 : 5 → 7 → 9 → 11. Avec une entrée x, le résultat est x + 6.</p>
         </article>
 
         <article class="card" data-recent>
@@ -456,11 +518,11 @@
             <li>Premier exemple : x + x + x = 3x.</li>
             <li>Avec les carrés bordés (document collé dans le cahier) : dans l’activité, on a vu que le nombre de carreaux sur la bordure d’un carré de n carreaux de côté peut s’exprimer de plusieurs façons. Les expressions suivantes sont équivalentes : n × 4 − 4 ; n × 2 + (n − 2) × 2 ; n² − (n − 2)².</li>
           </ul>
-          <p class="note">Une quatrième ligne est restée en pointillés dans le cahier : à toi de chercher une autre façon de compter la bordure. Les questions du jour « Vers le calcul littéral », plus bas dans le cahier d’exercices, préparaient cette leçon.</p>
-          <figure class="figure">
-            <img src="../drive/files/1CoXQEguGeEy5GoBbDVWnujojRx8BysRY/pages/page-2.png" alt="Leçon Les calculs littéraux : expression littérale, variables, constantes, expressions équivalentes et carré bordé de n carreaux" />
-            <figcaption>La leçon « Les calculs littéraux », avec le carré bordé.</figcaption>
+          <figure class="figure schema">
+            <img src="carre-borde.svg" alt="Carré de n carreaux de côté, ici n = 9. Les deux rangées horizontales de la bordure comptent chacune n carreaux et les deux bandes verticales, sans les coins, n − 2 chacune." width="520" />
+            <figcaption>Les quatre coins marqués d’un point sont déjà comptés dans les rangées du haut et du bas. Il reste n − 2 carreaux à gauche et autant à droite.</figcaption>
           </figure>
+          <p class="note">Une quatrième ligne est restée en pointillés dans le cahier : à toi de chercher une autre façon de compter la bordure. Les questions du jour « Vers le calcul littéral », plus bas dans le cahier d’exercices, préparaient cette leçon.</p>
         </article>
 
         <article class="card" data-recent>
@@ -483,10 +545,13 @@
           </ul>
           <p>Remarque de la fiche : dans la consigne « développer », il est implicite que le résultat doit aussi être réduit.</p>
           <p class="note">Les cinq développements que tu as complétés sont justes, signes compris.</p>
-          <figure class="figure">
-            <img src="../drive/files/1CoXQEguGeEy5GoBbDVWnujojRx8BysRY/pages/page-3.png" alt="Fiche méthode Développer : distributivité simple, tableaux de multiplication, +(E) et −(E), exemple d’application" />
-            <figcaption>Fiche méthode « Développer », support élève complété.</figcaption>
-          </figure>
+          <details class="source-cahier">
+            <summary>Voir le document original : la distributivité simple</summary>
+            <figure class="figure">
+              <img loading="lazy" src="../drive/files/1CoXQEguGeEy5GoBbDVWnujojRx8BysRY/pages/page-3.png" alt="Fiche méthode Développer : distributivité simple, tableaux de multiplication, +(E) et −(E), exemple d’application" />
+              <figcaption>Fiche méthode « Développer », support élève complété.</figcaption>
+            </figure>
+          </details>
         </article>
 
         <article class="card" data-recent>
@@ -499,7 +564,7 @@
           </ul>
           <h3>Supprimer les parenthèses</h3>
           <ul class="bullets">
-            <li><strong>+(E) = E</strong>. Exemple de la fiche : +(−5x² − 7p + 17). Après le signe =, on lit « 5x² − 7p + 17 ».</li>
+            <li><strong>+(E) = E</strong>. Exemple : +(−5x² − 7p + 17) = −5x² − 7p + 17. Le signe − devant 5x² reste en place.</li>
             <li><strong>−(E) = opposé de (E)</strong>. Exemple de la fiche : −(−5x² − 7p + 17) = +5x² + 7p − 17. Les trois signes, repassés en rouge, ont changé.</li>
           </ul>
           <h3>Exemple d’application</h3>
@@ -512,11 +577,72 @@
           </ul>
           <p class="note">Ton calcul est juste : −5b − 6b = −11b et 3 + 2,1 = 5,1.</p>
         </article>
+
+        <article class="card" data-recent>
+          <span class="tag">Cahier de leçons · fiche méthode III</span>
+          <h2>Développer par double distributivité</h2>
+          <p>Quand les deux facteurs sont des sommes, multiplie chaque terme du premier facteur par chaque terme du second. Dans un tableau à deux lignes et deux colonnes, chaque case contient un produit.</p>
+          <p><strong>(a + b)(g + h) = ag + ah + bg + bh</strong></p>
+          <h3>Exemple de la fiche : (5x + 3)(2x − 1)</h3>
+          <ol class="bullets">
+            <li>Ligne de 5x : 5x × 2x = 10x² et 5x × (−1) = −5x.</li>
+            <li>Ligne de 3 : 3 × 2x = 6x et 3 × (−1) = −3.</li>
+            <li>On additionne les quatre produits et on réduit : 10x² − 5x + 6x − 3 = <strong>10x² + x − 3</strong>.</li>
+          </ol>
+          <p class="note">Un signe − fait partie du terme : dans (−x + 3)(7 − 4x), le produit de −x par −4x donne bien +4x².</p>
+        </article>
+
+        <article class="card" data-recent>
+          <span class="tag">Cahier de leçons · fiche méthode III</span>
+          <h2>Reconnaître les trois identités remarquables</h2>
+          <p>Une identité est une égalité vraie pour toutes les valeurs des lettres. Pour retrouver ces trois formules, écris les quatre produits de la double distributivité et observe les deux termes en ab.</p>
+          <h3>1. Carré d’une somme</h3>
+          <p>(a + b)² = (a + b)(a + b) = a² + ab + ab + b² = <strong>a² + 2ab + b²</strong>.</p>
+          <figure class="figure schema">
+            <img src="carre-somme.svg" alt="Un carré de côté a + b se décompose en deux carrés d’aires a² et b² et deux rectangles d’aire ab chacun." width="520" />
+            <figcaption>Quand a et b représentent des longueurs, on voit d’où vient le double produit : les deux rectangles ont ensemble une aire de 2ab.</figcaption>
+          </figure>
+          <p>Pour (5t + 9)², a = 5t et b = 9. Le double produit vaut 2 × 5t × 9 = 90t. On obtient 25t² + 90t + 81.</p>
+          <h3>2. Carré d’une différence</h3>
+          <p>(a − b)² = a² − ab − ab + b² = <strong>a² − 2ab + b²</strong>. Le dernier terme est positif ou nul car (−b)² = b².</p>
+          <p>Pour (11 − 3a)², on élève 11 et 3a au carré et on soustrait leur double produit : 121 − 66a + 9a².</p>
+          <h3>3. Produit d’une somme par une différence</h3>
+          <p>(a + b)(a − b) = a² − ab + ab − b² = <strong>a² − b²</strong>. Les deux termes en ab s’annulent.</p>
+          <p>Exemple : (0,2x + 1,5)(0,2x − 1,5) = (0,2x)² − 1,5² = 0,04x² − 2,25.</p>
+        </article>
+
+        <article class="card" data-recent>
+          <span class="tag">Cahier de leçons · propriétés IV</span>
+          <h2>Démontrer ou réfuter une conjecture</h2>
+          <p>Une <strong>conjecture</strong> est une affirmation qu’on pense vraie mais qu’on n’a pas encore prouvée. Deux programmes de calcul donnent-ils toujours le même résultat pour un même nombre de départ x ?</p>
+          <h3>Prouver pour tout x</h3>
+          <p>Pour les expressions polynomiales étudiées ici, la forme développée et réduite est unique, à l’ordre des termes près. Développe chaque programme séparément :</p>
+          <ul class="bullets">
+            <li>Programme 1 : 2(3x + 2) − x = 6x + 4 − x = <strong>5x + 4</strong>.</li>
+            <li>Programme 2 : 2(2x + 1) − (−2 − x) = 4x + 2 + 2 + x = <strong>5x + 4</strong>.</li>
+          </ul>
+          <p>Les deux formes sont identiques. Quel que soit x, les deux programmes reviennent à multiplier le nombre choisi par 5 puis à ajouter 4.</p>
+          <h3>Réfuter avec un contre-exemple</h3>
+          <p>Pour x = 0, les deux premiers programmes donnent 4, le troisième donne 3. Ce seul écart est un <strong>contre-exemple</strong> : le troisième programme n’est pas équivalent aux deux autres. Cela ne signifie pas que les résultats sont toujours différents.</p>
+        </article>
+
+        <article class="card" data-recent>
+          <span class="tag">Cahier de leçons · théorème de Thalès · I. Rappels</span>
+          <h2>Reconnaître deux triangles semblables</h2>
+          <p>Deux triangles sont <strong>semblables</strong> si leurs trois angles ont deux à deux la même mesure. On peut aussi les reconnaître en vérifiant que les longueurs de leurs trois côtés correspondants sont proportionnelles.</p>
+          <p>Repère d’abord les sommets qui se correspondent grâce aux angles égaux. Les côtés opposés à ces angles se correspondent aussi. Compare les longueurs dans la même unité et toujours dans le même sens.</p>
+          <p>Le coefficient <strong>k = longueur d’arrivée / longueur de départ</strong> est le même pour les trois paires. Si k &gt; 1, c’est un agrandissement ; si 0 &lt; k &lt; 1, une réduction ; si k = 1, les longueurs sont conservées.</p>
+          <figure class="figure schema">
+            <img src="triangles-semblables.svg" alt="ABC et DEF ont les mêmes angles en A et D, B et E, C et F. AC = 4 cm, BC = 6 cm, AB = 8 cm ; DF = 6 cm, EF = 9 cm, DE = 12 cm." width="520" />
+            <figcaption>Les angles de même mesure portent le même nombre d’arcs. Par exemple, les côtés [AB] et [DE] se correspondent car ils sont opposés aux angles marqués de trois arcs.</figcaption>
+          </figure>
+          <p class="note">Exemple : pour passer de côtés de 4, 6 et 8 cm à des côtés de 6, 9 et 12 cm, on calcule 6/4 = 9/6 = 12/8 = 1,5. Les triangles sont semblables et le second est un agrandissement du premier.</p>
+        </article>
       </section>
 
       <section>
         <article class="card">
-          <span class="tag">Cahier d’exercices · Mme Durand · 2026-2027</span>
+          <span class="tag">Cahier d’exercices · 2026-2027</span>
           <h2>Questions du jour : conversions</h2>
           <h3>Q1. Unités de temps</h3>
           <p>Tes réponses, justes : 1 jour = 24 h ; 1 h = 3 600 s ; 1 jour = 86 400 s ; 1 min = 60 s ; 1 h = 60 min ; 1 semaine = 7 jours ; 1 mois ≈ 4 semaines ; 1 année non bissextile = 12 mois = 52 semaines (environ) = 365 jours.</p>
@@ -591,10 +717,13 @@
             <li>f(x) = 660 : 220 ; 225 ; x = √225 = 15, ou −15.</li>
           </ul>
           <p class="note">Dans le tableau, la troisième colonne (pour f(x) = 54) et l’expression de f(x) ne sont pas remplies : bon entraînement à terminer.</p>
-          <figure class="figure">
-            <img src="../drive/files/1Kb9R-3YRocsOsZ1TBUOIMrOthgbubxBg/pages/page-06.png" alt="Fiche Notion de fonction, questions 1 à 3" />
-            <figcaption>Notion de fonction, questions 1 à 3.</figcaption>
-          </figure>
+          <details class="source-cahier">
+            <summary>Voir le document original : la notion de fonction</summary>
+            <figure class="figure">
+              <img loading="lazy" src="../drive/files/1Kb9R-3YRocsOsZ1TBUOIMrOthgbubxBg/pages/page-06.png" alt="Fiche Notion de fonction, questions 1 à 3" />
+              <figcaption>Notion de fonction, questions 1 à 3.</figcaption>
+            </figure>
+          </details>
         </article>
 
         <article class="card">
@@ -654,10 +783,13 @@
             <li>Hypoténuse 9, côté 6 : ?² = 81 − 36 = 45, ? = √45 ≈ 6,7.</li>
           </ul>
           <p class="note">La consigne demande la valeur exacte : la réponse est √13, √149, √45 ; les arrondis ne suffisent pas. Retouche signalée, dernier triangle : l’angle droit est entre 1,6 et ?, donc 3,5 est l’hypoténuse. Tu as additionné (3,5² + 1,6² = 14,81). Il fallait soustraire : ?² = 3,5² − 1,6² = 9,69, ? = √9,69 ≈ 3,1.</p>
-          <figure class="figure">
-            <img src="../drive/files/1Kb9R-3YRocsOsZ1TBUOIMrOthgbubxBg/pages/page-11.png" alt="Automatismes Pythagore, exercice 1" />
-            <figcaption>Automatismes, exercice 1.</figcaption>
-          </figure>
+          <details class="source-cahier">
+            <summary>Voir le document original : les automatismes sur Pythagore</summary>
+            <figure class="figure">
+              <img loading="lazy" src="../drive/files/1Kb9R-3YRocsOsZ1TBUOIMrOthgbubxBg/pages/page-11.png" alt="Automatismes Pythagore, exercice 1" />
+              <figcaption>Automatismes, exercice 1.</figcaption>
+            </figure>
+          </details>
         </article>
 
         <article class="card">
@@ -680,6 +812,42 @@
           <h3>Calcul de tête (Q8)</h3>
           <p>99 × 54 : 99 + 1 = 100, 100 × 54 = 5 400, 5 400 − 54 = 5 346.</p>
           <p class="note">Pas encore faits : Q3 et Q4 (aires sur quadrillage), Q5 (représenter 2x, x², 4x, 3x², 3x ; réduire 3x² + x² et 4x + 3x), la suite de Q6 (D à I), Q7 (le train, les coquillages), Q8 (43 × 12, 34 × 101) et Q9.</p>
+        </article>
+      </section>
+      <section>
+        <article class="card" data-recent>
+          <span class="tag">Entraînement · exercices originaux</span>
+          <h2>À toi de jouer : cinq exercices d’entraînement</h2>
+          <h3>1. Suivre un script Scratch</h3>
+          <p>Mets score à 3. Répète quatre fois « ajouter 2 à score ». Après la boucle, si score &gt; 10, ajoute −5 à score. Quelle est la valeur finale ?</p>
+          <details class="a-faire">
+            <summary>Voir le corrigé du script</summary>
+            <p>3 → 5 → 7 → 9 → 11. On teste une seule fois, à la sortie de la boucle : 11 &gt; 10, donc le score final vaut 11 − 5 = <strong>6</strong>.</p>
+          </details>
+          <h3>2. Développer et réduire</h3>
+          <p>Développe (3x − 2)(x − 5), puis contrôle ton résultat pour x = 2.</p>
+          <details class="a-faire">
+            <summary>Voir le corrigé du développement</summary>
+            <p>3x² − 15x − 2x + 10 = <strong>3x² − 17x + 10</strong>. Pour x = 2, le produit vaut 4 × (−3) = −12 et la somme vaut 12 − 34 + 10 = −12.</p>
+          </details>
+          <h3>3. Choisir une identité</h3>
+          <p>Développe (2y + 3)², (2y − 3)² et (2y + 3)(2y − 3). Dans quel cas les termes en y disparaissent-ils ?</p>
+          <details class="a-faire">
+            <summary>Voir le corrigé des trois identités</summary>
+            <p>Le double produit vaut 2 × 2y × 3 = 12y. Les carrés donnent <strong>4y² + 12y + 9</strong> et <strong>4y² − 12y + 9</strong>. Dans le dernier produit seulement, −6y et +6y s’annulent : il reste <strong>4y² − 9</strong>.</p>
+          </details>
+          <h3>4. Comparer trois programmes</h3>
+          <p>A = 3(x + 4) − x, B = 2(x + 6) et C = x² + 12. Pour x = 2, tous donnent 16. Lesquels sont équivalents ? Justifie et donne un contre-exemple pour l’autre.</p>
+          <details class="a-faire">
+            <summary>Voir le corrigé des programmes</summary>
+            <p>A = 3x + 12 − x = 2x + 12 et B = 2x + 12 : <strong>A et B sont équivalents</strong>. Pour x = 1, ils donnent 14, mais C donne 13. Ce contre-exemple suffit.</p>
+          </details>
+          <h3>5. Réduire un triangle</h3>
+          <p>Deux triangles sont semblables. Au côté de 15 cm du premier correspond un côté de 9 cm du second. Quelles longueurs correspondent à 10 cm et à 12 cm ?</p>
+          <details class="a-faire">
+            <summary>Voir le corrigé de la réduction</summary>
+            <p>Du premier au second, k = 9/15 = 0,6. Les longueurs cherchées sont 10 × 0,6 = <strong>6 cm</strong> et 12 × 0,6 = <strong>7,2 cm</strong>. Toutes les longueurs ont diminué.</p>
+          </details>
         </article>
       </section>
     </div>
@@ -735,17 +903,30 @@
 
         <article class="card" data-recent>
           <span class="tag">Extra · calcul littéral</span>
-          <h2>Développer plus loin : double distributivité, signes, vérification</h2>
+          <h2>Vérifier un développement : bordure, signes et essais</h2>
           <ul class="bullets">
-            <li>Double distributivité : (a + b)(c + d) = ac + ad + bc + bd. Chaque terme de la première parenthèse multiplie chaque terme de la seconde, ce qui fait quatre produits. Avec le tableau de la fiche, il suffit d’ajouter une ligne : deux lignes, deux colonnes, quatre cases à remplir.</li>
             <li>Exemple : (x + 3)(x + 5) = x² + 5x + 3x + 15 = x² + 8x + 15. Avec des signes : (2x − 3)(x + 4) = 2x² + 8x − 3x − 12 = 2x² + 5x − 12.</li>
             <li>Pourquoi les trois expressions de la bordure comptent la même chose : n × 4 − 4, ce sont quatre côtés de n carreaux, moins les quatre coins comptés deux fois ; n × 2 + (n − 2) × 2, ce sont deux côtés entiers et deux côtés sans leurs coins ; n² − (n − 2)², c’est le grand carré moins le carré blanc du milieu.</li>
             <li>On peut aussi le prouver par le calcul. D’abord n × 2 + (n − 2) × 2 = 2n + 2n − 4 = 4n − 4. Ensuite (n − 2)² = (n − 2)(n − 2) = n² − 2n − 2n + 4 = n² − 4n + 4, donc n² − (n − 2)² = n² − n² + 4n − 4 = 4n − 4. Les trois expressions se réduisent à la même.</li>
             <li>Piège du signe − devant une parenthèse : −(x − 4) = −x + 4, et non −x − 4. Prendre l’opposé change le signe de tous les termes, pas seulement du premier.</li>
             <li>Piège des priorités : dans 3 − 2(x + 5), on ne calcule pas 3 − 2 d’abord, car la multiplication est prioritaire. On distribue −2 : 3 − 2x − 10 = −2x − 7.</li>
             <li>Vérifier un développement en testant une valeur : on remplace la lettre par un nombre simple, par exemple 2, dans l’expression de départ puis dans le résultat. Pour 6y(−4 + 7y) = −24y + 42y² avec y = 2 : d’un côté 12 × (−4 + 14) = 12 × 10 = 120, de l’autre −48 + 168 = 120.</li>
-            <li>Si les deux résultats sont différents, il y a forcément une erreur. S’ils sont égaux, c’est bon signe, mais ce n’est pas une preuve : x² et 2x valent tous les deux 4 pour x = 2 sans être équivalentes (pour x = 3, on trouve 9 et 6). Évite de tester avec 0 ou 1, qui cachent beaucoup d’erreurs.</li>
+            <li>Un test réussi ne suffit pas : x² et 2x valent tous les deux 4 pour x = 2, mais pour x = 3 on trouve 9 et 6. Tester 0 repère une erreur sur la constante ; pour distinguer x de x², choisis plutôt 2 que 0 ou 1.</li>
           </ul>
+        </article>
+
+        <article class="card" data-recent>
+          <span class="tag">Extra · identités remarquables</span>
+          <h2>Calculer de tête autour d’un nombre rond</h2>
+          <p>48 et 52 sont à la même distance de 50. Leur produit vaut (50 − 2)(50 + 2) = 50² − 2² = 2 500 − 4 = <strong>2 496</strong>.</p>
+          <p>Pour 48², les deux facteurs sont du même côté de 50. Cette fois, il faut le double produit : (50 − 2)² = 2 500 − 200 + 4 = <strong>2 304</strong>.</p>
+        </article>
+
+        <article class="card" data-recent>
+          <span class="tag">Extra · Scratch et triangles semblables</span>
+          <h2>Tracer le même triangle à deux échelles</h2>
+          <p>Stylo en position d’écriture, répète trois fois « avancer de 40 pas ; tourner de 120° dans le sens horaire ». Le lutin fait un tour complet (3 × 120° = 360°) et trace un triangle équilatéral. L’angle intérieur mesure 180° − 120° = 60°.</p>
+          <p>Remplace 40 par 60 sans changer les rotations. Les triangles sont semblables : k = 60/40 = 1,5. Le périmètre passe de 120 à 180 pas car chaque longueur est multipliée par 1,5. Les angles, eux, ne changent pas.</p>
         </article>
 
         <article class="card">
@@ -772,7 +953,7 @@
             <li>Signe d’une puissance d’un nombre négatif : avec un exposant pair, les signes moins vont par paires et le résultat est positif, (−2)<sup>4</sup> = 16 ; avec un exposant impair, il en reste un, (−3)³ = −27. Même chose pour les exposants négatifs : (−3)<sup>−4</sup> = 1/81, mais (−2)<sup>−3</sup> = 1/(−8) = −0,125.</li>
             <li>Calculatrice : la touche x<sup>y</sup> (ou ^) calcule n’importe quelle puissance, 3 ^ 7 = 2 187 ; la touche 10<sup>x</sup> donne directement une puissance de dix. Pour un exposant négatif, utilise la touche (−) du signe, pas la touche de soustraction, et mets les parenthèses autour d’une base négative.</li>
             <li>Les puissances de 2 reviennent partout en informatique : 2<sup>8</sup> = 256 (le nombre de valeurs d’un octet), 2<sup>10</sup> = 1 024. Comme 1 024 est proche de 1 000, on a longtemps dit « 1 Ko = 1 024 octets ». Aujourd’hui, 1 ko vaut officiellement 1 000 octets, et 1 024 octets s’appelle un kibioctet (Kio). C’est pour cela qu’un disque vendu « 1 To » affiche un peu moins de 1 000 Go sur l’ordinateur.</li>
-            <li>Ordre de grandeur : la puissance de dix la plus proche d’un nombre. La distance Terre-Soleil, 1,49 × 10<sup>8</sup> km, est de l’ordre de 10<sup>8</sup> km ; la taille d’un atome, 10<sup>−10</sup> m. L’écriture scientifique permet justement de repérer l’ordre de grandeur d’un coup d’œil grâce à la puissance de 10.</li>
+            <li>Ordre de grandeur : la puissance de dix la plus proche d’un nombre. La distance Terre-Soleil, environ 1,50 × 10<sup>8</sup> km, est de l’ordre de 10<sup>8</sup> km ; la taille d’un atome, 10<sup>−10</sup> m. L’écriture scientifique permet justement de repérer l’ordre de grandeur d’un coup d’œil grâce à la puissance de 10.</li>
             <li>Rappel utile : 10<sup>−2</sup> = 0,01, et non −100. Pour une puissance de 10, un exposant négatif donne un nombre positif plus petit que 1, jamais un nombre négatif.</li>
           </ul>
         </article>
@@ -791,12 +972,14 @@
     </section>
 
     <footer>
-      Sources : deux PDF du 4 octobre, des pages du cahier de leçons (fractions, racines carrées, Pythagore, unités, fiches de mémorisation) et du cahier d’exercices (questions du jour, nombres, fonctions, problèmes, calcul littéral), puis la fiche Puissances numérisée le 19 octobre, 2 pages,
-      et la leçon « Les calculs littéraux » avec sa fiche méthode « Développer », 3 pages numérisées le 22 novembre (la fiche y est photographiée deux fois).
-      L’orthographe est corrigée. Les erreurs relevées sont signalées, et les exercices non faits restent indiqués comme tels.
+      Sources : cahiers de leçons et d’exercices du 4 octobre 2026 ; fiche « Puissances » du 19 octobre 2026 (2 pages) ;
+      leçon « Les calculs littéraux » et fiche « Développer » du 22 novembre 2026 (3 pages, dont une fiche photographiée deux fois).
+      Numérisation du 23 décembre 2026 (9 pages) : puissances (1–2), Scratch (3), calcul littéral, carré bordé et distributivité simple (4–6),
+      double distributivité et identités remarquables (7), conjectures et contre-exemple (8), rappels sur les triangles semblables (9).
+      Les pages déjà présentes sont regroupées. Les cinq exercices d’entraînement et leurs corrigés ont été créés pour cette révision.
     </footer>
   </div>
 
-  <script src="../cahier.js?v=26"></script>
+  <script src="../cahier.js?v=27"></script>
 </body>
 </html>

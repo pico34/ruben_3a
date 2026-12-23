@@ -4,4 +4,70 @@ QUIZ.expliquer = [
   { q: "Quels éléments accompagnent le dessin sur le croquis du cahier ?", reponse: "Le croquis a d’abord un titre : « Évolution de Prades-le-Lez entre 1960 et 2025 ». Il a une légende, qui explique chaque couleur et chaque figuré. Il a une échelle : un segment qui représente 500 m. Enfin, une flèche marquée N indique le nord : c’est l’orientation.", cles: ["titre", "légende", "échelle", "500 m", "nord"], recent: true },
   { q: "Explique la légende du croquis de Prades-le-Lez.", reponse: "La légende compte cinq figurés. Le trait bleu représente le Lez, le cours d’eau qui traverse le croquis. Le vert représente les espaces naturels, la forêt et la garrigue. Le jaune pâle représente les espaces dédiés à l’agriculture. La tache marron est le village de Prades-le-Lez en 1960, et le contour semé de petits points montre Prades-le-Lez aujourd’hui.", cles: ["le Lez", "espaces naturels", "garrigue", "agriculture", "1960", "aujourd’hui"], recent: true },
   { q: "D’après le croquis, qu’est-ce qui a changé à Prades-le-Lez entre 1960 et 2025 ?", reponse: "En 1960, Prades-le-Lez est un village : sur le croquis, c’est une seule petite tache marron, à l’est du Lez. Aujourd’hui, Prades-le-Lez occupe des zones bien plus grandes, dessinées avec un contour et des petits points. On en voit autour de l’ancien village, au nord-est, et aussi à l’ouest : il y en a des deux côtés du Lez. Prades-le-Lez s’est donc beaucoup étendue, sur des espaces qui n’étaient pas construits en 1960. Autour, le croquis montre des espaces naturels, forêt et garrigue, et des espaces dédiés à l’agriculture.", cles: ["village", "tache marron", "des deux côtés du Lez", "étendue", "espaces naturels"], recent: true },
+  {
+    q: "Décris une aire urbaine en allant du centre vers l’extérieur. Que montrent les flèches ?",
+    reponse: "La ville-centre et ses banlieues forment le pôle urbain. Autour se trouve la couronne périurbaine, avec ses villages. Le pôle et la couronne forment ensemble l’aire urbaine. Les flèches montrent les mouvements pendulaires des habitants qui rejoignent leur travail dans le pôle avant de rentrer chez eux.",
+    cles: ["ville-centre", "banlieues", "pôle urbain", "couronne périurbaine", "mouvements pendulaires"],
+    recent: true
+  },
+  {
+    q: "Comment expliquer qu’un village autour de Montpellier grandisse alors que des habitants travaillent toujours en ville ?",
+    reponse: "Des familles quittent Montpellier pour trouver un logement moins cher ou une maison plus grande. Elles recherchent aussi le calme et la proximité de la nature. Le village gagne des habitants, mais certains gardent leur emploi dans le pôle urbain. Ils font alors des allers-retours quotidiens.",
+    cles: ["Montpellier", "logement", "calme", "nature", "emploi", "allers-retours"],
+    recent: true
+  },
+  {
+    q: "Situe la France métropolitaine en Europe et explique pourquoi le territoire national est plus vaste.",
+    reponse: "La France métropolitaine est un carrefour entre l’Europe du Nord et l’Europe du Sud. Elle s’ouvre sur la Manche, l’océan Atlantique et la mer Méditerranée. Le territoire national comprend aussi des territoires d’outre-mer, dont les départements et régions d’outre-mer, les DROM.",
+    cles: ["carrefour", "Europe du Nord", "Europe du Sud", "Manche", "Atlantique", "Méditerranée", "DROM"],
+    recent: true
+  },
+  {
+    q: "Associe chacun des cinq fleuves étudiés à la mer ou à l’océan qu’il rejoint.",
+    reponse: "La Seine rejoint la Manche. La Loire et la Garonne se dirigent vers l’océan Atlantique, la Garonne par l’estuaire de la Gironde. Le Rhône rejoint la Méditerranée. Le Rhin longe une partie de la frontière avec l’Allemagne avant de poursuivre son cours jusqu’à la mer du Nord.",
+    cles: ["Seine", "Manche", "Loire", "Garonne", "Atlantique", "Rhône", "Méditerranée", "Rhin", "mer du Nord"],
+    recent: true
+  },
+  {
+    q: "Comment placer les cinq massifs du schéma des climats sur une carte de France ?",
+    reponse: "Je place les Pyrénées au sud-ouest, le long de la frontière avec l’Espagne. Le Massif central se trouve au centre-sud. Sur le côté est de la carte, en remontant du sud vers le nord, je situe les Alpes, puis le Jura et enfin les Vosges.",
+    cles: ["Pyrénées", "sud-ouest", "Massif central", "Alpes", "Jura", "Vosges"],
+    recent: true
+  },
+  {
+    q: "Comment une même zone tempérée peut-elle réunir quatre climats en métropole ?",
+    reponse: "La métropole se trouve entre le tropique du Cancer et le cercle polaire arctique, dans la zone tempérée nord. À l’ouest, le climat est océanique. Vers l’est, l’influence continentale est plus forte. Au sud-est, le climat est méditerranéen. En altitude, il est montagnard.",
+    cles: ["tropique du Cancer", "cercle polaire arctique", "océanique", "continentale", "méditerranéen", "montagnard"],
+    recent: true
+  },
+  {
+    q: "Quels atouts du territoire favorisent l’agriculture et le tourisme ?",
+    reponse: "Le climat tempéré est favorable à l’agriculture. La variété des paysages et des climats attire des touristes, par exemple sur les littoraux et en montagne. Le patrimoine historique, culturel et religieux contribue aussi à l’importance du tourisme.",
+    cles: ["climat tempéré", "agriculture", "paysages", "climats", "patrimoine", "tourisme"],
+    recent: true
+  },
+  {
+    q: "Sur la carte des aires urbaines, pourquoi le plus grand cercle n’indique-t-il pas forcément la croissance la plus rapide ?",
+    reponse: "La taille du cercle donne le nombre d’habitants en 2007. Le plus grand correspond à l’aire de Paris avec 11,8 millions d’habitants. La teinte indique la croissance moyenne annuelle entre 1990 et 2007. Les fortes hausses se situent surtout au Sud et à l’Ouest. Au Nord, les hausses sont souvent plus faibles et il y a parfois des baisses.",
+    cles: ["taille", "2007", "Paris", "11,8 millions", "teinte", "1990", "Sud", "Ouest", "Nord"],
+    recent: true
+  },
+  {
+    q: "Distingue une migration interne d’un mouvement pendulaire en donnant deux exemples.",
+    reponse: "Une migration interne est un changement de résidence dans le même pays, par exemple quand une famille quitte Lille pour habiter à Bordeaux. Un mouvement pendulaire est un aller-retour régulier entre le domicile et le travail, par exemple entre un village et Montpellier. Dans le second cas, on ne déménage pas.",
+    cles: ["changement de résidence", "même pays", "aller-retour", "domicile", "travail"],
+    recent: true
+  },
+  {
+    q: "Explique les contrastes entre le Sud, l’Ouest et le Nord dans les exemples de migrations du cahier.",
+    reponse: "Au Sud et à l’Ouest, Marseille et Bordeaux attirent notamment des retraités qui recherchent la douceur du climat et la tranquillité. Au Nord, dans le bassin de Lens, la fermeture des mines de charbon a supprimé des emplois. Cela a pu inciter certains habitants à partir.",
+    cles: ["Marseille", "Bordeaux", "retraités", "Lens", "mines de charbon", "emplois"],
+    recent: true
+  },
+  {
+    q: "Comment Paris peut-elle attirer des habitants et en voir partir en même temps ?",
+    reponse: "Paris attire des étudiants grâce à ses grandes écoles et à ses universités comme la Sorbonne. En revanche, le coût de la vie et la foule peuvent inciter des familles à partir. Les raisons de choisir un lieu de résidence varient selon les besoins de chacun.",
+    cles: ["étudiants", "grandes écoles", "universités", "coût de la vie", "foule", "familles"],
+    recent: true
+  },
 ];

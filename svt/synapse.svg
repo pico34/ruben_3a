@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 406" role="img" aria-labelledby="titre description" font-family="Arial, sans-serif" font-size="17" fill="#1d4e89">
+  <title id="titre">La synapse : passage du message au neurone suivant</title>
+  <desc id="description">L’influx nerveux arrive dans le bouton synaptique. Une vésicule libère des molécules de neurotransmetteur. Elles traversent l’espace synaptique et se fixent sur les récepteurs du neurone postsynaptique. Dans cet exemple, un nouveau message électrique apparaît.</desc>
+  <defs>
+    <g id="vesicule">
+      <circle r="20" stroke="#1d4e89" stroke-width="2" fill="#fff"/>
+      <g fill="#9c2f2f">
+        <circle cx="-8" cy="-5" r="4"/>
+        <circle cx="5" cy="-9" r="4"/>
+        <circle cx="10" cy="4" r="4"/>
+        <circle cx="-4" cy="8" r="4"/>
+      </g>
+    </g>
+    <path id="recepteur" d="M-13 12v-25h5a8 8 0 0 0 16 0h5v25H5V2H-5v10Z" fill="#a2d7b9" stroke="#1f6b45" stroke-width="2.5"/>
+  </defs>
+  <rect width="420" height="406" fill="#fff"/>
+  <g xmlns:xlink="http://www.w3.org/1999/xlink" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Arrivée de l’influx et libération du neurotransmetteur -->
+    <path d="M88 10V49C88 86 18 71 18 144Q18 182 56 182H104C113 182 105 176 105 165A21 21 0 0 1 147 165C147 176 139 182 148 182H190Q224 182 224 144C224 71 154 86 154 49V10" fill="#e8f1fb" stroke="#1d4e89" stroke-width="3"/>
+    <use xlink:href="#vesicule" x="61" y="139"/>
+    <use xlink:href="#vesicule" x="114" y="103"/>
+    <use xlink:href="#vesicule" x="178" y="136"/>
+    <path d="M118 17h6v40h8l-11 17-11-17h8Z" fill="#9c2f2f"/>
+    <text x="186" y="34" fill="#9c2f2f" font-weight="bold" font-size="19">Influx nerveux</text>
+    <text x="186" y="55" fill="#9c2f2f">(signal électrique)</text>
+    <path d="M194 87H235M198 136H235" fill="none" stroke="#1d4e89" stroke-width="1.6"/>
+    <text x="245" y="83" font-weight="bold">Bouton</text>
+    <text x="245" y="104" font-weight="bold">synaptique</text>
+    <text x="245" y="142" font-weight="bold">Vésicule</text>
+
+    <!-- Espace entre les deux membranes -->
+    <g fill="#9c2f2f">
+      <circle cx="119" cy="162" r="5"/>
+      <circle cx="133" cy="173" r="5"/>
+      <circle cx="122" cy="185" r="5"/>
+      <circle cx="143" cy="198" r="5"/>
+      <circle cx="99" cy="206" r="5"/>
+      <circle cx="172" cy="212" r="5"/>
+      <circle cx="63" cy="221" r="5"/>
+      <circle cx="134" cy="230" r="5"/>
+      <path d="M82 214h3v18h5l-6.5 11-6.5-11h5ZM154 218h3v18h5l-6.5 11-6.5-11h5Z"/>
+      <path d="M172 212 201 187 231 174" fill="none" stroke="#9c2f2f" stroke-width="1.6"/>
+      <text x="235" y="178" font-weight="bold" font-size="16">Neurotransmetteur</text>
+    </g>
+    <path d="M215 187h9v75h-9M224 229h11" fill="none" stroke="#1d4e89" stroke-width="1.8"/>
+    <text x="245" y="232" font-weight="bold">Espace</text>
+    <text x="245" y="253" font-weight="bold">synaptique</text>
+
+    <!-- Fixation sur les récepteurs du second neurone -->
+    <path d="M12 391V299Q12 270 42 270H197Q227 270 227 299V391" fill="#e1f3e9" stroke="#1f6b45" stroke-width="3"/>
+    <use xlink:href="#recepteur" x="56" y="270"/>
+    <use xlink:href="#recepteur" x="120" y="270"/>
+    <use xlink:href="#recepteur" x="184" y="270"/>
+    <circle cx="56" cy="257" r="5" fill="#9c2f2f"/>
+    <circle cx="120" cy="257" r="5" fill="#9c2f2f"/>
+    <g fill="#1f6b45">
+      <path d="M197 279 235 292M219 350H235" stroke="#1f6b45" stroke-width="1.6"/>
+      <text x="245" y="298" font-weight="bold">Récepteurs</text>
+      <text x="245" y="346" font-weight="bold">Neurone</text>
+      <text x="245" y="367" font-weight="bold">postsynaptique</text>
+    </g>
+    <g fill="#9c2f2f" text-anchor="middle">
+      <path d="M117 292h6v21h8l-11 17-11-17h8Z"/>
+      <text x="120" y="352" font-weight="bold">Nouveau message</text>
+      <text x="120" y="374" font-weight="bold">électrique</text>
+    </g>
+  </g>
+</svg>

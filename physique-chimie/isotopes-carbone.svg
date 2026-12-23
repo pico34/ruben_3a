@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 408 274" role="img" aria-labelledby="titre description" font-family="Arial, sans-serif" font-size="18" fill="#243748">
+  <title id="titre">Les noyaux de trois isotopes du carbone</title>
+  <desc id="description">Le nombre de protons Z vaut toujours 6. Le carbone 12 a 6 neutrons, le carbone 13 en a 7 et le carbone 14 en a 8. Le nombre de masse A est indiqué en haut à gauche du symbole C, Z en bas à gauche.</desc>
+  <defs>
+    <g id="proton">
+      <circle r="10" fill="#9c2f2f"/>
+      <path d="M-5 0H5 M0 -5V5" stroke="white" stroke-width="2"/>
+    </g>
+    <circle id="neutron" r="9" fill="#deeee5" stroke="#1f6b45" stroke-width="2"/>
+    <g id="carbone12">
+      <use xlink:href="#proton" x="-11" y="-38"/>
+      <use xlink:href="#neutron" x="11" y="-38"/>
+      <use xlink:href="#neutron" x="-22" y="-19"/>
+      <use xlink:href="#proton" y="-19"/>
+      <use xlink:href="#proton" x="22" y="-19"/>
+      <use xlink:href="#neutron" x="-11"/>
+      <use xlink:href="#neutron" x="11"/>
+      <use xlink:href="#proton" x="-22" y="19"/>
+      <use xlink:href="#neutron" y="19"/>
+      <use xlink:href="#proton" x="22" y="19"/>
+      <use xlink:href="#neutron" x="-11" y="38"/>
+      <use xlink:href="#proton" x="11" y="38"/>
+    </g>
+    <g id="symbole" font-weight="bold">
+      <text x="-5" y="48" text-anchor="end" fill="#9c2f2f">6</text>
+      <text x="-3" y="43" font-size="37">C</text>
+    </g>
+  </defs>
+  <rect width="408" height="274" fill="white"/>
+  <path d="M136 12V228 M272 12V228" stroke="#d9e2eb" stroke-width="1.5"/>
+  <g text-anchor="end" font-weight="bold" fill="#1d4e89">
+    <text x="63" y="26">12</text>
+    <text x="199" y="26">13</text>
+    <text x="335" y="26">14</text>
+  </g>
+  <use xlink:href="#symbole" x="68"/>
+  <use xlink:href="#symbole" x="204"/>
+  <use xlink:href="#symbole" x="340"/>
+  <g transform="translate(0 114)">
+    <use xlink:href="#carbone12" x="68"/>
+    <use xlink:href="#carbone12" x="204"/>
+    <use xlink:href="#neutron" x="237"/>
+    <use xlink:href="#carbone12" x="340"/>
+    <use xlink:href="#neutron" x="373"/>
+    <use xlink:href="#neutron" x="307"/>
+  </g>
+  <g text-anchor="middle">
+    <g fill="#9c2f2f">
+      <text x="68" y="191">6 protons</text>
+      <text x="204" y="191">6 protons</text>
+      <text x="340" y="191">6 protons</text>
+    </g>
+    <g fill="#1f6b45" font-weight="bold">
+      <text x="68" y="218">6 neutrons</text>
+      <text x="204" y="218">7 neutrons</text>
+      <text x="340" y="218">8 neutrons</text>
+    </g>
+    <text x="204" y="260" font-size="20" font-weight="bold">Même Z, mais A change : <tspan fill="#1f6b45">N</tspan> = <tspan fill="#1d4e89">A</tspan> − <tspan fill="#9c2f2f">Z</tspan></text>
+  </g>
+</svg>

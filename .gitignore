@@ -1,5 +1,5 @@
-# Scan d'histoire du 22 novembre : la marge de la page 3 porte le prénom et le numéro de
-# téléphone d'un tiers. Ni cette page ni le PDF qui la contient ne sont publiés ;
-# ils restent en local pour sync_drive.py. Aucune page du site ne les référence.
-drive/files/1J-piXoiFod2Zu-nlw-IwJuY9j6SBlPMA/1J-piXoiFod2Zu-nlw-IwJuY9j6SBlPMA.pdf
-drive/files/1J-piXoiFod2Zu-nlw-IwJuY9j6SBlPMA/pages/page-3.png
+# Les nouveaux PDF et rendus de sync_drive.py restent locaux : les marges
+# peuvent contenir des coordonnées ou des notes personnelles. Les figures
+# déjà suivies restent disponibles. Publier les nouveaux extraits vérifiés
+# séparément, dans le dossier de la matière.
+/drive/files/

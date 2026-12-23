@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 448" role="img" aria-labelledby="titre description" font-family="Arial, sans-serif" font-size="17" fill="#1d4e89">
+  <title id="titre">Structure d’un neurone et sens de l’influx nerveux</title>
+  <desc id="description">Les dendrites reçoivent les messages. Le corps cellulaire contient le noyau. L’influx nerveux parcourt l’axone, entouré par endroits d’une gaine de myéline, jusqu’aux boutons synaptiques.</desc>
+  <rect width="420" height="448" fill="#fff"/>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <!-- Ramifications des dendrites -->
+    <g fill="none" stroke="#1d4e89" stroke-width="3">
+      <path d="M85 103 64 77 55 52 38 43 31 26M55 52l3-19-7-16M38 43 18 42M64 77 43 70 31 59M43 70l-20 3"/>
+      <path d="M111 95 106 62 88 42 84 22M88 42l-16-5M106 62l12-21-3-25M118 41l11-12"/>
+      <path d="M133 102 151 74 156 47 176 30M156 47l-9-22M151 74l26-9 9-15M177 65l21 6"/>
+      <path d="M79 128 49 120 31 101 13 98M31 101l4-12M49 120l-24 10-12-3M72 132 50 146 31 150 17 165M31 150l-11-6"/>
+      <path d="M87 150 65 169 42 181M65 169l1 17-10 12M139 115l29-14 14-16M168 101l20 6"/>
+    </g>
+    <!-- Corps cellulaire et axone en continuité -->
+    <path d="M66 79Q99 112 106 64Q114 111 150 76Q123 116 166 102Q137 117 143 133Q142 151 128 159Q115 166 115 191V355H105V191Q104 150 68 168Q93 133 52 146Q91 124 50 120Q102 130 66 79Z" fill="#e8f1fb" stroke="#1d4e89" stroke-width="2.5"/>
+    <circle cx="110" cy="128" r="15" fill="#adcbe9" stroke="#1d4e89" stroke-width="2"/>
+    <circle cx="105" cy="124" r="5"/>
+    <g stroke="#1f6b45" fill="#dcf0e5" stroke-width="2">
+      <rect x="94" y="205" width="32" height="41" rx="12"/>
+      <rect x="94" y="254" width="32" height="41" rx="12"/>
+      <rect x="94" y="303" width="32" height="41" rx="12"/>
+      <path fill="none" d="M104 212v27m0 22v27m0 22v27"/>
+    </g>
+    <!-- Terminaisons de l’axone -->
+    <path d="M110 355Q89 369 60 378T26 410M61 378Q77 395 71 419M110 355Q130 374 155 381T188 409M110 355Q103 387 126 420" fill="none" stroke="#1d4e89" stroke-width="6"/>
+    <g fill="#cfe3f8" stroke="#1d4e89" stroke-width="2.5">
+      <path d="M22 399Q4 417 24 417T30 399Z"/>
+      <path d="M67 407Q48 427 69 427T75 407Z"/>
+      <path d="M118 409Q110 431 130 427T126 406Z"/>
+      <path d="M180 398Q171 420 191 416T188 396Z"/>
+    </g>
+
+    <!-- Légendes -->
+    <g fill="none" stroke="#1d4e89" stroke-width="1.6">
+      <path d="M177 30H222M128 101 175 83H222M119 128H222M141 143 180 161H222M115 194 171 215H222M126 271 177 254H222M199 408H222"/>
+    </g>
+    <g font-weight="bold">
+      <text x="233" y="36">Dendrites</text>
+      <text x="233" y="89">Corps cellulaire</text>
+      <text x="233" y="134">Noyau</text>
+      <text x="233" y="166">Membrane</text>
+      <text x="233" y="186">plasmique</text>
+      <text x="233" y="221">Axone</text>
+      <text x="233" y="260" fill="#1f6b45">Gaine de myéline</text>
+      <text x="233" y="404">Bouton</text>
+      <text x="233" y="424">synaptique</text>
+    </g>
+    <g fill="#9c2f2f">
+      <path d="M174 285h5v57h7l-9.5 16-9.5-16h7Z"/>
+      <text x="198" y="314" font-size="19" font-weight="bold">Influx nerveux</text>
+      <text x="198" y="336">(signal électrique)</text>
+    </g>
+  </g>
+</svg>

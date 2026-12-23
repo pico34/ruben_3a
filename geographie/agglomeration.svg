@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 458 365" width="916" height="730" font-family="Arial, sans-serif">
+  <title>L’agglomération de Montpellier et ses liens avec Prades-le-Lez</title>
+  <desc>Un cercle rouge entoure la ville-centre et trois exemples de banlieues. Prades-le-Lez, dans la couronne périurbaine, est reliée à ce cercle mais en dehors de lui.</desc>
+  <circle cx="147" cy="212" r="138" fill="#fcf3ec" stroke="#9c2f2f" stroke-width="2.5"/>
+  <path d="M147 46V74" stroke="#455465" stroke-width="2"/>
+  <rect x="72" y="8" width="150" height="38" rx="19" fill="#e5f5ec" stroke="#23714a"/>
+  <g fill="#d6eaf7" stroke="#5489ae" stroke-width="1.5">
+    <circle cx="196" cy="135" r="42"/>
+    <circle cx="77" cy="274" r="40"/>
+    <circle cx="182" cy="295" r="39"/>
+  </g>
+  <circle cx="132" cy="202" r="49" fill="#1d4e89"/>
+  <g text-anchor="middle" font-size="15" font-weight="bold" fill="#183e5b">
+    <text x="147" y="33" fill="#1b6140" font-size="17">Prades-le-Lez</text>
+    <text x="196" y="131" font-size="14">Castelnau-<tspan x="196" dy="18">le-Lez</tspan></text>
+    <text x="77" y="270" font-size="13">Saint-Jean-<tspan x="77" dy="18">de-Védas</tspan></text>
+    <text x="182" y="300">Lattes</text>
+    <text x="132" y="198" fill="#fff">Montpellier<tspan x="132" dy="19" font-size="14" font-weight="normal">Ville-centre</tspan></text>
+  </g>
+  <path d="M181 205H302m-10-6 10 6-10 6" stroke="#9c2f2f" stroke-width="2" fill="none"/>
+  <g fill="#193954" font-size="16">
+    <text x="309" y="145" font-weight="bold">Équipements<tspan x="309" dy="20">et services</tspan></text>
+    <text x="309" y="201">Gares<tspan x="309" dy="24">Préfecture</tspan><tspan x="309" dy="24">Palais de justice</tspan></text>
+    <path d="M252 123 284 75H299" fill="none" stroke="#9c2f2f" stroke-width="1.6"/>
+    <text x="304" y="80" fill="#9c2f2f" font-weight="bold">Agglomération</text>
+  </g>
+</svg>

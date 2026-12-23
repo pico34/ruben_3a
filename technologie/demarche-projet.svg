@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 698" font-family="Arial, sans-serif" font-size="20" text-anchor="middle" role="img" aria-labelledby="titre description">
+  <title id="titre">Les six étapes de la démarche de projet</title>
+  <desc id="description">Après l’idée, on analyse le besoin. S’il n’est pas validé, on revient à l’idée. Sinon, on réalise le cahier des charges, on conçoit un prototype, on produit, on commercialise puis on élimine ou recycle le produit.</desc>
+  <defs>
+    <path id="fleche" d="M-2 0H2V13H8L0 24L-8 13H-2Z" fill="#1d4e89"/>
+    <g id="etape">
+      <rect x="40" width="300" height="50" rx="9" fill="white" stroke="#1d4e89" stroke-width="2.5"/>
+      <circle cx="40" cy="25" r="19" fill="#1d4e89"/>
+    </g>
+    <g id="etape-longue">
+      <rect x="40" width="300" height="64" rx="9" fill="white" stroke="#1d4e89" stroke-width="2.5"/>
+      <circle cx="40" cy="32" r="19" fill="#1d4e89"/>
+    </g>
+  </defs>
+  <rect width="400" height="698" fill="white"/>
+  <rect x="138" y="10" width="104" height="44" rx="22" fill="#1d4e89"/>
+  <text x="190" y="39" fill="white" font-weight="bold">Idée</text>
+  <use href="#fleche" x="190" y="54"/>
+  <use href="#etape" y="78"/>
+  <use href="#fleche" x="190" y="128"/>
+  <path d="M190 152L307 210L190 268L73 210Z" stroke="#1d4e89" stroke-width="2.5" fill="#1d4e89" fill-opacity=".06"/>
+  <g fill="#1d4e89" font-weight="bold" font-size="19">
+    <text x="190" y="205">Le besoin</text>
+    <text x="190" y="227">est-il validé ?</text>
+  </g>
+  <g fill="#9c2f2f" font-weight="bold">
+    <path d="M307 210H384V32H254" fill="none" stroke="#9c2f2f" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M242 32L256 24V40Z"/>
+    <text x="346" y="199">Non</text>
+    <text x="317" y="22" font-size="18">Revoir l’idée</text>
+  </g>
+  <g fill="#1f6b45" font-weight="bold">
+    <path d="M188 268H192V294H198L190 306L182 294H188Z"/>
+    <text x="221" y="293">Oui</text>
+  </g>
+  <use href="#etape-longue" y="306"/>
+  <use href="#fleche" x="190" y="370"/>
+  <use href="#etape" y="394"/>
+  <use href="#fleche" x="190" y="444"/>
+  <use href="#etape" y="468"/>
+  <use href="#fleche" x="190" y="518"/>
+  <use href="#etape" y="542"/>
+  <use href="#fleche" x="190" y="592"/>
+  <use href="#etape-longue" y="616"/>
+  <g font-weight="bold" fill="white">
+    <text x="40" y="110">1</text>
+    <text x="40" y="345">2</text>
+    <text x="40" y="426">3</text>
+    <text x="40" y="500">4</text>
+    <text x="40" y="574">5</text>
+    <text x="40" y="655">6</text>
+  </g>
+  <g font-weight="bold" fill="#1d4e89">
+    <text x="190" y="110">Analyser le besoin</text>
+    <text x="190" y="334">Réaliser le cahier</text>
+    <text x="190" y="357">des charges</text>
+    <text x="190" y="426">Concevoir (prototype)</text>
+    <text x="190" y="500">Produire</text>
+    <text x="190" y="574">Commercialiser</text>
+    <text x="190" y="644">Éliminer le produit</text>
+    <text x="190" y="667">(recycler)</text>
+  </g>
+</svg>

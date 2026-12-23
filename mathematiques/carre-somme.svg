@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 404" role="img" aria-labelledby="titre description"
+     font-family="Arial, sans-serif" font-size="23" font-weight="bold" text-anchor="middle">
+  <title id="titre">Découpage du carré de côté a + b</title>
+  <desc id="description">Chaque côté est partagé en deux longueurs a et b. Les quatre pièces ont pour aires a², ab, ab et b². Les deux rectangles de même aire donnent le terme 2ab.</desc>
+  <rect width="400" height="404" fill="white"/>
+
+  <rect x="74" y="60" width="180" height="180" fill="#1d4e89" fill-opacity=".12"/>
+  <path d="M254 60H354V240H254Z M74 240H254V340H74Z" fill="#1f6b45" fill-opacity=".13"/>
+  <rect x="254" y="240" width="100" height="100" fill="#9c2f2f" fill-opacity=".1"/>
+  <g stroke="#1d4e89" fill="none">
+    <path d="M74 60H354V340H74Z M254 60V340 M74 240H354" stroke-width="3"/>
+    <path d="M74 50V40H354V50 M254 40V50 M64 60H54V340H64 M54 240H64 M74 350V360H354V350" stroke-width="2"/>
+  </g>
+
+  <g fill="#1d4e89">
+    <text x="164" y="29">a</text>
+    <text x="304" y="29">b</text>
+    <text x="33" y="158">a</text>
+    <text x="33" y="298">b</text>
+    <text x="214" y="389">a + b</text>
+  </g>
+  <g font-size="32">
+    <text x="164" y="161" fill="#1d4e89">a²</text>
+    <text x="304" y="161" fill="#1f6b45">ab</text>
+    <text x="164" y="301" fill="#1f6b45">ab</text>
+    <text x="304" y="301" fill="#9c2f2f">b²</text>
+  </g>
+</svg>

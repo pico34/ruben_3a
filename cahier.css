@@ -65,7 +65,7 @@ h3 { margin: 0 0 8px; font-size: 18px; }
 
 .matieres {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
   gap: 12px;
   margin: 22px 0 36px;
 }
@@ -158,6 +158,53 @@ section { margin: 18px 0 26px; }
 .bullets li { margin: 8px 0; }
 .figure { margin: 12px 0 0; }
 .figure figcaption { margin-top: 8px; color: var(--muted); font-size: 13px; }
+.schema { margin: 18px auto; text-align: center; }
+.schema img { margin: auto; }
+.schema figcaption { max-width: 78ch; margin: 8px auto 0; font-size: 14px; }
+.ouvrir-schema {
+  display: block;
+  max-width: 100%;
+  margin: auto;
+  padding: clamp(6px, 1.5vw, 18px);
+  background: white;
+  color: var(--blue);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  cursor: zoom-in;
+  font: inherit;
+}
+.ouvrir-schema span { display: block; margin-top: 8px; font-size: 14px; font-weight: 600; }
+.ouvrir-schema:hover, .ouvrir-schema:focus-visible { border-color: var(--blue); }
+.lecteur-schema { padding: 12px; width: min(96vw, 1060px); max-width: 96vw; max-height: 96dvh; border: none; border-radius: 16px; }
+.lecteur-schema::backdrop { background: rgb(18 29 45 / 72%); }
+.lecteur-schema button {
+  display: block;
+  margin: 0 0 8px auto;
+  border: 0;
+  border-radius: 20px;
+  background: var(--blue);
+  color: white;
+  font: inherit;
+  padding: 7px 16px;
+  cursor: pointer;
+}
+.lecteur-schema div { overflow: auto; max-height: calc(96dvh - 76px); overscroll-behavior: contain; }
+.lecteur-schema img { width: 100%; min-width: 660px; max-width: none; }
+@media (max-width: 720px) {
+  .lecteur-schema::before {
+    content: "Fais glisser pour explorer";
+    float: left;
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 38px;
+  }
+}
+body:has(.lecteur-schema[open]) { overflow: hidden; }
+.source-cahier { margin: 14px 0; border-top: 1px solid var(--line); padding-top: 10px; }
+.source-cahier summary { color: var(--blue); font-weight: 600; font-size: 14px; cursor: pointer; }
+.source-cahier summary:hover { text-decoration: underline; }
+.source-cahier img { margin: auto; }
+body:not([data-vue="complet"]) .reperes-complet { display: none; }
 .tag {
   display: inline-block;
   margin-bottom: 8px;
@@ -456,7 +503,7 @@ footer { padding: 8px 0 40px; color: var(--muted); font-size: 13px; }
   border: 1px solid var(--line);
   background: var(--card);
   border-radius: 999px;
-  padding: 5px 11px;
+  padding: 5px 9px;
 }
 .puce[aria-current="page"] { background: var(--blue); border-color: var(--blue); color: white; }
 .puce-reussir { border-color: var(--ok); color: var(--ok); }
@@ -565,10 +612,7 @@ footer { padding: 8px 0 40px; color: var(--muted); font-size: 13px; }
 .checklist li { position: relative; padding: 10px 12px 10px 42px; border: 1px solid var(--line); border-radius: 12px; background: white; }
 .checklist li::before { content: "✓"; position: absolute; left: 14px; top: 8px; color: var(--ok); font-size: 20px; font-weight: 700; }
 
-@media (max-width: 720px) {
-  .timeline li, .defs, .stats { grid-template-columns: 1fr; }
-  .quiz-head { flex-direction: column; align-items: start; }
-  .barre-ligne { width: calc(100% - 20px); }
+@media (max-width: 1011px) {
   .barre-menu { display: inline-block; }
   .barre-puces {
     display: none;
@@ -588,10 +632,20 @@ footer { padding: 8px 0 40px; color: var(--muted); font-size: 13px; }
   }
   .barre.menu-ouvert .barre-puces { display: flex; }
   .puce { font-size: 14px; padding: 8px 14px; }
+}
+@media (max-width: 720px) {
+  .timeline li, .defs, .stats { grid-template-columns: 1fr; }
+  .quiz-head { flex-direction: column; align-items: start; }
+  .barre-ligne { width: calc(100% - 20px); }
   .barre-sommaire, .barre-vues button { padding: 6px 11px; }
   .etapes { grid-template-columns: 1fr; }
   .barre-accueil { font-size: 16px; }
   header.top { padding-top: 18px; }
+}
+@media (max-width: 460px) {
+  .barre-outils { flex-wrap: wrap; gap: 6px; }
+  .toolbar.barre-vues { flex-wrap: wrap; gap: 4px; }
+  .barre-sommaire, .barre-vues button { font-size: 12px; padding: 7px 6px; }
 }
 
 /* Tableaux (mots interrogatifs, verbes irréguliers, etc.) */
