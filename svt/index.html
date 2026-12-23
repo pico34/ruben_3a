@@ -8,18 +8,22 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,680&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../cahier.css?v=27" />
+  <link rel="stylesheet" href="../cahier.css?v=28" />
 </head>
 <body data-vue="complet" data-matiere="svt">
   <div class="wrap">
     <header class="top">
-      <p class="kicker">SVT · 3e · Thème 3, chapitres 1 et 2</p>
-      <h1>Système nerveux, monde microbien et immunité</h1>
-      <p class="lede">
-        Thème 3, « Le corps humain et la santé » : après « Système nerveux et comportement responsable », le chapitre 2, « Le monde microbien et la santé », va de l’observation des microbes aux défenses de l’organisme.
-        Que se passe-t-il quand un microbe franchit nos barrières ? Retrouve l’inflammation, la phagocytose, les lymphocytes et la mémoire immunitaire, puis l’enquête sur le VIH, la vaccination et les autres moyens de prévention.
-        Complet rassemble cours, fiches et exercices corrigés. Synthèse reprend l’essentiel dans l’ordre du cahier. Extra permet d’aller plus loin.
-      </p>
+      <p class="kicker">SVT · 3e A</p>
+      <h1>Système nerveux et immunité</h1>
+      <p class="lede">Comment ta main se retire-t-elle d’une surface brûlante ? Comment ton corps réagit-il quand un microbe franchit ses barrières ?</p>
+      <nav class="reperes-complet" aria-label="Accès rapide au cours">
+        <a href="#fonctionnement-systeme-nerveux">Réflexes</a>
+        <a href="#neurone-et-synapse">Neurone</a>
+        <a href="#microbiote-intestinal">Microbiote</a>
+        <a href="#inflammation-et-phagocytose">Inflammation</a>
+        <a href="#lymphocytes-et-memoire-immunitaire">Immunité</a>
+        <a href="#prevention-vaccination-et-traitements">Vaccination</a>
+      </nav>
       <div class="toolbar" role="group" aria-label="Version de la lecture">
         <button type="button" data-vue="complet" aria-pressed="true">Complet</button>
         <button type="button" data-vue="synthese" aria-pressed="false">Synthèse</button>
@@ -34,7 +38,7 @@
           <ol class="timeline">
             <li>
               <time>Commande</time>
-              <p>Stimulus → organe récepteur → nerf sensitif → centre nerveux (cerveau, moelle épinière) → nerf moteur → organe effecteur (muscle) → mouvement, la réponse.</p>
+              <p>Stimulus → organe récepteur → nerf sensitif → centre nerveux → nerf moteur → organe effecteur (muscle) → mouvement. Les centres nerveux sont l’encéphale et la moelle épinière. Pour le réflexe de retrait, la moelle épinière commande la réponse sans attendre le cerveau.</p>
             </li>
             <li>
               <time>Aires</time>
@@ -50,11 +54,11 @@
             </li>
             <li>
               <time>Neurone</time>
-              <p>Le système nerveux est fait de <span class="rouge">neurones</span> reliés en réseaux. Un neurone : un corps cellulaire, des <span class="rouge">dendrites</span> qui reçoivent le message, un <span class="rouge">axone</span> qui le transmet sous forme d’un signal électrique, l’<span class="rouge">influx nerveux</span>.</p>
+              <p>Le système nerveux contient des <span class="rouge">neurones</span> reliés en réseaux. Un neurone : un corps cellulaire, des <span class="rouge">dendrites</span> qui reçoivent le message, un <span class="rouge">axone</span> qui le transmet sous forme d’un signal électrique, l’<span class="rouge">influx nerveux</span>.</p>
             </li>
             <li>
               <time>Synapse</time>
-              <p><span class="rouge">Synapse</span> : zone de contact entre deux neurones. Le message y devient chimique : un neurotransmetteur est libéré, traverse l’espace synaptique, se fixe sur les récepteurs du neurone postsynaptique et déclenche un nouveau message électrique dans le neurone suivant.</p>
+              <p><span class="rouge">Synapse</span> : zone de communication entre deux cellules. Dans la synapse chimique étudiée, un neurotransmetteur traverse l’espace synaptique et se fixe sur les récepteurs du neurone suivant. Cela peut déclencher un nouvel influx nerveux.</p>
             </li>
           </ol>
         </article>
@@ -74,16 +78,16 @@
           <h2>Chapitre 2 — Le monde microbien et la santé. I. L’ubiquité des micro-organismes</h2>
           <p>Le TP d’observation au microscope montre trois micro-organismes (MO) très différents :</p>
           <ul class="bullets">
-            <li><strong>Moisissures</strong> (champignons microscopiques, ×40) : <em>Penicillium roqueforti</em> transforme le lait de brebis en roquefort. Elles produisent des <strong>spores</strong>, en forme de sphères, et donnent au fromage son aspect veiné et son goût.</li>
+            <li><strong>Moisissures</strong> (champignons microscopiques, ×40) : <em>Penicillium roqueforti</em> participe à l’affinage du roquefort. Cette moisissure produit des <strong>spores</strong> et donne au fromage son aspect veiné et son goût.</li>
             <li><strong>Bactéries</strong> (×1200) : des milliards dans un yaourt. Elles transforment le sucre du lait en <strong>acide lactique</strong>, ce qui fait coaguler le lait. Sphères : <strong>coques</strong>. Bâtons (ou bâtonnets) : <strong>bacilles</strong>.</li>
-            <li><strong>Protozoaires</strong> (×400) : animaux unicellulaires selon le TP (eucaryotes unicellulaires), abondants dans l’eau stagnante. La <strong>paramécie</strong> a une forme allongée et des cils pour se déplacer.</li>
+            <li><strong>Protozoaires</strong> (×400) : êtres vivants formés d’une seule cellule avec un noyau. La <strong>paramécie</strong> a une forme allongée et des cils pour se déplacer.</li>
           </ul>
-          <p><strong>Bilan</strong> : les microbes sont des êtres vivants invisibles à l’œil nu, qui vivent dans tous les milieux. Ils sont partout, en grand nombre et en contact permanent avec notre organisme.</p>
+          <p><strong>Bilan</strong> : on trouve des microbes dans l’air, l’eau, le sol, les aliments et sur notre corps. Les trois exemples observés sont des êtres vivants microscopiques.</p>
           <ul class="bullets">
-            <li><span class="rouge">Ubiquité</span> : extrême abondance dans l’environnement.</li>
-            <li>Il y a <span class="rouge">4 principaux groupes de microbes</span> : les bactéries, les virus, les protozoaires et les champignons.</li>
+            <li><span class="rouge">Ubiquité</span> : présence dans des milieux très variés. L’abondance désigne le nombre d’individus dans un milieu.</li>
+            <li>Le cours distingue <span class="rouge">4 groupes de microbes</span> : les bactéries, les virus, les protozoaires et les champignons microscopiques.</li>
             <li><span class="rouge">Bactérie</span> : organisme unicellulaire sans noyau.</li>
-            <li><span class="rouge">Virus</span> : être vivant microscopique capable de pénétrer dans une cellule et de s’y multiplier.</li>
+            <li><span class="rouge">Virus</span> : agent microscopique qui n’est pas une cellule et ne peut se multiplier que dans une cellule hôte.</li>
           </ul>
           <p><strong>DM, taille réelle</strong> : on mesure la barre d’échelle sur la photo (L, en mm), on lit la taille réelle qu’elle représente (E), on mesure le micro-organisme sur la photo (l, en mm), puis taille réelle = l × E ÷ L, dans la même unité que E. Exemple : 60 × 0,5 ÷ 7 ≈ 4,3 µm. Rappel : 1 mm = 1 000 µm et 1 µm = 1 000 nm.</p>
           <p class="note">La suite du chapitre (microbiote, contamination, barrières naturelles) est dans la carte suivante.</p>
@@ -93,16 +97,16 @@
         <article class="card" data-recent>
           <h2>Chapitre 2 — suite : le microbiote, la contamination et les barrières naturelles</h2>
           <ul class="bullets">
-            <li>De très nombreuses bactéries (« des millions », écrit le cahier) vivent dans notre intestin sans engendrer de maladies. Elles sont même essentielles au bon fonctionnement de notre organisme : elles aident à la digestion et nous protègent contre les bactéries potentiellement pathogènes provenant de notre alimentation.</li>
-            <li>La plupart des micro-organismes sont inoffensifs. Certains (0,1 %) provoquent des maladies, quelquefois mortelles : ils sont dits <strong>pathogènes</strong>.</li>
-            <li><span class="rouge">Flore intestinale = microbiote</span> : différentes populations de micro-organismes présentes naturellement dans l’intestin.</li>
+            <li>De nombreuses bactéries de notre intestin participent à la digestion et nous protègent contre certains microbes.</li>
+            <li>La plupart des micro-organismes sont inoffensifs. Un microbe <strong>pathogène</strong> peut provoquer une maladie, mais sa présence ne signifie pas forcément qu’on est malade.</li>
+            <li><span class="rouge">Flore intestinale = microbiote intestinal</span> : ensemble des micro-organismes présents naturellement dans l’intestin.</li>
             <li>Document « Quelle est la différence ? » : un <strong>micro-organisme</strong> est un petit organisme vivant dans divers environnements ; un <strong>microbiote</strong>, une communauté de micro-organismes vivant dans un environnement spécifique ; un <strong>microbiome</strong>, une collection de matériel génétique provenant de tous les micro-organismes qui composent le microbiote.</li>
           </ul>
           <p>Trois mots à ne pas confondre, dans l’ordre du schéma-bilan de l’activité « Les moyens de contamination » :</p>
           <ol class="timeline">
             <li>
               <time>Transmission</time>
-              <p>Les micro-organismes se transmettent d’un individu à l’autre par le sang, l’air, l’eau, les objets ou lors des rapports sexuels.</p>
+              <p>Le microbe passe d’une source (un autre individu ou l’environnement) à un individu.</p>
             </li>
             <li>
               <time>Contamination</time>
@@ -110,13 +114,13 @@
             </li>
             <li>
               <time>Infection</time>
-              <p>Après contamination, les micro-organismes se multiplient dans l’organisme : les virus à l’intérieur de cellules hôtes, les bactéries (productrices ou non de toxines) dans le milieu intérieur.</p>
+              <p>Si les microbes se multiplient dans l’organisme après la contamination, il y a infection. Elle peut rester sans symptômes.</p>
             </li>
           </ol>
           <ul class="bullets">
             <li><span class="rouge">Peau</span> : enveloppe extérieure du corps des animaux vertébrés, constituée par une partie profonde (le derme) et par une couche superficielle (l’épiderme).</li>
             <li><span class="rouge">Muqueuse</span> : couche de cellules qui tapisse les cavités de l’organisme (tube digestif, fosses nasales, bronches, anus…), qui se raccorde avec la peau au niveau des orifices naturels, et qui est lubrifiée par la sécrétion de mucus.</li>
-            <li>Cinq barrières naturelles et un exemple pour chacune, d’après le tableau de l’activité : muqueuse respiratoire (virus de la grippe, gouttelette contaminée) ; muqueuse buccale (virus de l’herpès, salive contaminée) ; peau (bactérie du tétanos, blessure souillée) ; muqueuse digestive (bactérie salmonelle, aliment contaminé) ; muqueuse génitale (virus du sida, le VIH, rapport sexuel non protégé avec un partenaire contaminé).</li>
+            <li>Deux types de barrières et cinq exemples du tableau : la peau (tétanos) et les muqueuses respiratoire (grippe), buccale (herpès), digestive (salmonellose) et génitale (infection par le VIH).</li>
             <li>Une morsure, une coupure ou une piqûre de moustique rompent la peau. Certains virus, comme celui de la rougeole, entrent sans lésion : ils pénètrent dans les cellules d’une muqueuse et traversent la barrière.</li>
           </ul>
         </article>
@@ -125,9 +129,9 @@
         <article class="card" data-recent>
           <h2>Chapitre 2 — III. Les réactions immunitaires</h2>
           <ul class="bullets">
-            <li><strong>Réaction rapide, non spécifique</strong> : l’inflammation se reconnaît à la rougeur, la chaleur, le gonflement et la douleur. Des leucocytes (globules blancs) quittent les vaisseaux et rejoignent la zone touchée.</li>
+            <li><strong>Réaction rapide, non spécifique</strong> : rougeur, chaleur, gonflement et douleur sont des signes d’inflammation, pas une preuve d’infection. Des leucocytes (globules blancs) quittent les vaisseaux et rejoignent la zone touchée.</li>
             <li>Certains leucocytes, les <strong>phagocytes</strong>, éliminent des microbes par <span class="rouge">phagocytose</span> : adhérence → ingestion → digestion → expulsion des déchets.</li>
-            <li><strong>Réponse spécifique</strong>, plus lente au premier contact : les lymphocytes qui reconnaissent un antigène se multiplient, notamment dans les ganglions. Des lymphocytes B produisent des anticorps qui se fixent sur cet antigène. Des lymphocytes T détruisent par contact les cellules infectées.</li>
+            <li><strong>Réponse spécifique</strong>, plus lente au premier contact : les lymphocytes qui reconnaissent un antigène se multiplient, notamment dans les ganglions. Des cellules issues des lymphocytes B produisent des anticorps qui se fixent sur cet antigène et peuvent neutraliser un virus libre. Certains lymphocytes T détruisent les cellules infectées.</li>
             <li><span class="rouge">Mémoire immunitaire</span> : des lymphocytes B et T mémoires persistent. Au contact du même antigène, la réponse est plus rapide et plus forte.</li>
           </ul>
           <p><strong>VIH ≠ SIDA.</strong> Le VIH est un virus qui attaque certains lymphocytes T. Sans traitement, les défenses peuvent s’affaiblir au point que des maladies opportunistes apparaissent : c’est le stade du SIDA. Les antirétroviraux permettent de contrôler le virus.</p>
@@ -147,7 +151,7 @@
       <section>
         <article class="card">
           <span class="tag">Méthode · début du cahier</span>
-          <h2>Consignes pour travailler en SVT</h2>
+          <h2 id="consignes-svt">Consignes pour travailler en SVT</h2>
           <ul class="bullets">
             <li>Matériel à chaque séance : le cahier de SVT et le cahier d’exercices SVT cycle 4, Lelivrescolaire.</li>
             <li>Trois couleurs dans le cahier. Noir : les activités, à comprendre. Bleu : les leçons, à comprendre. Rouge : les définitions, les titres et les conclusions, à apprendre par cœur.</li>
@@ -176,10 +180,10 @@
 
         <article class="card">
           <span class="tag">Chapitre 1 · activité 1</span>
-          <h2>Le cerveau : des aires spécialisées</h2>
+          <h2 id="aires-cerebrales-et-mouvement">Le cerveau : des aires spécialisées</h2>
           <p>Situation de départ : Alain pose sa main sur une plaque chaude et la retire rapidement. Qu’est-ce qui a déclenché le mouvement ? Qui l’a « commandé » ?</p>
           <h3>Schéma de la commande du mouvement</h3>
-          <p>Stimulus → organe récepteur → nerf sensitif → centre nerveux (cerveau et moelle épinière) → nerf moteur → organe effecteur (muscle) → mouvement (réponse).</p>
+          <p>Stimulus → organe récepteur → nerf sensitif → centre nerveux → nerf moteur → organe effecteur (muscle) → mouvement (réponse). L’encéphale, qui comprend le cerveau, et la moelle épinière forment les centres nerveux.</p>
           <figure class="figure schema">
             <img src="commande-mouvement.svg" alt="La peau de la main détecte la chaleur. Le nerf sensitif transmet le message à la moelle épinière. Par le nerf moteur, elle commande la contraction du muscle du bras : la main se retire. Un message monte aussi au cerveau." width="520" />
             <figcaption>Le réflexe de retrait : la moelle épinière commande le mouvement sans attendre le cerveau. La flèche en pointillés montre le trajet du message vers le cerveau.</figcaption>
@@ -195,7 +199,7 @@
           <h3>Le cas d’Alain</h3>
           <p>Après un accident, une lésion d’une aire motrice empêche presque Alain de marcher. Après plusieurs semaines de rééducation, il remarche. Les IRM montrent que les zones activées pendant la marche ne sont plus les mêmes : c’est la plasticité cérébrale.</p>
           <p>Question 3, ta réponse : avant l’accident, ce sont les aires motrices primaires et secondaires qui sont impliquées dans la marche.</p>
-          <p>Question 4, « Expliquez comment le cerveau d’Alain a pu s’adapter » : pas encore remplie. <span class="note">(Piste : grâce à la rééducation et à la plasticité cérébrale, les connexions entre neurones se sont modifiées et d’autres aires cérébrales ont pris le relais de la zone lésée.)</span></p>
+          <p>Question 4, « Expliquez comment le cerveau d’Alain a pu s’adapter » : à compléter en classe.</p>
           <details class="source-cahier">
             <summary>Voir le document original : les aires cérébrales</summary>
             <figure class="figure">
@@ -207,33 +211,33 @@
 
         <article class="card">
           <span class="tag">Chapitre 1 · leçon, partie I</span>
-          <h2>Rappels : le fonctionnement du système nerveux</h2>
+          <h2 id="fonctionnement-systeme-nerveux">Rappels : le fonctionnement du système nerveux</h2>
           <p><strong>1.</strong> Le cerveau (partie de l’encéphale) est organisé en zones appelées <strong>aires cérébrales</strong>, chacune spécialisée dans une fonction précise (motricité, langage, vision, audition).</p>
           <p>L’imagerie médicale (IRM fonctionnelle) permet de visualiser l’activité de ces aires lors de la réalisation d’une tâche.</p>
           <p>Le cerveau conserve une capacité d’adaptation appelée <strong>plasticité cérébrale</strong> : les connexions entre neurones peuvent se modifier au cours de la vie, notamment lors des apprentissages.</p>
-          <p><strong>2.</strong> Le système nerveux est constitué de cellules appelées <span class="rouge">neurones</span>, reliées entre elles en réseaux.</p>
+          <p><strong>2.</strong> Parmi les cellules du système nerveux, les <span class="rouge">neurones</span> sont reliés entre eux en réseaux.</p>
           <p>Un neurone est formé d’un corps cellulaire, de <span class="rouge">dendrites</span> (qui reçoivent le message) et d’un <span class="rouge">axone</span> (qui transmet le message sous forme d’un signal électrique appelé <span class="rouge">influx nerveux</span>).</p>
-          <p>La zone de contact entre deux neurones est appelée <span class="rouge">synapse</span>. Le message y change de nature : il devient chimique grâce à la libération d’une molécule, le <strong>neurotransmetteur</strong>, qui traverse l’espace synaptique et déclenche un nouveau message électrique dans le neurone suivant.</p>
+          <p>La <span class="rouge">synapse</span> est une zone de communication entre un neurone et une autre cellule (neurone ou cellule musculaire, par exemple). Dans la synapse chimique étudiée, un <strong>neurotransmetteur</strong> traverse l’espace synaptique et se fixe sur des récepteurs du neurone suivant. Cela peut déclencher un nouvel influx nerveux.</p>
           <p class="note">Numérotation : le cahier écrit « 1/ Rappels », puis « 2/ », puis « II/ ». Cette page range la leçon en partie I (points 1 et 2) et partie II.</p>
         </article>
 
         <article class="card">
           <span class="tag">À apprendre par cœur</span>
-          <h2>Les définitions écrites en rouge</h2>
+          <h2 id="vocabulaire-neurone">Les définitions écrites en rouge</h2>
           <p class="note">D’après la fiche méthode, le rouge sert aux définitions à savoir par cœur. Dans le scan, tu as écrit ces cinq mots en rouge, tous dans le point 2 de la leçon. Les titres sont aussi en rouge.</p>
           <div class="defs">
-            <article class="def"><h3>Neurones</h3><p>Cellules qui constituent le système nerveux. Elles sont reliées entre elles en réseaux.</p></article>
+            <article class="def"><h3>Neurones</h3><p>Cellules du système nerveux qui reçoivent et transmettent des messages nerveux. Elles sont reliées en réseaux.</p></article>
             <article class="def"><h3>Dendrites</h3><p>Prolongements du neurone qui reçoivent le message.</p></article>
             <article class="def"><h3>Axone</h3><p>Prolongement du neurone qui transmet le message sous forme d’un signal électrique.</p></article>
             <article class="def"><h3>Influx nerveux</h3><p>Le signal électrique transmis par l’axone.</p></article>
-            <article class="def"><h3>Synapse</h3><p>Zone de contact entre deux neurones. Le message y devient chimique grâce au neurotransmetteur.</p></article>
+            <article class="def"><h3>Synapse</h3><p>Zone de communication entre un neurone et une autre cellule. Dans une synapse chimique, un neurotransmetteur transmet le message.</p></article>
           </div>
           <p class="note">« Aires cérébrales », « plasticité cérébrale » et « neurotransmetteur » ne sont pas écrits en rouge dans le cahier. Ils sont à comprendre, et ils reviennent souvent dans les questions.</p>
         </article>
 
         <article class="card">
           <span class="tag">Chapitre 1 · activité 2</span>
-          <h2>Le neurone et la synapse</h2>
+          <h2 id="neurone-et-synapse">Le neurone et la synapse</h2>
           <p>Objectif : décrire la structure d’un neurone et comprendre comment le message nerveux passe d’un neurone à l’autre au niveau d’une synapse.</p>
           <figure class="figure schema">
             <img src="neurone.svg" alt="Les dendrites rejoignent le corps cellulaire qui contient le noyau et est délimité par la membrane plasmique. La gaine de myéline entoure l’axone par endroits. La flèche indique le sens de l’influx vers les boutons synaptiques." width="520" />
@@ -254,7 +258,7 @@
             <li>Récepteurs du neurone postsynaptique fonctionnels : le message passe, le muscle se contracte.</li>
             <li>Récepteurs bloqués par une substance : le message ne passe pas, aucune contraction.</li>
           </ul>
-          <p>Questions 1 (comparer les deux situations) et 2 (rôle du neurotransmetteur et de ses récepteurs) : pas encore remplies. <span class="note">(Piste : le neurotransmetteur libéré dans l’espace synaptique doit se fixer sur les récepteurs du neurone postsynaptique pour faire naître un nouveau message électrique et entraîner la contraction du muscle.)</span></p>
+          <p>Questions 1 (comparer les deux situations) et 2 (rôle du neurotransmetteur et de ses récepteurs) : à compléter en classe.</p>
           <details class="source-cahier">
             <summary>Voir le document original : les légendes du neurone et de la synapse</summary>
             <figure class="figure">
@@ -266,7 +270,7 @@
 
         <article class="card">
           <span class="tag">Chapitre 1 · leçon, partie II</span>
-          <h2>Les conditions d’un bon fonctionnement du système nerveux</h2>
+          <h2 id="hygiene-de-vie-et-systeme-nerveux">Les conditions d’un bon fonctionnement du système nerveux</h2>
           <p>Le fonctionnement du système nerveux dépend de l’hygiène de vie. Le sommeil suffisant et le sport régulier le favorisent ; les écrans le soir, l’alcool, le tabac, le stress important et le cannabis le perturbent, parfois de façon durable.</p>
           <h3>Exercice 2, tes réponses</h3>
           <ul class="bullets">
@@ -280,16 +284,16 @@
       <section>
         <article class="card">
           <span class="tag">Chapitre 2 · activité 1</span>
-          <h2>TP : observation microscopique de micro-organismes</h2>
+          <h2 id="observation-micro-organismes">TP : observation microscopique de micro-organismes</h2>
           <p>Titres écrits à la main en haut de la page, en rouge : « Chapitre 2 : Le monde microbien et la santé », puis « I/ L’ubiquité des micro-organismes (MO) ». C’est le chapitre 2 du programme, toujours dans le thème 3, « Le corps humain et la santé ». Le titre du chapitre, à peine lisible sur le premier scan, est net sur celui du 8 novembre.</p>
           <p>Consigne : associer chaque image au texte correspondant et compléter les textes à trous. Trois photos prises au microscope sont à relier : des bactéries (×1200, des bâtonnets et de petites sphères), des moisissures du roquefort (×40, des filaments terminés par des boules) et une paramécie (×400, une forme allongée).</p>
           <h3>Texte 1 — le roquefort</h3>
-          <p>Le roquefort contient des <strong>champignons microscopiques</strong> comme <em>Penicillium roqueforti</em>, appelés <strong>moisissures</strong>, qui transforment le lait de brebis en fromage. Elles produisent des <strong>spores</strong>, en forme de <strong>sphères</strong>, visibles au microscope. Elles donnent au fromage son aspect veiné et son goût typique.</p>
+          <p>Le roquefort est un fromage au lait de brebis. Une <strong>moisissure</strong>, le <strong>champignon microscopique</strong> <em>Penicillium roqueforti</em>, participe à son affinage : elle lui donne son aspect veiné et son goût typique. Ses <strong>spores</strong> ont ici la forme de petites <strong>sphères</strong>.</p>
           <h3>Texte 2 — le yaourt</h3>
           <p>Un yaourt contient des milliards de <strong>bactéries</strong> vivantes. Elles transforment le sucre du lait en <strong>acide lactique</strong>, ce qui fait <strong>coaguler</strong> le lait. Les bactéries en forme de sphères sont les <strong>coques</strong>, celles en forme de bâtons (ou bâtonnets) sont les <strong>bacilles</strong>.</p>
           <h3>Texte 3 — l’eau stagnante</h3>
-          <p>Ces <strong>protozoaires</strong>, animaux <strong>unicellulaires</strong>, sont abondants dans l’<strong>eau stagnante</strong>. Parmi eux, on trouve notamment des <strong>paramécies</strong>, reconnaissables à leur forme allongée et à leurs <strong>cils</strong> qui leur permettent de se <strong>déplacer</strong>.</p>
-          <p class="note">Retouche : « protozoaires, animaux unicellulaires » est la formulation du TP. Aujourd’hui, on ne les classe plus parmi les animaux mais parmi les eucaryotes unicellulaires (des êtres vivants faits d’une seule cellule à noyau). Garde la formule du cours pour le contrôle, mais sache que la classification a évolué.</p>
+          <p>Les <strong>protozoaires</strong> comme les <strong>paramécies</strong> sont des êtres vivants <strong>unicellulaires</strong> dont la cellule possède un noyau. On trouve des paramécies dans l’<strong>eau stagnante</strong>. On les reconnaît à leur forme allongée et à leurs <strong>cils</strong> qui leur permettent de se <strong>déplacer</strong>.</p>
+          <p class="note">Le TP emploie l’ancienne expression « animaux unicellulaires ». On parle aujourd’hui d’eucaryotes unicellulaires.</p>
           <h3>Bilan</h3>
           <p>Phrase écrite sous l’activité : <strong>« Les microbes sont des êtres vivants invisibles »</strong>. Sous-entendu : invisibles à l’œil nu, et visibles au microscope. C’est ce que montre le TP : trois micro-organismes très différents (champignon, bactérie, protozoaire), tous vivants, tous observés avec un grossissement.</p>
           <p>Le mot du titre, <strong>ubiquité</strong>, signifie « le fait d’être présent partout ». Les micro-organismes sont partout : dans l’air, l’eau, le sol, les aliments et sur notre corps. Le roquefort, le yaourt et l’eau stagnante en sont trois exemples. La définition exacte du cahier, écrite en rouge sous le TP, est dans la carte suivante.</p>
@@ -304,16 +308,15 @@
 
         <article class="card">
           <span class="tag">Chapitre 2 · leçon, partie I</span>
-          <h2>Bilan : les microbes sont partout</h2>
-          <p>Leçon écrite à la main sous le TP : <strong>les microbes sont des êtres vivants invisibles à l’œil nu, qui vivent dans tous les milieux</strong>. Ils sont partout, en grand nombre et en contact permanent avec notre organisme.</p>
+          <h2 id="ubiquite-et-groupes-de-microbes">Bilan : les microbes sont partout</h2>
+          <p><strong>Les microbes sont présents dans des milieux très variés.</strong> Cela ne signifie pas que chaque espèce se trouve partout.</p>
           <p>C’est le sens du titre de la partie I : l’air, l’eau, le sol, les aliments, notre peau et notre tube digestif contiennent des micro-organismes. Nous vivons avec eux en permanence, et la plupart ne nous rendent pas malades.</p>
           <h3>Les définitions écrites en rouge</h3>
-          <p><span class="rouge">Ubiquité</span> : extrême abondance dans l’environnement.</p>
-          <p>Il y a <span class="rouge">4 principaux groupes de microbes</span> : les bactéries, les virus, les protozoaires et les champignons.</p>
+          <p><span class="rouge">Ubiquité</span> : présence presque partout. Le cahier parle aussi d’« extrême abondance » : un grand nombre de bactéries dans un seul yaourt illustre leur abondance, pas leur ubiquité.</p>
+          <p>Le cours distingue <span class="rouge">4 groupes de microbes</span> : les bactéries, les virus, les protozoaires et les champignons microscopiques.</p>
           <p><span class="rouge">Bactérie</span> : organisme unicellulaire sans noyau.</p>
-          <p><span class="rouge">Virus</span> : être vivant microscopique capable de pénétrer dans une cellule et de s’y multiplier.</p>
-          <p>Le TP a montré trois de ces quatre groupes : les bactéries du yaourt, les champignons du roquefort (les moisissures) et un protozoaire, la paramécie. Les virus, eux, sont trop petits pour être vus au microscope du collège.</p>
-          <p class="note">Retouche : la définition du cahier dit « être vivant » pour le virus. Les scientifiques le placent plutôt à la frontière du vivant : un virus n’est pas une cellule (il est non cellulaire), et c’est un parasite intracellulaire obligatoire qui ne peut se multiplier qu’à l’intérieur d’une cellule hôte, en détournant sa machinerie. Garde toutefois la formulation du cours pour le contrôle, c’est elle qui sera attendue. Retiens surtout la fin de la définition : il pénètre dans une cellule et s’y multiplie.</p>
+          <p><span class="rouge">Virus</span> : agent microscopique qui n’est pas une cellule. Il dépend d’une cellule hôte pour se multiplier.</p>
+          <p class="note">Le cahier regroupe les virus avec les microbes. À la différence des trois exemples vivants du TP, les virus ne sont pas constitués de cellules. Leur place parmi les êtres vivants fait débat.</p>
           <details class="source-cahier">
             <summary>Voir le document original : les quatre groupes de microbes</summary>
             <figure class="figure">
@@ -325,7 +328,7 @@
 
         <article class="card">
           <span class="tag">Chapitre 2 · DM</span>
-          <h2>DM : calculer la taille réelle d’un micro-organisme</h2>
+          <h2 id="taille-reelle-micro-organismes">DM : calculer la taille réelle d’un micro-organisme</h2>
           <p>Consigne : estimer la taille réelle de quatre micro-organismes à partir de leur photographie, puis les classer par ordre de taille. Le DM commence par rappeler la méthode vue en mathématiques.</p>
           <h3>La méthode en 4 étapes</h3>
           <p>Pour calculer une taille réelle à partir d’une photographie, on utilise l’<strong>échelle</strong> :</p>
@@ -345,7 +348,7 @@
           <h3>L’exemple : une bactérie</h3>
           <p>La photo d’une bactérie est légendée paroi bactérienne, cytoplasme et membrane plasmique, avec une barre d’échelle de 0,5 µm. Tes mesures : barre d’échelle 7 mm, bactérie 60 mm. Ton calcul : 60 × 0,5 ÷ 7. Tu as écrit comme résultat « 4,28 mm », puis « = 0,00428 µm ».</p>
           <p>Le calcul corrigé : <strong>60 × 0,5 ÷ 7 ≈ 4,3 µm</strong> (4,2857…, qu’on arrondit à 4,3). La bactérie mesure donc un peu plus de 4 micromètres, soit 0,0043 mm.</p>
-          <p class="note">Retouche importante : le résultat est en µm, pas en mm. Dans la formule l × E ÷ L, les deux mesures à la règle (l et L) sont en mm et se « compensent » dans la division : il ne reste que l’unité de E, la taille réelle de la barre. Comme la barre vaut 0,5 µm, le résultat est en µm. Une bactérie de 4,28 mm serait visible à l’œil nu, presque un demi-centimètre : impossible, le TP a eu besoin d’un grossissement ×1200 pour en voir. Enfin, la conversion « 4,28 mm = 0,00428 µm » est fausse dans les deux sens : 1 mm vaut 1 000 µm, donc 4,28 mm = 4 280 µm, et à l’inverse 4,28 µm = 0,00428 mm. Pour garder la bonne unité, écris l’unité de E dès le début du calcul : 60 × 0,5 µm ÷ 7 ≈ 4,3 µm.</p>
+          <p class="note">Les mesures sur la photo (l et L) doivent avoir la même unité. Dans l × E ÷ L, les mm se compensent : il reste l’unité de E. Ici, 60 × 0,5 µm ÷ 7 ≈ 4,3 µm. Pour convertir, 1 mm = 1 000 µm : 4,28 mm = 4 280 µm, alors que 4,28 µm = 0,00428 mm.</p>
           <p class="note">Les trois autres micro-organismes du DM, et le classement par ordre de taille, ne sont pas dans le scan : seule la première page, avec la méthode et l’exemple de la bactérie, est numérisée.</p>
           <details class="source-cahier">
             <summary>Voir le document original : le tableau de proportionnalité</summary>
@@ -358,14 +361,11 @@
 
         <article class="card" data-recent>
           <span class="tag">Chapitre 2 · leçon, suite</span>
-          <h2>Des bactéries utiles dans l’intestin : le microbiote</h2>
-          <p>Leçon écrite à la main en haut d’une nouvelle page du cahier :</p>
-          <p>Des millions de bactéries vivent dans notre intestin sans engendrer de maladies. Elles sont même <strong>essentielles au bon fonctionnement de notre organisme</strong> : ces bactéries aident à la digestion et nous protègent contre les bactéries potentiellement pathogènes provenant de notre alimentation.</p>
-          <p>Si la plupart sont inoffensifs, certains (0,1 %) provoquent des maladies, quelquefois mortelles : ils sont dits <strong>pathogènes</strong>.</p>
-          <p>Dans cette deuxième phrase, « la plupart » et « certains » désignent les micro-organismes en général. L’idée à retenir : presque tous les microbes sont inoffensifs, quelques-uns seulement rendent malade.</p>
-          <p class="note">Retouche : « des millions » est très en dessous de la réalité, l’intestin abrite des milliers de milliards de bactéries. Vérifie en classe si le mot dicté n’était pas « milliards ». L’idée, elle, ne change pas : ces bactéries sont très nombreuses, utiles, et ne rendent pas malade.</p>
+          <h2 id="microbiote-intestinal">Des bactéries utiles dans l’intestin : le microbiote</h2>
+          <p>Des milliers de milliards de bactéries vivent dans notre intestin. Beaucoup contribuent au <strong>bon fonctionnement de notre organisme</strong> : elles participent à la digestion et nous protègent contre certains microbes.</p>
+          <p>La plupart des micro-organismes sont inoffensifs. Un microbe est dit <strong>pathogène</strong> s’il peut provoquer une maladie. Le risque dépend notamment de l’état des défenses de la personne. Il n’existe pas de pourcentage universel de microbes pathogènes.</p>
           <h3>La définition écrite en rouge</h3>
-          <p><span class="rouge">Flore intestinale = microbiote</span> : différentes populations de micro-organismes présentes naturellement dans l’intestin.</p>
+          <p><span class="rouge">Flore intestinale = microbiote intestinal</span> : ensemble des micro-organismes présents naturellement dans l’intestin. La peau et la bouche ont aussi leur microbiote.</p>
           <h3>Document collé : « Quelle est la différence ? »</h3>
           <p>Un petit document imprimé est collé sous la leçon. Il distingue trois mots qui se ressemblent, chacun avec son dessin :</p>
           <ul class="bullets">
@@ -385,7 +385,7 @@
 
         <article class="card" data-recent>
           <span class="tag">Chapitre 2 · activité</span>
-          <h2>Activité : les moyens de contamination</h2>
+          <h2 id="barrieres-naturelles-et-contamination">Activité : les moyens de contamination</h2>
           <p><strong>Problème</strong> : quels sont les moyens par lesquels les micro-organismes de notre environnement pénètrent dans notre corps ?</p>
           <p>Compétence travaillée : pratiquer des langages, lire et exploiter des documents en vue de réaliser un texte argumenté. Matériel : la fiche « Les moyens de contamination » (documents 1, 2 et 3) et le site vivelessvt.com, parties II-A et II-B (infections bactériennes et maladies virales).</p>
           <p class="note">Seule la fiche de réponses est numérisée : les documents 1, 2 et 3 ne sont pas dans le scan. La fiche arrive en dernière page du scan ; elle est placée ici, avant le bilan de la leçon qui reprend ses trois mots (transmission, contamination, infection).</p>
@@ -396,7 +396,7 @@
             <li><time>2</time><p><strong>Muqueuse buccale</strong> · virus de l’herpès · salive contaminée.</p></li>
             <li><time>3</time><p><strong>Peau</strong> · bactérie du tétanos · blessure souillée.</p></li>
             <li><time>4</time><p><strong>Muqueuse digestive</strong> · bactérie salmonelle · aliment contaminé.</p></li>
-            <li><time>5</time><p><strong>Muqueuse génitale</strong> · virus du sida (VIH) · rapport sexuel non protégé avec un partenaire contaminé.</p></li>
+            <li><time>5</time><p><strong>Muqueuse génitale</strong> · VIH · transmission possible lors d’un rapport sexuel non protégé.</p></li>
           </ol>
           <h3>Étape 2 — Exploiter les documents</h3>
           <p><strong>Question 1</strong> (document 1), décrire la structure d’une muqueuse, de l’extérieur vers l’intérieur de l’organisme. Ta réponse : il y a 2 couches, les couches de cellules jointives (barrières), puis la région de la muqueuse très vascularisée.</p>
@@ -426,13 +426,12 @@
 
         <article class="card" data-recent>
           <span class="tag">Chapitre 2 · leçon, suite</span>
-          <h2>Bilan : contamination, transmission, infection</h2>
+          <h2 id="transmission-contamination-infection">Bilan : contamination, transmission, infection</h2>
           <p>Leçon écrite à la main sous le document collé. Le cahier abrège « micro-organismes » en « m-o ».</p>
           <p>Lorsque les micro-organismes franchissent la peau ou la muqueuse, ils peuvent être responsables d’infections : c’est la <strong>contamination</strong>.</p>
-          <p>Les micro-organismes se transmettent d’un individu à l’autre par le sang, l’air, l’eau, les objets ou lors des rapports sexuels : c’est la <strong>transmission</strong>.</p>
-          <p>Après contamination, les micro-organismes se multiplient dans l’organisme : c’est l’<strong>infection</strong>.</p>
-          <p>Les virus se multiplient à l’intérieur de cellules hôtes, alors que les bactéries (productrices ou non de toxines) se multiplient dans le milieu intérieur.</p>
-          <p>Dans l’ordre des événements, comme sur le schéma-bilan de l’activité : d’abord la transmission (le microbe passe d’un individu à l’autre), puis la contamination (il franchit la peau ou une muqueuse), enfin l’infection (il se multiplie dans l’organisme).</p>
+          <p>La <strong>transmission</strong> est le passage d’un microbe d’une source à un individu. La source peut être un autre individu ou l’environnement. Selon le microbe, la transmission peut se faire par l’air, l’eau, les objets, le sang ou lors de rapports sexuels.</p>
+          <p>Si les microbes se multiplient dans l’organisme après la contamination, il y a <strong>infection</strong>. Les défenses peuvent donc empêcher une infection après une contamination. Une infection peut aussi rester sans symptômes.</p>
+          <p>Les virus ont toujours besoin d’une cellule hôte pour se multiplier. Beaucoup de bactéries peuvent se multiplier en dehors des cellules de l’organisme. Certaines produisent des substances toxiques, les toxines.</p>
           <h3>Les définitions écrites en rouge</h3>
           <p><span class="rouge">Peau</span> : enveloppe extérieure du corps des animaux vertébrés, constituée par une partie profonde (le derme) et par une couche superficielle (l’épiderme).</p>
           <p><span class="rouge">Muqueuse</span> : couche de cellules qui tapisse les cavités de l’organisme (tube digestif, fosses nasales, bronches, anus…), qui se raccorde avec la peau au niveau des orifices naturels, et qui est lubrifiée par la sécrétion de mucus.</p>
@@ -442,15 +441,15 @@
 
         <article class="card" data-recent>
           <span class="tag">Chapitre 2 · vocabulaire</span>
-          <h2>Les mots du chapitre 2 : des microbes aux barrières naturelles</h2>
+          <h2 id="vocabulaire-microbes">Les mots du chapitre 2 : des microbes aux barrières naturelles</h2>
           <p class="note">Au début du chapitre, sept définitions sont écrites en rouge : ubiquité, les 4 groupes de microbes, bactérie et virus, puis flore intestinale (microbiote), peau et muqueuse. Elles sont à apprendre par cœur, avec la formulation du cours. Les autres mots viennent des textes du TP, du DM, de la leçon et de l’activité « Les moyens de contamination » : ils sont à comprendre.</p>
           <div class="defs">
-            <article class="def"><h3>Micro-organisme (MO)</h3><p>Être vivant invisible à l’œil nu, visible au microscope. Aussi appelé microbe. Quatre groupes principaux : bactéries, virus, protozoaires, champignons.</p></article>
-            <article class="def"><h3>Ubiquité</h3><p>Définition du cahier, en rouge : extrême abondance dans l’environnement. Autrement dit, le fait d’être présent partout : dans l’air, l’eau, le sol, les aliments et sur notre corps.</p></article>
-            <article class="def"><h3>Virus</h3><p>Définition du cahier, en rouge : être vivant microscopique capable de pénétrer dans une cellule et de s’y multiplier. Bien plus petit qu’une bactérie, et pas fait d’une cellule.</p></article>
+            <article class="def"><h3>Micro-organisme (MO)</h3><p>Être vivant microscopique, comme une bactérie, un protozoaire ou une levure. Le cours range aussi les virus parmi les microbes.</p></article>
+            <article class="def"><h3>Ubiquité</h3><p>Présence presque partout : dans l’air, l’eau, le sol, les aliments et sur notre corps. À distinguer de l’abondance dans un seul milieu.</p></article>
+            <article class="def"><h3>Virus</h3><p>Agent microscopique qui n’est pas une cellule et ne se multiplie qu’à l’intérieur d’une cellule hôte.</p></article>
             <article class="def"><h3>Champignon microscopique</h3><p>Un des 4 groupes de microbes. Les moisissures comme <em>Penicillium roqueforti</em> et les levures en font partie.</p></article>
-            <article class="def"><h3>Moisissure</h3><p>Champignon microscopique, fait de filaments. Exemple : <em>Penicillium roqueforti</em>, qui transforme le lait de brebis en roquefort.</p></article>
-            <article class="def"><h3>Spore</h3><p>Petite sphère produite par les moisissures, visible au microscope. Elle sert à la reproduction et à la dispersion du champignon.</p></article>
+            <article class="def"><h3>Moisissure</h3><p>Champignon microscopique formé de filaments. Exemple : <em>Penicillium roqueforti</em>, qui participe à l’affinage du roquefort.</p></article>
+            <article class="def"><h3>Spore</h3><p>Chez les moisissures, cellule qui permet la reproduction et la dispersion du champignon. Les spores du document sont sphériques.</p></article>
             <article class="def"><h3>Bactérie</h3><p>Définition du cahier, en rouge : organisme unicellulaire sans noyau. Un yaourt en contient des milliards.</p></article>
             <article class="def"><h3>Coque</h3><p>Bactérie en forme de sphère.</p></article>
             <article class="def"><h3>Bacille</h3><p>Bactérie en forme de bâtonnet.</p></article>
@@ -462,14 +461,14 @@
             <article class="def"><h3>Échelle</h3><p>Rapport entre une taille sur la photographie et la taille réelle. Elle permet de retrouver la taille réelle d’un objet photographié au microscope.</p></article>
             <article class="def"><h3>Barre d’échelle</h3><p>Petit trait dessiné sur la photo, avec à côté la taille réelle qu’il représente (par exemple 0,5 µm). On mesure sa longueur à la règle (L), puis on l’utilise dans la formule l × E ÷ L.</p></article>
             <article class="def"><h3>µm et nm</h3><p>Micromètre et nanomètre, les unités des microbes. 1 mm = 1 000 µm et 1 µm = 1 000 nm. Une bactérie se mesure en µm, un virus en nm.</p></article>
-            <article class="def"><h3>Pathogène</h3><p>Se dit d’un micro-organisme qui provoque des maladies, quelquefois mortelles. D’après le cahier, c’est le cas de 0,1 % d’entre eux : la plupart sont inoffensifs.</p></article>
-            <article class="def"><h3>Flore intestinale = microbiote</h3><p>Définition du cahier, en rouge : différentes populations de micro-organismes présentes naturellement dans l’intestin. Ces bactéries aident à la digestion et nous protègent.</p></article>
+            <article class="def"><h3>Pathogène</h3><p>Se dit d’un microbe capable de provoquer une maladie. La plupart des microbes sont inoffensifs.</p></article>
+            <article class="def"><h3>Flore intestinale = microbiote intestinal</h3><p>Ensemble des micro-organismes présents naturellement dans l’intestin. Certaines de ses bactéries aident à la digestion et nous protègent.</p></article>
             <article class="def"><h3>Microbiote</h3><p>Dans le document collé : une communauté de micro-organismes vivant dans un environnement spécifique.</p></article>
             <article class="def"><h3>Microbiome</h3><p>Dans le document collé : une collection de matériel génétique provenant de tous les micro-organismes qui composent le microbiote.</p></article>
-            <article class="def"><h3>Transmission</h3><p>Passage des micro-organismes d’un individu à l’autre, par le sang, l’air, l’eau, les objets ou lors des rapports sexuels.</p></article>
+            <article class="def"><h3>Transmission</h3><p>Passage d’un microbe d’une source (un autre individu ou l’environnement) à un individu.</p></article>
             <article class="def"><h3>Contamination</h3><p>Les micro-organismes franchissent la peau ou la muqueuse. Ils peuvent alors être responsables d’infections.</p></article>
             <article class="def"><h3>Infection</h3><p>Après la contamination, multiplication des micro-organismes dans l’organisme.</p></article>
-            <article class="def"><h3>Cellule hôte</h3><p>Cellule à l’intérieur de laquelle un virus se multiplie. Les bactéries, elles, se multiplient dans le milieu intérieur.</p></article>
+            <article class="def"><h3>Cellule hôte</h3><p>Cellule dont un virus utilise les ressources pour se multiplier.</p></article>
             <article class="def"><h3>Barrière naturelle</h3><p>Dans l’activité : la peau et les muqueuses (respiratoire, buccale, digestive, génitale), qui séparent le milieu extérieur du milieu intérieur.</p></article>
             <article class="def"><h3>Peau</h3><p>Définition du cahier, en rouge : enveloppe extérieure du corps des animaux vertébrés, constituée par une partie profonde (le derme) et par une couche superficielle (l’épiderme).</p></article>
             <article class="def"><h3>Muqueuse</h3><p>Définition du cahier, en rouge : couche de cellules qui tapisse les cavités de l’organisme (tube digestif, fosses nasales, bronches, anus…), qui se raccorde avec la peau au niveau des orifices naturels, et qui est lubrifiée par la sécrétion de mucus.</p></article>
@@ -481,7 +480,7 @@
       <section>
         <article class="card" data-recent>
           <span class="tag">Chapitre 2 · III. Les réactions immunitaires</span>
-          <h2>La réaction inflammatoire : pourquoi la peau rougit-elle ?</h2>
+          <h2 id="inflammation-et-phagocytose">La réaction inflammatoire : pourquoi la peau rougit-elle ?</h2>
           <p>Au niveau d’une égratignure, des microbes ont franchi la peau. Des <strong>leucocytes</strong> (globules blancs) présents dans le tissu les reconnaissent et libèrent des signaux chimiques. Une réaction locale commence rapidement : c’est l’<span class="rouge">inflammation</span>.</p>
           <h3>Les quatre signes et leurs causes</h3>
           <ul class="bullets">
@@ -502,8 +501,8 @@
 
         <article class="card" data-recent>
           <span class="tag">Chapitre 2 · III. Les réactions immunitaires</span>
-          <h2>La réponse spécifique : que reconnaissent les lymphocytes ?</h2>
-          <p>Si la première défense ne suffit pas, une autre réponse prend le relais. Elle est plus lente au premier contact. Le microbe porte ou produit des molécules que le système immunitaire peut reconnaître : les <span class="rouge">antigènes</span>.</p>
+          <h2 id="lymphocytes-et-memoire-immunitaire">La réponse spécifique : que reconnaissent les lymphocytes ?</h2>
+          <p>La réponse spécifique coopère avec la défense rapide. Elle demande plus de temps au premier contact. Le microbe porte ou produit des molécules que le système immunitaire peut reconnaître : les <span class="rouge">antigènes</span>.</p>
           <p>Les <strong>lymphocytes</strong> sont des leucocytes qui circulent dans le sang et la lymphe. Ceux qui reconnaissent l’antigène se multiplient, en particulier dans les ganglions lymphatiques. Deux types de lymphocytes interviennent.</p>
           <h3>Les lymphocytes B (LB) et les anticorps</h3>
           <p>Une partie des LB devient sécrétrice d’<span class="rouge">anticorps</span>. Ces molécules sont libérées notamment dans le plasma, la partie liquide du sang. Un anticorps se fixe à l’antigène qui lui correspond : c’est la <strong>spécificité</strong>. Ainsi, un anticorps dirigé contre la toxine de la diphtérie ne neutralise pas celle du tétanos.</p>
@@ -525,7 +524,7 @@
 
         <article class="card" data-recent>
           <span class="tag">Chapitre 2 · enquête sur le VIH</span>
-          <h2>VIH et SIDA : le virus et les conséquences de l’infection</h2>
+          <h2 id="vih-et-sida">VIH et SIDA : le virus et les conséquences de l’infection</h2>
           <p>Le <strong>VIH</strong> est le <strong>virus de l’immunodéficience humaine</strong>. Il infecte notamment certains lymphocytes T qui coordonnent les défenses. Leur nombre peut diminuer progressivement : l’organisme combat alors moins bien d’autres infections.</p>
           <p>Après la première phase de l’infection (primo-infection), une personne peut vivre longtemps sans symptômes : c’est la phase <strong>asymptomatique</strong>. Sans traitement, l’infection peut évoluer vers le <strong>SIDA</strong>, ou <strong>syndrome d’immunodéficience acquise</strong>. À ce stade avancé, des maladies dites <strong>opportunistes</strong> profitent de l’affaiblissement des défenses.</p>
           <p class="note">Être séropositif pour le VIH signifie que des anticorps dirigés contre ce virus ont été détectés dans le sang. Cela ne signifie pas que la personne est au stade du SIDA.</p>
@@ -539,7 +538,7 @@
 
         <article class="card" data-recent>
           <span class="tag">Chapitre 2 · IV. Intérêts de la prévention contre la contamination et l’infection</span>
-          <h2>Éviter une contamination, préparer les défenses ou traiter ?</h2>
+          <h2 id="prevention-vaccination-et-traitements">Éviter une contamination, préparer les défenses ou traiter ?</h2>
           <h3>Réduire le risque de contamination</h3>
           <p>Les gestes barrières limitent la transmission. L’<strong>asepsie</strong> regroupe les mesures qui évitent l’arrivée de microbes, comme l’emploi de matériel stérile. L’<strong>antisepsie</strong> réduit les microbes déjà présents sur un tissu vivant, par exemple la peau, grâce à un produit antiseptique.</p>
           <h3>Acquérir une mémoire avant la maladie</h3>
@@ -603,7 +602,7 @@
       <section>
         <article class="card">
           <span class="tag">Extra · le cerveau</span>
-          <h2>Quelques chiffres et repères</h2>
+          <h2 id="reperes-cerveau">Quelques chiffres et repères</h2>
           <ul class="bullets">
             <li>Le cerveau humain compte environ 86 milliards de neurones. Chacun peut être relié à des milliers d’autres.</li>
             <li>La commande est croisée : l’hémisphère gauche commande le côté droit du corps, et inversement. Pour bouger l’index droit, c’est l’aire motrice de l’hémisphère gauche qui s’active.</li>
@@ -615,7 +614,7 @@
 
         <article class="card">
           <span class="tag">Extra · le message nerveux</span>
-          <h2>Vitesse et réflexes</h2>
+          <h2 id="vitesse-et-reflexes">Vitesse et réflexes</h2>
           <ul class="bullets">
             <li>La gaine de myéline entoure l’axone comme un isolant. Elle accélère l’influx nerveux, qui peut dépasser 100 m/s.</li>
             <li>Retirer sa main d’une plaque chaude est un réflexe. Le message va jusqu’à la moelle épinière, qui renvoie directement l’ordre au muscle, sans attendre le cerveau. C’est plus rapide. La douleur est ressentie juste après, quand le message arrive au cerveau.</li>
@@ -624,7 +623,7 @@
 
         <article class="card">
           <span class="tag">Extra · la synapse</span>
-          <h2>Ce qui agit sur les synapses</h2>
+          <h2 id="substances-et-synapses">Ce qui agit sur les synapses</h2>
           <ul class="bullets">
             <li>Quelques neurotransmetteurs : l’acétylcholine commande la contraction des muscles ; la dopamine joue un rôle dans le plaisir et la motivation.</li>
             <li>Le curare, un poison de chasse d’Amérique du Sud, bloque les récepteurs des muscles : le message ne passe plus, les muscles sont paralysés. C’est une situation proche de celle du document 3 de l’activité 2.</li>
@@ -634,7 +633,7 @@
 
         <article class="card">
           <span class="tag">Extra · hygiène de vie</span>
-          <h2>Sommeil, écrans, bruit, apprentissage</h2>
+          <h2 id="sommeil-ecrans-bruit-apprentissage">Sommeil, écrans, bruit, apprentissage</h2>
           <ul class="bullets">
             <li>À l’adolescence, on conseille entre 8 et 10 heures de sommeil par nuit.</li>
             <li>La lumière des écrans le soir retarde la fabrication de la mélatonine, l’hormone qui aide à s’endormir.</li>
@@ -646,12 +645,12 @@
 
         <article class="card">
           <span class="tag">Extra · chapitre 2</span>
-          <h2>Les micro-organismes : tailles, utilité, histoire</h2>
+          <h2 id="tailles-et-utilite-des-microbes">Les micro-organismes : tailles, utilité, histoire</h2>
           <ul class="bullets">
-            <li>Ordres de grandeur des 4 groupes, du plus petit au plus grand : un virus mesure 20 à 300 nm ; une bactérie 1 à 10 µm, soit un millième de millimètre environ (la bactérie du DM, 4,3 µm, est dans la fourchette) ; une levure, champignon microscopique à une seule cellule, 5 à 10 µm ; un protozoaire 10 à 500 µm. Une paramécie mesure environ 0,2 mm, soit 200 µm : elle est presque visible à l’œil nu, comme un petit point qui bouge. C’est pour cela que le TP la grossit seulement ×400, contre ×1200 pour les bactéries.</li>
-            <li>Il y a donc un facteur 1 000 entre un virus et une bactérie, et encore un facteur 100 entre une bactérie et une grosse paramécie. Un microscope optique de collège ne descend pas en dessous de 0,2 µm environ : les virus ne se voient qu’au microscope électronique.</li>
-            <li>Pourquoi un virus n’est pas une cellule : une cellule a une membrane, un cytoplasme et sa propre machinerie pour fabriquer ses molécules et se diviser. Un virus, lui, n’est qu’une enveloppe de protéines autour d’un morceau de matériel génétique, sans cytoplasme ni machinerie. Il ne se nourrit pas, ne grandit pas et ne peut se multiplier qu’à l’intérieur d’une cellule qu’il infecte, en lui faisant fabriquer des copies de lui-même. C’est pour cela que les scientifiques débattent : au sens strict, ce n’est pas un être vivant, même si le cours le range parmi les microbes, et que c’est bien la formulation du cours qu’il faut donner au contrôle.</li>
-            <li>Ton intestin abrite des milliers de milliards de bactéries : c’est le microbiote intestinal. Il aide à digérer, fabrique des vitamines et protège contre les microbes dangereux. Une belle illustration de l’ubiquité des micro-organismes : ils sont aussi en nous.</li>
+            <li>Tailles courantes : virus, 20 à 300 nm ; bactérie, 1 à 10 µm ; levure, 5 à 10 µm ; protozoaire, 10 à 500 µm. Ces intervalles se chevauchent : une levure et une bactérie peuvent avoir la même taille.</li>
+            <li>Le facteur 1 000 relie les <strong>unités</strong> (1 µm = 1 000 nm), pas forcément les tailles. Par exemple, une bactérie de 1 µm est 10 fois plus longue qu’un virus de 100 nm, car 1 000 ÷ 100 = 10. La plupart des virus sont trop petits pour distinguer leurs détails au microscope du collège.</li>
+            <li>Un virus contient du matériel génétique protégé par des protéines. Contrairement à une bactérie, il n’est pas une cellule et ne se divise pas. Il dépend d’une cellule hôte pour se multiplier.</li>
+            <li>Les bactéries font partie du microbiote intestinal. Certaines aident à digérer, produisent des vitamines et nous protègent contre des microbes pathogènes.</li>
             <li>Louis Pasteur a montré au XIX<sup>e</sup> siècle que les micro-organismes de l’air font fermenter et pourrir les aliments. La pasteurisation, qui porte son nom, consiste à chauffer un liquide (le lait, par exemple) pour détruire la plupart des microbes, puis à le refroidir vite.</li>
             <li>Beaucoup de micro-organismes sont utiles : les bactéries lactiques du yaourt, <em>Penicillium roqueforti</em> dans le fromage, la levure qui fait lever le pain, et une autre moisissure du genre <em>Penicillium</em> qui a donné le premier antibiotique, la pénicilline. D’autres sont pathogènes, c’est-à-dire qu’ils rendent malade. C’est la suite du chapitre.</li>
             <li>Le mot « microbe » vient du grec : <em>mikros</em>, petit, et <em>bios</em>, vie. Littéralement, une « petite vie ».</li>
@@ -660,7 +659,7 @@
 
         <article class="card" data-recent>
           <span class="tag">Extra · chapitre 2, suite</span>
-          <h2>Microbiote, barrières et contamination : pour aller plus loin</h2>
+          <h2 id="microbiote-et-transmission-des-maladies">Microbiote, barrières et contamination : pour aller plus loin</h2>
           <ul class="bullets">
             <li>Le microbiote intestinal en chiffres : environ 40 000 milliards de bactéries, à peu près autant que de cellules dans ton corps, pour un poids d’environ 200 g. On disait autrefois « flore » parce que les bactéries ont longtemps été rangées avec les végétaux ; aujourd’hui on préfère « microbiote ». L’intestin n’est pas le seul « environnement spécifique » du document : la peau et la bouche ont aussi leur microbiote.</li>
             <li>Le microbiome est énorme : les bactéries de l’intestin portent, à elles toutes, plus de cent fois plus de gènes différents que nos propres cellules, qui en comptent environ 20 000.</li>
@@ -676,13 +675,13 @@
 
         <article class="card" data-recent>
           <span class="tag">Extra · immunité</span>
-          <h2>Une inflammation prouve-t-elle qu’il y a une infection ?</h2>
+          <h2 id="inflammation-et-infection">Une inflammation prouve-t-elle qu’il y a une infection ?</h2>
           <p>Une entorse peut rendre la cheville chaude, douloureuse et gonflée sans qu’un microbe se multiplie. Des cellules abîmées donnent aussi l’alerte. L’inflammation est une réaction de défense du corps ; l’infection est la multiplication d’un agent infectieux. Les deux peuvent aller ensemble, mais ce ne sont pas des synonymes.</p>
           <p>On appelle <strong>immunité innée</strong> la défense immédiatement disponible, dont fait partie la réaction inflammatoire. La réponse spécifique des lymphocytes est appelée <strong>immunité adaptative</strong>. Les deux coopèrent, même si on les étudie séparément.</p>
         </article>
         <article class="card" data-recent>
           <span class="tag">Extra · prévention</span>
-          <h2>Recevoir des anticorps ou apprendre à en produire ?</h2>
+          <h2 id="immunite-active-et-passive">Recevoir des anticorps ou apprendre à en produire ?</h2>
           <p>Le placenta laisse passer certains anticorps de la mère vers le fœtus. À la naissance, ils protègent déjà le bébé, mais ils disparaissent progressivement. Ce transfert ne crée pas à lui seul de lymphocytes mémoires chez le bébé : c’est une <strong>immunité passive</strong>.</p>
           <p>Avec la vaccination, c’est le système immunitaire de la personne vaccinée qui réagit et forme ses propres lymphocytes mémoires. Cette protection demande du temps pour s’installer : c’est une <strong>immunité active</strong>.</p>
         </article>
@@ -710,6 +709,6 @@
     </footer>
   </div>
 
-  <script src="../cahier.js?v=27"></script>
+  <script src="../cahier.js?v=28"></script>
 </body>
 </html>

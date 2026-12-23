@@ -8,24 +8,22 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,680&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../cahier.css?v=27" />
+  <link rel="stylesheet" href="../cahier.css?v=28" />
 </head>
 <body data-vue="complet" data-matiere="anglais">
   <div class="wrap">
     <header class="top">
-      <p class="kicker">Anglais · 3e A · Mise à jour du 23 décembre 2026</p>
-      <h1>Séquences Nine Eleven et Job interview</h1>
-      <p class="lede">
-        Première séquence de l’année : le 11 septembre 2001, à travers le dessin de la statue de la Liberté
-        et le témoignage de Jessica, « Survival on 9/11 ». Grammaire : le prétérit simple (Grammarbox n° 1).
-        La séquence continue en octobre : mots croisés du vocabulaire, « Welcome to New York City » au Labopractice,
-        le tableau des mots interrogatifs et la liste des 101 verbes irréguliers, à apprendre par tests de 20.
-        Début novembre, une deuxième séquence commence : l’entretien d’embauche (<em>the job interview</em>),
-        le vocabulaire du travail, les questions qu’un recruteur pose, et la prononciation du S et du H.
-        Elle se poursuit avec l’entretien d’Andy dans <em>The Devil Wears Prada</em>, les métiers et les deux présents :
-        dire ce qu’on fait d’habitude et ce qu’on est en train de faire.
-        La lecture complète reprend le cahier. La synthèse garde l’essentiel. L’extra va plus loin.
-      </p>
+      <p class="kicker">Anglais · 3e A</p>
+      <h1>Nine Eleven et Job interview</h1>
+      <p class="lede">Raconte un événement passé à partir du témoignage de Jessica. Puis prépare un entretien en distinguant les habitudes des actions en cours.</p>
+      <nav class="reperes-complet" aria-label="Accès rapide au cours">
+        <a href="#temoignage-jessica">Nine Eleven</a>
+        <a href="#preterit-simple">Prétérit</a>
+        <a href="#verbes-irreguliers">Verbes irréguliers</a>
+        <a href="#entretien-andy">Entretien</a>
+        <a href="#present-simple-et-continu">Les deux présents</a>
+        <a href="#questions-au-present">Questions</a>
+      </nav>
       <div class="toolbar" role="group" aria-label="Version de la lecture">
         <button type="button" data-vue="complet" aria-pressed="true">Complet</button>
         <button type="button" data-vue="synthese" aria-pressed="false">Synthèse</button>
@@ -33,9 +31,8 @@
       </div>
     </header>
 
-    <section>
-      <article class="card">
-        <h2>Les séances, dans l’ordre du cahier</h2>
+    <details class="chronologie">
+      <summary>Les séances, dans l’ordre du cahier</summary>
         <ol class="timeline">
           <li><time>Monday, September 7th</time><p>Début de la séquence. Dessin de la statue de la Liberté qui pleure, wordbox.</p></li>
           <li><time>Thursday, September 10th</time><p>Écoute « Survival on 9/11: Listen to Jessica » : fiche à compléter.</p></li>
@@ -45,7 +42,7 @@
           <li><time>Octobre</time><p>Mots croisés : vocabulaire de la séquence et mots interrogatifs, que tu as remplis.</p></li>
           <li><time>Octobre · AP</time><p>Labopractice : « Welcome to New York City », nombres en lettres et texte à trous.</p></li>
           <li><time>Octobre</time><p>Tableau des mots interrogatifs, de <em>who</em> à <em>how deep</em>.</p></li>
-          <li><time>Octobre</time><p>Liste des 101 verbes irréguliers, découpée en cinq tests de 20.</p></li>
+          <li><time>Octobre</time><p>Liste des 101 verbes irréguliers, répartie en quatre tests de 20 et un dernier de 21.</p></li>
           <li><time>Début novembre</time><p>Séquence 2 : vidéo « Why should you learn English? », fiche d’anticipation sur un entretien d’embauche.</p></li>
           <li><time>Wednesday, November 4th</time><p>Wordbox du travail et les neuf questions d’entretien recopiées.</p></li>
           <li><time>Thursday, November 5th</time><p>Script de l’entretien à compléter, lecture à voix haute et bingo du S et du H.</p></li>
@@ -54,8 +51,7 @@
           <li><time>Grammar Box</time><p>Présent simple ou BE + -ING ? Choisir le temps, conjuguer et poser la question sur un groupe souligné.</p></li>
           <li><time datetime="2026-12-10">Thursday, December 10th</time><p>Deux conjugaisons en parallèle : <em>I work</em> et <em>I am playing</em>.</p></li>
         </ol>
-      </article>
-    </section>
+    </details>
 
     <div class="vue-synthese">
       <section>
@@ -66,7 +62,7 @@
             <li><time>7.30 am</time><p>Jack left home.</p></li>
             <li><time>8.30 am</time><p>He arrived at his office.</p></li>
             <li><time>8.46 am</time><p>The first plane crashed into the North Tower. Jack was having a cup of coffee and looking out of the window. He heard a terrible explosion. He walked down the stairs and called Jessica.</p></li>
-            <li><time>9.00 am</time><p>Heure de la réunion de Jack (he had a meeting at 9 am).</p></li>
+            <li><time>9.00 am</time><p>Heure prévue pour la réunion de Jack (<em>He had a meeting scheduled for 9 am.</em>).</p></li>
             <li><time>9.03 am</time><p>The second plane hit the South Tower. Jessica : « It was a nightmare. »</p></li>
             <li><time>9.59 am</time><p>The South Tower collapsed.</p></li>
             <li><time>10.28 am</time><p>The North Tower collapsed.</p></li>
@@ -78,10 +74,10 @@
         <article class="card">
           <h2>À retenir : le prétérit simple</h2>
           <ul class="bullets">
-            <li><strong>Emploi</strong> : une action dans un <strong>passé révolu</strong>, clairement daté, sans lien avec le présent. Souvent avec un marqueur de temps : <em>yesterday, in 2001, last week, two years ago</em>.</li>
+            <li><strong>Emploi</strong> : un fait situé dans un <strong>passé révolu</strong>. Le contexte peut suffire ; la date n’est pas obligatoire. Repères fréquents : <em>yesterday, in 2001, last week, two years ago</em>.</li>
             <li><strong>Affirmatif</strong> : verbe régulier = base verbale + <strong>ED</strong> (<em>work → worked</em>), ou + D si la base finit par E (<em>dance → danced</em>). Verbe irrégulier = 2e colonne de la liste (<em>take → took, hit → hit, drink → drank</em>).</li>
             <li><strong>Négatif</strong> : sujet + <strong>didn’t</strong> + base verbale. <em>He didn’t work in the South Tower.</em></li>
-            <li><strong>Question</strong> : (mot interrogatif) + <strong>did</strong> + sujet + base verbale ? <em>Did Jessica call Jack? Why did Jessica scream?</em></li>
+            <li><strong>Question</strong> : <em>Did Jack call Jessica? Who did Jack call?</em> Si le mot interrogatif est le sujet, pas de <em>did</em> : <em>Who called Jessica?</em></li>
             <li>Après <em>did</em> ou <em>didn’t</em>, le verbe reste à la base verbale : jamais de -ed ni de forme irrégulière. Attention : <em>be</em> fait exception et n’utilise jamais <em>did</em> (<em>was / were, wasn’t / weren’t, Was he…? / Were they…?</em>).</li>
           </ul>
         </article>
@@ -132,7 +128,7 @@
               </tbody>
             </table>
           </div>
-          <p class="note">Au prétérit, le mot interrogatif se place devant <em>did</em> : <em>How far did they walk? How many planes did they see?</em></p>
+          <p class="note">Compare <em>How many planes did they see?</em> (sujet : <em>they</em>) et <em>How many planes hit the towers?</em> (sujet : <em>how many planes</em>). Avec <em>be</em> : <em>Where were they?</em></p>
         </article>
       </section>
 
@@ -178,7 +174,7 @@
             <li>What type of work schedule are you looking for? Part time? Full time?</li>
             <li>When can you start working?</li>
           </ul>
-          <p><strong>Prononciation</strong> : en anglais, le <strong>h</strong> se prononce, avec un souffle (<em>hello, happy, happiness, he, his</em>), et le <strong>s</strong> final se fait entendre, au pluriel comme à la 3e personne (<em>candidates, things, brushes, he knows, he wants, it makes</em>). Un francophone qui les oublie fait gagner un point aux recruteurs : <em>If he drops an ‘s’ I get a point. If he drops an ‘h’ you get a point.</em></p>
+          <p><strong>Prononciation</strong> : souffle le <strong>h</strong> de <em>hello, happy, happiness</em>, mais pas celui de <em>hour</em>. Le <strong>-s</strong> du pluriel ou de la 3e personne se fait entendre : /s/ dans <em>it makes</em>, /z/ dans <em>things</em>, /ɪz/ dans <em>brushes</em>.</p>
         </article>
 
         <article class="card" data-recent>
@@ -207,7 +203,7 @@
               </tbody>
             </table>
           </div>
-          <p class="note">Avec <em>he, she, it</em>, le <strong>-s</strong> du présent simple passe sur <em>does</em> dans la question ou la négation. Pour une action en cours, conjugue <em>be</em> (<em>am, is, are</em>) et garde le verbe en <em>-ing</em>.</p>
+          <p class="note">Avec <em>he, she, it</em>, quand tu utilises <em>does</em> ou <em>doesn’t</em>, le verbe revient à la base verbale. Pour une action en cours, conjugue <em>be</em> (<em>am, is, are</em>) et garde le verbe en <em>-ing</em>. Attention : <em>now</em> n’impose pas cette forme si tu décris un état (<em>I need help now.</em>).</p>
         </article>
       </section>
     </div>
@@ -230,7 +226,7 @@
 
         <article class="card">
           <span class="tag">Monday, September 7th</span>
-          <h2>Le dessin : la statue de la Liberté qui pleure</h2>
+          <h2 id="dessin-statue-liberte">Le dessin : la statue de la Liberté qui pleure</h2>
           <details class="source-cahier">
             <summary>Voir le document original : le dessin de la statue de la Liberté</summary>
             <figure class="figure">
@@ -245,7 +241,7 @@
 
         <article class="card">
           <span class="tag">Thursday, September 10th · écoute</span>
-          <h2>Survival on 9/11 : listen to Jessica</h2>
+          <h2 id="ecoute-jessica">Survival on 9/11 : listen to Jessica</h2>
           <details class="source-cahier">
             <summary>Voir le document original : Survival on 9/11</summary>
             <figure class="figure">
@@ -274,7 +270,7 @@
 
         <article class="card">
           <span class="tag">Monday, September 14th · texte</span>
-          <h2>Le témoignage de Jessica</h2>
+          <h2 id="temoignage-jessica">Le témoignage de Jessica</h2>
           <p><strong>Questions du cahier, tes réponses</strong> :</p>
           <ul class="bullets">
             <li><em>Where did they live?</em> They lived on Staten Island.</li>
@@ -302,7 +298,7 @@
 
         <article class="card">
           <span class="tag">Fiche · Text Survival on 9/11</span>
-          <h2>Exercices sur le texte</h2>
+          <h2 id="vocabulaire-survival">Exercices sur le texte</h2>
           <p><strong>A. Listen and fill in the blanks</strong> : <span class="note">exercice non rempli dans le cahier.</span></p>
           <p><strong>B. Find the translation in the text</strong> (tes réponses, orthographe corrigée) :</p>
           <div class="defs">
@@ -332,13 +328,13 @@
 
         <article class="card">
           <span class="tag">Thursday, September 17th · ton résumé</span>
-          <h2>Survival on nine eleven</h2>
+          <h2 id="recit-survival">Survival on nine eleven</h2>
           <p lang="en"><em>Jack and Jessica lived on Staten Island. Jack worked in the Twin Towers, in the North Tower, on the 55th storey. He took the ferry to go to work. He left home at 7.30. He arrived at his office at 8.30. He was having a cup of coffee and looking out of the window, when he heard a terrible explosion. He walked down the stairs and he called Jessica. He saw firefighters. The first plane hit the North Tower at 8.46 am. The second plane hit the South Tower at 9.03 am. The towers collapsed.</em></p>
         </article>
 
         <article class="card">
           <span class="tag">Monday, September 28th · questions</span>
-          <h2>Poser des questions au prétérit</h2>
+          <h2 id="questions-au-preterit">Poser des questions au prétérit</h2>
           <ul class="bullets" lang="en">
             <li>Where did they live?</li>
             <li>Where did Jack work?</li>
@@ -350,13 +346,13 @@
             <li>What did Jessica do?</li>
             <li>How many planes did they see? How many cups of coffee did he drink? <span class="note" lang="fr">(écrites dans la marge de la Grammarbox)</span></li>
           </ul>
-          <p>Schéma noté sous la dernière question : <strong>mot interrogatif → auxiliaire (did) → sujet → base verbale</strong>.</p>
+          <p>Schéma de ces questions : <strong>mot ou groupe interrogatif → did → sujet → base verbale</strong>. Si tu cherches le sujet, remplace-le simplement : <em>Jack called Jessica. → Who called Jessica?</em></p>
           <p class="note">Retouche : tu as écrit « When did Jack arrived at his office? ». Après <em>did</em>, le verbe reste à la base verbale : <em>When did Jack arrive…?</em></p>
         </article>
 
         <article class="card">
           <span class="tag">Grammarbox n° 1</span>
-          <h2>The simple past – le prétérit simple</h2>
+          <h2 id="preterit-simple">The simple past – le prétérit simple</h2>
           <details class="source-cahier">
             <summary>Voir le document original : la fiche du prétérit</summary>
             <figure class="figure">
@@ -365,19 +361,20 @@
             </figure>
           </details>
           <p lang="en"><em>Jack <u>worked</u> in the North Tower. He <u>lived</u> on Staten Island and he <u>took</u> the ferry to go to Manhattan. The first plane <u>hit</u> the North Tower at 8.46.</em></p>
-          <p><strong>Emploi</strong> : le prétérit s’utilise pour parler d’une action dans un <strong>passé révolu</strong>, c’est-à-dire quand l’action est clairement définie dans le passé et qu’il n’y a pas de lien avec le présent. Souvent, il y a une date ou un marqueur de temps comme <em>yesterday, in 2001, last week, two years ago</em>.</p>
+          <p><strong>Emploi</strong> : le prétérit simple situe un fait dans un <strong>passé révolu</strong>. Un repère comme <em>yesterday, in 2001, last week, two years ago</em> peut suffire pour tout un récit : <em>Yesterday, Jack left home at 7.30. He took the ferry.</em></p>
           <p><strong>Formation</strong> :</p>
           <ul class="bullets">
             <li><strong>Forme affirmative.</strong> Verbes réguliers : base verbale + ED (<em>work – worked, watch – watched</em>), ou + D si la base verbale se termine en E (<em>dance – danced</em>). Verbes irréguliers : forme irrégulière, deuxième colonne de la liste des verbes irréguliers (<em>take – took, hit – hit, drink – drank</em>).</li>
-            <li><strong>Forme négative.</strong> Sujet – Aux – NOT – base verbale, pour tous les verbes. <em>He didn’t work in the South Tower. He didn’t take the stairs.</em></li>
-            <li><strong>Forme interrogative.</strong> Aux – Sujet – Base verbale ? <em>Did Jessica call Jack? Did he meet the firefighters?</em></li>
-            <li><strong>Questions.</strong> MI (mot interrogatif) – Aux – Sujet – Base verbale ? <em>Why did Jessica scream? Who did he see?</em></li>
+            <li><strong>Forme négative.</strong> Sujet + <em>didn’t</em> + base verbale : <em>He didn’t work in the South Tower. He didn’t take the elevator.</em></li>
+            <li><strong>Question fermée.</strong> <em>Did</em> + sujet + base verbale ? <em>Did he meet the firefighters? — Yes, he did.</em></li>
+            <li><strong>Mot interrogatif.</strong> <em>Who did he see?</em> (qui a-t-il vu ?) mais <em>Who saw him?</em> (qui l’a vu ?). Quand <em>who</em> est sujet, le verbe garde la marque du passé.</li>
+            <li><strong>Avec be</strong>, pas de <em>did</em> : <em>Was he in the South Tower? — No, he wasn’t. Where were they?</em></li>
           </ul>
         </article>
 
         <article class="card">
           <span class="tag">Fiche · Séquence 9/11</span>
-          <h2>Exercices de prétérit</h2>
+          <h2 id="exercices-preterit">Exercices de prétérit</h2>
           <p><strong>A. True or false? Justify each answer.</strong></p>
           <ol class="bullets">
             <li><em>The first plane hit during the meeting.</em> False : the first plane hit at 8.46 and the meeting was at 9.00.</li>
@@ -389,9 +386,9 @@
           <p><strong>B. Conjugue au prétérit simple</strong> (tes réponses, puis correction) :</p>
           <ul class="bullets">
             <li>They (WAIT) : <em>they waited</em> ✓ ; <em>they didn’t wait</em> ✓ ; tu écris « Waited they? » → <strong>Did they wait?</strong> ; tu écris « Yes, they waited » → <strong>Yes, they did.</strong> ; « No, they didn’t wait » → <strong>No, they didn’t.</strong></li>
-            <li>He (HAVE) : <em>he had</em> ✓ ; <em>he didn’t have</em> ✓ ; tu écris « Had he? » → <strong>Did he have?</strong> ; réponse brève affirmative peu lisible → <strong>Yes, he did.</strong> ; tu écris « No, he not had » → <strong>No, he didn’t.</strong></li>
+            <li>He (HAVE) : avec un complément, <em>He had breakfast. He didn’t have breakfast.</em> Question : <strong>Did he have breakfast?</strong> Réponses brèves : <strong>Yes, he did.</strong> / <strong>No, he didn’t.</strong></li>
           </ul>
-          <p class="note">Retouche : la forme interrogative et les réponses brèves se font avec l’auxiliaire <em>did</em>, comme dans la Grammarbox. Tu as inversé sujet et verbe, comme en français.</p>
+          <p class="note">Avec <em>wait</em> et <em>have breakfast</em>, reprends l’auxiliaire <em>did</em> dans la réponse brève. <em>Yes, they waited.</em> est une phrase correcte, mais la forme brève demandée est <em>Yes, they did.</em></p>
           <p><strong>C. Mets les verbes au prétérit simple</strong> :</p>
           <p lang="en"><em>On September 11th, Jack <strong>didn’t leave</strong> home very early. He <strong>had</strong> breakfast and he <strong>began</strong> a book. He <strong>took</strong> the ferry and he <strong>didn’t arrive</strong> late at work.</em></p>
           <p class="note">Retouches : tu as écrit « didn’t leave » puis « left » en surcharge (la bonne forme est <em>didn’t leave</em>) et « didn’t arrived » (il faut <em>didn’t arrive</em>). Les formes <em>had</em>, <em>began</em> et <em>took</em> sont justes.</p>
@@ -400,7 +397,7 @@
 
         <article class="card">
           <span class="tag">Octobre · mots croisés</span>
-          <h2>Mots croisés : vocabulaire de la séquence</h2>
+          <h2 id="mots-croises-nine-eleven">Mots croisés : vocabulaire de la séquence</h2>
           <details class="source-cahier">
             <summary>Voir le document original : les mots croisés</summary>
             <figure class="figure">
@@ -429,21 +426,21 @@
             <li>4. interroge sur la distance → <strong>how far</strong></li>
             <li>7. <em>Jack took the stairs, because the … were no longer working.</em> → <strong>elevators</strong></li>
             <li>9. s’effondrer → <strong>collapse</strong></li>
-            <li>10. étage (USA) → <strong>storey</strong></li>
+            <li>10. étage → <strong>storey</strong> (orthographe britannique ; <em>story</em> aux États-Unis)</li>
             <li>12. cauchemar → <strong>nightmare</strong></li>
-            <li>13. étage (GB) → <strong>floor</strong></li>
+            <li>13. étage → <strong>floor</strong> (GB et USA)</li>
             <li>14. interroge sur la quantité, le prix → <strong>how much</strong></li>
             <li>15. époux → <strong>husband</strong></li>
             <li>17. se disputer → <strong>argue</strong></li>
             <li>18. atteindre → <strong>reach</strong></li>
             <li>19. interroge sur la manière → <strong>how</strong></li>
           </ul>
-          <p class="note">Retouche : comme sur la fiche d’exercices, la grille range <em>storey</em> côté USA et <em>floor</em> côté GB. En réalité, <em>storey</em> est plutôt l’orthographe britannique (<em>story</em> aux États-Unis) et <em>floor</em> s’emploie des deux côtés de l’Atlantique. Garde la version de la fiche pour l’évaluation.</p>
+          <p class="note">Pour situer un bureau, dis <em>on the fifth floor</em>. Pour compter les étages d’un bâtiment : <em>five storeys</em> (GB) ou <em>five stories</em> (USA).</p>
         </article>
 
         <article class="card">
           <span class="tag">Octobre · Labopractice</span>
-          <h2>Labopractice : Welcome to New York City</h2>
+          <h2 id="welcome-to-new-york-city">Labopractice : Welcome to New York City</h2>
           <p>Consignes de la fiche : <em>watch the video, fill in the blanks, write the numbers in letters, take the correction sheet and correct, read the text aloud and record it, glue the worksheet in your copybook.</em></p>
           <p><strong>Les nombres en lettres</strong> :</p>
           <ul class="bullets" lang="en">
@@ -452,16 +449,16 @@
             <li>3.5 million → three point five million</li>
             <li>37.5 million → thirty-seven point five million</li>
           </ul>
-          <p><strong>Le texte complété</strong> :</p>
-          <p lang="en"><em>The Empire State Building is one of New York’s tallest <strong>skyscrapers</strong> at 381 meters. It was completed in 1931. Today, 3.5 million people visit it <strong>every year</strong>. The views from the top are <strong>incredible</strong>.</em></p>
-          <p lang="en"><em>Central Park is the biggest park in New York and has 37.5 million visitors <strong>every year</strong>. People come to relax, <strong>cycle</strong>, skateboard, rollerblade or <strong>run</strong>. There is also a <strong>lake</strong>, a <strong>zoo</strong>, and two ice skating rinks.</em></p>
+          <p><strong>Le texte complété et reformulé</strong> (chiffres de fréquentation du document) :</p>
+          <p lang="en"><em>The Empire State Building is one of New York’s tallest <strong>skyscrapers</strong> at 381 meters. It was completed in 1931. According to the video, 3.5 million people visit it <strong>every year</strong>. The views from the top are <strong>incredible</strong>.</em></p>
+          <p lang="en"><em>Central Park is a large park in Manhattan with 37.5 million visitors <strong>every year</strong>. People come to relax, <strong>cycle</strong>, skateboard, rollerblade or <strong>run</strong>. The park also has a <strong>lake</strong>, a <strong>zoo</strong> and two ice skating rinks.</em></p>
           <p lang="en"><em>Times Square is one of the busiest parts of <strong>New York</strong>. It is known for its colourful neon lights and advertising, <strong>theaters</strong>, <strong>restaurants</strong> and <strong>shops</strong>. Many people come here for the New Year’s celebration.</em></p>
           <p lang="en"><em><strong>Hot dogs</strong> are a traditional snack in New York. Hot dog vendors sell them on the street and serve them with <strong>mustard</strong> and <strong>ketchup</strong>.</em></p>
           <p lang="en"><em>The M&amp;M store on Times Square is <strong>enormous</strong>. It <strong>sells</strong> M&amp;Ms <strong>in different colors and also t-shirts, mugs and bags</strong>.</em></p>
           <p><strong>Les cinq lieux et faits à retenir</strong> :</p>
           <ul class="bullets">
             <li><strong>Empire State Building</strong> : 381 mètres, achevé en 1931, 3,5 millions de visiteurs par an, vue incroyable depuis le sommet.</li>
-            <li><strong>Central Park</strong> : le plus grand parc de New York, 37,5 millions de visiteurs par an ; on s’y détend, on y fait du vélo, du skate, du roller, on y court ; un lac, un zoo, deux patinoires.</li>
+            <li><strong>Central Park</strong> : grand parc de Manhattan, 37,5 millions de visiteurs par an selon le document ; on s’y détend, on y fait du vélo, du skate, du roller, on y court ; un lac, un zoo, deux patinoires.</li>
             <li><strong>Times Square</strong> : l’un des quartiers les plus animés, néons colorés et publicités, théâtres, restaurants, boutiques, fête du Nouvel An.</li>
             <li><strong>Hot dogs</strong> : en-cas traditionnel, vendus dans la rue, servis avec moutarde et ketchup.</li>
             <li><strong>M&amp;M store</strong> : boutique énorme de Times Square, M&amp;Ms de toutes les couleurs, t-shirts, mugs et sacs.</li>
@@ -471,7 +468,7 @@
 
         <article class="card">
           <span class="tag">Octobre · tableau</span>
-          <h2>Les mots interrogatifs</h2>
+          <h2 id="mots-interrogatifs">Les mots interrogatifs</h2>
           <details class="source-cahier">
             <summary>Voir le document original : les mots interrogatifs</summary>
             <figure class="figure">
@@ -508,7 +505,7 @@
 
         <article class="card">
           <span class="tag">Octobre · fiche</span>
-          <h2>Verbes irréguliers 1 à 101</h2>
+          <h2 id="verbes-irreguliers">Verbes irréguliers 1 à 101</h2>
           <p>La fiche collée dans le cahier donne, pour chaque verbe, la phonétique (non recopiée ici), le prétérit, le participe passé et la traduction. Les numéros 20, 40, 60, 80 et 101 sont entourés : ce sont les fins de tests.</p>
           <div class="tableau-scroll">
             <table class="tableau">
@@ -581,7 +578,7 @@
                 <tr><td class="num">61</td><td class="mot">pay</td><td>paid</td><td>paid</td><td>payer</td></tr>
                 <tr><td class="num">62</td><td class="mot">put</td><td>put</td><td>put</td><td>mettre</td></tr>
                 <tr><td class="num">63</td><td class="mot">read</td><td>read</td><td>read</td><td>lire</td></tr>
-                <tr><td class="num">64</td><td class="mot">rent</td><td>rent</td><td>rent</td><td>louer</td></tr>
+                <tr><td class="num">64</td><td class="mot">rent</td><td>rented</td><td>rented</td><td>louer (régulier)</td></tr>
                 <tr><td class="num">65</td><td class="mot">ride</td><td>rode</td><td>ridden</td><td>aller à bicyclette, à cheval</td></tr>
                 <tr><td class="num">66</td><td class="mot">ring</td><td>rang</td><td>rung</td><td>sonner, téléphoner</td></tr>
                 <tr><td class="num">67</td><td class="mot">rise</td><td>rose</td><td>risen</td><td>monter, s’élever</td></tr>
@@ -623,14 +620,14 @@
               </tbody>
             </table>
           </div>
-          <p class="note">Retouches sur la fiche elle-même : <em>rent</em> (n° 64) est en réalité un verbe régulier (<em>rented, rented</em>), la fiche le liste quand même, garde ce qu’elle dit pour le test. <em>Lie</em> (n° 55) au sens de s’allonger fait <em>lay, lain</em> ; ne le confonds pas avec <em>lay</em> (n° 50, poser), ni avec <em>lie</em> = mentir, qui est régulier (<em>lied</em>). <em>Read</em> (n° 63) garde la même orthographe aux trois formes, mais le prétérit et le participe se prononcent « red ». Pour <em>burn, dream, learn, smell</em>, les formes en -ed (<em>burned, dreamed, learned, smelled</em>) existent aussi, surtout en américain.</p>
+          <p class="note">Attention : <em>rent</em> (n° 64, louer) est régulier : <em>We rented a car.</em> <em>Lie</em> (n° 55) au sens de s’allonger fait <em>lay, lain</em> ; ne le confonds pas avec <em>lay</em> (n° 50, poser), ni avec <em>lie</em> = mentir, qui est régulier (<em>lied</em>). <em>Read</em> (n° 63) garde la même orthographe aux trois formes, mais le prétérit et le participe se prononcent « red ». Pour <em>burn, dream, learn, smell</em>, les formes en -ed (<em>burned, dreamed, learned, smelled</em>) existent aussi, surtout en américain.</p>
         </article>
       </section>
 
       <section>
         <article class="card">
           <span class="tag">Séquence 2 · Job interview · début novembre</span>
-          <h2>Why should you learn English? La vidéo</h2>
+          <h2 id="video-why-learn-english">Why should you learn English? La vidéo</h2>
           <details class="source-cahier">
             <summary>Voir le document original : Why should you learn English?</summary>
             <figure class="figure">
@@ -646,15 +643,15 @@
             <li><em lang="en">What are they going to do?</em> They are going to play bingo.</li>
           </ul>
           <p><strong>Les deux screenshots (Part 3)</strong> : sur les images, tu as repéré <em lang="en">a file</em> (un dossier), <em lang="en">a CV / a resume</em>, une <em lang="en">bingo card</em> et <em lang="en">the cover letter</em> (la lettre de motivation). L’indice de la fiche : la nationalité du candidat, qui est français.</p>
-          <p><strong>Le problème du candidat (Part 4)</strong> : <em lang="en">His problem is the pronunciation.</em> Il « laisse tomber » le S et le H (<em>he drops the S and the H</em>) : c’est pour ça que les recruteurs jouent au bingo avec deux cartes, une de S et une de H.</p>
+          <p><strong>Le problème du candidat (Part 4)</strong> : <em lang="en">He has trouble with pronunciation.</em> Il oublie de prononcer certains S et H : c’est pour ça que les recruteurs jouent au bingo avec deux cartes, une de S et une de H.</p>
           <p><strong>Sa réaction à la fin</strong> : <em lang="en">He’s upset.</em> Il est contrarié, vexé.</p>
           <p><strong>Conclusion de la vidéo (Part 5)</strong> : <em lang="en">Don’t miss the English class!</em> Ne manque pas le cours d’anglais.</p>
-          <p class="note">Lecture incertaine : « He’s upset » est écrit très petit sur la fiche. Le sens reste le même quelle que soit la graphie : le candidat est déstabilisé quand le recruteur crie « Bingo! ». La vidéo est un sketch humoristique sur l’accent français en anglais : le h français est muet et le s final ne se prononce pas, deux habitudes qui font sourire un anglophone.</p>
+          <p class="note">Le candidat est déstabilisé quand le recruteur crie « Bingo! ». Le sketch joue sur deux différences : en français, on ne souffle pas le <em>h</em> et le <em>s</em> du pluriel est souvent muet.</p>
         </article>
 
         <article class="card">
           <span class="tag">Wednesday, November 4th</span>
-          <h2>Wordbox et questions d’entretien</h2>
+          <h2 id="vocabulaire-et-questions-entretien">Wordbox et questions d’entretien</h2>
           <div class="tableau-scroll">
             <table class="tableau">
               <thead><tr><th>Wordbox</th><th>Traduction</th></tr></thead>
@@ -688,7 +685,7 @@
 
         <article class="card">
           <span class="tag">Thursday, November 5th · script</span>
-          <h2>Le script : the job interview</h2>
+          <h2 id="script-job-interview">Le script : the job interview</h2>
           <details class="source-cahier">
             <summary>Voir le document original : le script de l’entretien</summary>
             <figure class="figure">
@@ -721,7 +718,7 @@
 
         <article class="card" data-recent>
           <span class="tag">Séquence 2 · Wordbox et cinéma</span>
-          <h2>Andy’s job interview · The Devil Wears Prada</h2>
+          <h2 id="entretien-andy">Andy’s job interview · The Devil Wears Prada</h2>
           <p>Au premier visionnage, repère les deux rôles, puis décris ce que tu vois. <strong>Miranda</strong> dirige le magazine <em>Runway</em> : elle est <em>the editor-in-chief</em>. <strong>Andy</strong> est <em>an applicant</em> : elle postule pour devenir son assistante.</p>
           <div class="defs">
             <article class="def"><h3>Clothes · vêtements</h3><p><em>A shirt</em> : une chemise ; <em>a pullover</em> : un pull ; <em>a jacket</em> : une veste ; <em>trousers</em> : un pantalon.</p></article>
@@ -737,7 +734,7 @@
 
         <article class="card" data-recent>
           <span class="tag">Fiche · Mots croisés</span>
-          <h2>De la candidature à l’emploi</h2>
+          <h2 id="candidature-et-emploi">De la candidature à l’emploi</h2>
           <p>La grille reprend les mots de la vidéo. Regroupe-les par sens pour les réutiliser à l’oral.</p>
           <ul class="bullets">
             <li><strong>Les personnes</strong> : <em>a candidate</em> (un candidat), <em>a recruiter</em> (un recruteur), <em>an employee</em> (un salarié). <em>A company</em> est une entreprise.</li>
@@ -749,7 +746,7 @@
 
         <article class="card" data-recent>
           <span class="tag">Fiches · Jobs Word Search et What job is it?</span>
-          <h2>Les métiers et les actions qui les distinguent</h2>
+          <h2 id="metiers-et-actions">Les métiers et les actions qui les distinguent</h2>
           <p>Retrouve les métiers de la grille par familles. Puis cache les noms et fais deviner chaque métier en décrivant une tâche précise.</p>
           <div class="defs">
             <article class="def"><h3>Santé</h3><p><em>Doctor</em> : médecin ; <em>nurse</em> : infirmier ; <em>dentist</em> : dentiste ; <em>vet / veterinarian</em> : vétérinaire.</p></article>
@@ -773,7 +770,7 @@
 
         <article class="card" data-recent>
           <span class="tag">Grammar Box · Job interview</span>
-          <h2>Simple present ou present continuous ?</h2>
+          <h2 id="present-simple-et-continu">Simple present ou present continuous ?</h2>
           <p><em>She interviews actors.</em> C’est son métier. <em>She is interviewing an actor.</em> C’est ce qu’elle est en train de faire. En français, « elle interviewe » peut traduire les deux : demande-toi ce que tu veux montrer.</p>
           <div class="tableau-scroll">
             <table class="tableau">
@@ -792,10 +789,11 @@
 
         <article class="card" data-recent>
           <span class="tag">Fiche méthode · Un peu d’entraînement</span>
-          <h2>Poser la question sur les mots soulignés</h2>
+          <h2 id="questions-au-present">Poser la question sur les mots soulignés</h2>
           <p>Repère d’abord ce que tu cherches : <em>what</em> (quoi), <em>where</em> (où), <em>how many</em> + nom au pluriel (combien d’éléments) ou <em>how much</em> (quel prix). Enlève le groupe qui donne la réponse, puis garde le temps de la phrase.</p>
           <ul class="bullets">
             <li><strong>Présent simple</strong> : <em>He repairs <u>bikes</u>. → What does he repair?</em> Le <strong>-s</strong> passe sur <em>does</em>.</li>
+            <li><strong>Question sur le sujet</strong> : <em><u>The mechanic</u> repairs bikes. → Who repairs bikes?</em> Ici, <em>who</em> remplace le sujet : pas de <em>does</em>.</li>
             <li><strong>Action en cours</strong> : <em>They are filming <u>in London</u>. → Where are they filming?</em> L’auxiliaire <em>are</em> passe avant <em>they</em>.</li>
             <li><strong>Nombre</strong> : <em>She writes <u>two articles</u> a week. → How many articles does she write a week?</em></li>
             <li><strong>Prix</strong> : <em>The tickets cost <u>£12</u>. → How much do the tickets cost?</em></li>
@@ -824,7 +822,7 @@
 
         <article class="card" data-recent>
           <span class="tag">Entraînement · Exercices originaux</span>
-          <h2>À toi de jouer : au journal du collège</h2>
+          <h2 id="journal-du-college">À toi de jouer : au journal du collège</h2>
           <h3>1. Devine les métiers</h3>
           <p lang="en">A. I draw funny pictures for the school paper. B. I design the clothes for our fashion show. C. I cut and style the models’ hair.</p>
           <details class="a-faire">
@@ -865,7 +863,7 @@
       <section>
         <article class="card">
           <span class="tag">Extra · culture</span>
-          <h2>September 11th, 2001</h2>
+          <h2 id="attentats-11-septembre">September 11th, 2001</h2>
           <ul class="bullets">
             <li>Ce matin-là, 19 terroristes d’Al-Qaïda détournent quatre avions de ligne. Deux frappent les tours jumelles (<em>Twin Towers</em>) du World Trade Center à New York, un troisième le Pentagone près de Washington D.C. Le quatrième (le vol 93) s’écrase à Shanksville, en Pennsylvanie, après la révolte des passagers.</li>
             <li>Près de 3&nbsp;000 personnes sont tuées, dont plus de 340 pompiers de New York.</li>
@@ -877,9 +875,9 @@
 
         <article class="card">
           <span class="tag">Extra · grammaire</span>
-          <h2>Pièges du prétérit</h2>
+          <h2 id="pieges-du-preterit">Pièges du prétérit</h2>
           <ul class="bullets">
-            <li><strong>Prononciation de -ed</strong> : /t/ après un son sourd (<em>worked, watched</em>), /d/ après un son sonore (<em>lived, called</em>), /ɪd/ après t ou d (<em>waited, started</em>).</li>
+            <li><strong>Prononciation de -ed</strong> : après les sons /t/ et /d/, ajoute une syllabe /ɪd/ (<em>waited, needed</em>). Sinon, prononce /t/ après un son sourd (<em>worked, watched</em>) et /d/ après un son sonore (<em>lived, called</em>).</li>
             <li><strong>Orthographe</strong> : consonne + y → -ied (<em>try → tried, cry → cried</em>) ; voyelle + y → -yed (<em>play → played</em>) ; syllabe finale accentuée en une seule voyelle + une seule consonne → on double la consonne (<em>stop → stopped</em>, mais <em>visit → visited</em>).</li>
             <li><strong>Be</strong> n’utilise pas <em>did</em> : <em>I was, you were</em> ; <em>He wasn’t at home</em> ; <em>Were they in the tower?</em></li>
             <li><strong>Prétérit en be + -ing</strong>, vu dans le texte : <em>he was having a cup of coffee</em>. Il décrit une action en cours dans le passé, souvent interrompue par une action au prétérit simple : <em>He was looking out of the window when the plane hit.</em></li>
@@ -889,7 +887,7 @@
 
         <article class="card">
           <span class="tag">Extra · verbes irréguliers du texte</span>
-          <h2>À connaître par cœur</h2>
+          <h2 id="verbes-irreguliers-du-recit">À connaître par cœur</h2>
           <div class="defs">
             <article class="def"><h3>be – was/were – been</h3><p>être</p></article>
             <article class="def"><h3>have – had – had</h3><p>avoir</p></article>
@@ -908,23 +906,23 @@
 
         <article class="card">
           <span class="tag">Extra · méthode</span>
-          <h2>Mémoriser les verbes irréguliers par familles de sons</h2>
+          <h2 id="familles-de-verbes-irreguliers">Mémoriser les verbes irréguliers par familles de sons</h2>
           <p>Plutôt que 101 lignes isolées, regroupe les verbes qui « chantent » pareil. Les numéros renvoient à la liste du cahier.</p>
           <ul class="bullets">
             <li><strong>i – a – u</strong> : <em>begin – began – begun</em> (4), <em>drink – drank – drunk</em> (24), <em>ring – rang – rung</em> (66), <em>sing – sang – sung</em> (80), <em>swim – swam – swum</em> (89).</li>
             <li><strong>-ought / -aught</strong>, mêmes deux dernières colonnes : <em>bring – brought</em> (11), <em>buy – bought</em> (15), <em>fight – fought</em> (30), <em>seek – sought</em> (71), <em>think – thought</em> (94) ; <em>catch – caught</em> (16), <em>teach – taught</em> (91).</li>
-            <li><strong>Invariables</strong>, trois formes identiques : <em>bet, burst, cost, cut, hit, hurt, let, put, read, set, shut, upset</em>.</li>
+            <li><strong>Trois formes identiques</strong> : <em>bet, burst, cost, cut, hit, hurt, let, put, set, shut, upset</em>. À part : <em>read – read – read</em> s’écrit pareil, mais se prononce /riːd/ – /red/ – /red/.</li>
             <li><strong>-ew / -own</strong> : <em>blow – blew – blown</em> (9), <em>fly – flew – flown</em> (32), <em>grow – grew – grown</em> (40), <em>know – knew – known</em> (49), <em>throw – threw – thrown</em> (95). Attention, <em>draw – drew – drawn</em> (22).</li>
             <li><strong>-o- / -en</strong> : <em>break – broke – broken</em> (10), <em>choose – chose – chosen</em> (17), <em>freeze – froze – frozen</em> (36), <em>speak – spoke – spoken</em> (84), <em>steal – stole – stolen</em> (87), <em>wake – woke – woken</em> (98).</li>
             <li><strong>Voyelle courte, deux formes identiques en -t ou -d</strong> : <em>feel – felt</em> (29), <em>keep – kept</em> (48), <em>leave – left</em> (52), <em>meet – met</em> (60), <em>sleep – slept</em> (82) ; <em>feed – fed</em> (28), <em>bleed – bled</em> (8).</li>
-            <li><strong>Participe en -en sur le prétérit</strong> : <em>bite – bit – bitten</em> (7), <em>hide – hid – hidden</em> (44), <em>forget – forgot – forgotten</em> (34), <em>eat – ate – eaten</em> (26), <em>write – wrote – written</em> (101), <em>ride – rode – ridden</em> (65), <em>drive – drove – driven</em> (25).</li>
+            <li><strong>Participe en -en</strong> (attention aux changements de voyelle) : <em>bite – bit – bitten</em> (7), <em>hide – hid – hidden</em> (44), <em>forget – forgot – forgotten</em> (34), <em>eat – ate – eaten</em> (26), <em>write – wrote – written</em> (101), <em>ride – rode – ridden</em> (65), <em>drive – drove – driven</em> (25).</li>
           </ul>
-          <p class="note">Méthode : récite chaque famille à voix haute, puis mélange-les. Écris les 20 verbes du test en trois colonnes, cache une colonne et retrouve-la. Les erreurs typiques à bannir : <em>goed, catched, thinked, writed, taked, drinked</em>.</p>
+          <p class="note">Méthode : récite chaque famille à voix haute, puis mélange-les. Écris les verbes du test en trois colonnes, cache une colonne et retrouve-la. Les erreurs typiques à bannir : <em>goed, catched, thinked, writed, taked, drinked</em>.</p>
         </article>
 
         <article class="card">
           <span class="tag">Extra · précisions</span>
-          <h2>How much ou how many, what ou which, et les nombres</h2>
+          <h2 id="quantites-choix-et-nombres">How much ou how many, what ou which, et les nombres</h2>
           <ul class="bullets">
             <li><strong>How much</strong> + nom <strong>indénombrable</strong> (ce qui ne se compte pas : <em>water, time, money, bread</em>) : <em>How much money have you got?</em> Et pour le prix : <em>How much is it?</em></li>
             <li><strong>How many</strong> + nom <strong>dénombrable</strong> au pluriel (ce qui se compte) : <em>How many brothers? How many planes did they see?</em></li>
@@ -937,11 +935,11 @@
 
         <article class="card">
           <span class="tag">Extra · séquence 2 · prononciation et vocabulaire</span>
-          <h2>Le h aspiré, le s final et les mots du travail</h2>
+          <h2 id="prononciation-et-emploi">Le h aspiré, le s final et les mots du travail</h2>
           <ul class="bullets">
-            <li><strong>Le h anglais se prononce</strong> : c’est un souffle, comme quand tu fais de la buée sur une vitre. <em>Hello, happy, house, he, his, hair</em> commencent tous par ce souffle. En français, le h est muet (<em>l’homme, l’hôtel</em>) : c’est pour ça qu’un francophone oublie souvent de le faire entendre. Sans le h, <em>hair</em> devient <em>air</em>, <em>hate</em> devient <em>ate</em>, <em>hungry</em> devient <em>angry</em> : le sens change.</li>
+            <li><strong>Le h initial se prononce souvent</strong> : c’est un souffle, comme quand tu fais de la buée sur une vitre. Essaie <em>hello, happy, house, hair</em>. Sans le souffle, <em>hair</em> (cheveux) devient <em>air</em> et <em>heat</em> (chaleur) devient <em>eat</em> (manger).</li>
             <li><strong>Mots pièges où le h est vraiment muet</strong> : <em>hour</em> (se prononce comme <em>our</em>), <em>honest</em>, <em>honour</em>, <em>heir</em>. On dit donc <em>an hour</em>, <em>an honest man</em>, avec <em>an</em>, puisque le mot commence par un son de voyelle.</li>
-            <li><strong>Le s final se prononce</strong>, et il porte souvent le sens : le pluriel (<em>two candidates, many things, hair brushes</em>) et la 3e personne du singulier au présent (<em>he knows, he wants, it makes, he appreciates</em>). En français, le s final est muet (<em>les candidats</em>) : encore une habitude à combattre. Trois sons possibles : /s/ après un son sourd (<em>wants, makes, appreciates</em>), /z/ après un son sonore (<em>knows, years, employees</em>), /ɪz/ après un son sifflant (<em>brushes, buses, watches</em>).</li>
+            <li><strong>Le -s du pluriel et de la 3e personne</strong> se prononce. Après /s/, /z/, /ʃ/, /ʒ/, /tʃ/ ou /dʒ/, ajoute une syllabe /ɪz/ (<em>brushes, buses, watches</em>). Sinon, prononce /s/ après un son sourd (<em>wants, makes</em>) et /z/ après un son sonore (<em>knows, years, employees</em>).</li>
             <li><strong>Present perfect + for / since</strong>, en une ligne : <em>I have worked for three years</em> (depuis trois ans, durée) ; <em>I have worked here since 2022</em> (depuis 2022, point de départ). <em>Have</em> + participe passé, pour une expérience qui compte encore aujourd’hui.</li>
             <li><strong>Vocabulaire en plus</strong> : <em>the salary</em> (le salaire), <em>skills</em> (les compétences), <em>to hire</em> (embaucher), <em>to be fired</em> (être renvoyé), <em>a part-time job</em> (un travail à temps partiel), <em>a full-time job</em> (à temps plein), <em>an employer</em> (un employeur) ≠ <em>an employee</em> (un employé), <em>a boss</em> (un patron).</li>
           </ul>
@@ -950,7 +948,7 @@
 
         <article class="card" data-recent>
           <span class="tag">Extra · Parler de son métier</span>
-          <h2>Dire ce qu’on fait et donner un exemple</h2>
+          <h2 id="parler-de-son-metier">Dire ce qu’on fait et donner un exemple</h2>
           <p>Pour un métier au singulier, l’anglais met un article là où le français n’en met pas : <em>She is a journalist. He is an engineer.</em> Choisis <em>a</em> ou <em>an</em> selon le premier son : <em>an actor</em> mais <em>a young actor</em>.</p>
           <p>Pour préciser l’emploi, l’entreprise et le secteur : <em>I work <strong>as</strong> a reporter</em> (poste), <em>I work <strong>for</strong> a magazine</em> (employeur), <em>I work <strong>in</strong> fashion</em> (domaine).</p>
           <p><strong>En entretien</strong>, fais suivre une qualité d’un exemple : <em>I learn fast. Last week, I learnt to edit a video in one afternoon.</em> La qualité est actuelle, l’exemple est daté : tu passes du présent simple au prétérit.</p>
@@ -958,7 +956,7 @@
 
         <article class="card" data-recent>
           <span class="tag">Extra · Grammaire</span>
-          <h2>Les indices de temps ne suffisent pas</h2>
+          <h2 id="present-et-indices-de-temps">Les indices de temps ne suffisent pas</h2>
           <p>Compare <em>I need a camera now</em> et <em>I’m using a camera now</em>. Le besoin est un état, l’utilisation est une action. Même avec <em>now</em>, les verbes d’état comme <em>know, want, need</em> se mettent normalement au présent simple.</p>
           <ul class="bullets">
             <li><strong>Deux sens de have</strong> : <em>She has a camera</em> (possession), mais <em>She is having lunch</em> (activité en cours).</li>
@@ -992,6 +990,6 @@
     </footer>
   </div>
 
-  <script src="../cahier.js?v=27"></script>
+  <script src="../cahier.js?v=28"></script>
 </body>
 </html>

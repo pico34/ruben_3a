@@ -8,22 +8,22 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,680&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../cahier.css?v=27" />
+  <link rel="stylesheet" href="../cahier.css?v=28" />
 </head>
 <body data-vue="complet" data-matiere="francais">
   <div class="wrap">
     <header class="top">
       <p class="kicker">Français · 3e A</p>
-      <h1>Écriture de soi, théâtre et Antiquité</h1>
-      <p class="lede">
-        Projet n° 1 (« Se raconter, se représenter ») : les différentes formes de l’écriture de soi et de l’autobiographie. <em>Autoportrait aux vanités</em> de Bailly,
-        récits de naissance (Pagnol, Chateaubriand, Yourcenar), Frida Kahlo, Perec, Rousseau, George Sand, Nathalie Sarraute.
-        Grammaire et orthographe : pronoms relatifs, sujet du verbe, modalisateurs, pronom « il », accord des adjectifs de couleur, catégories de pronoms et énonciation dans le récit autobiographique.
-        Vocabulaire : racines latines et grecques, lexique de la mémoire.
-        Projet n° 2 (« Théâtre et Antiquité ») : du mythe d’Œdipe (ARTE, Ingres) à <em>Œdipe roi</em> de Sophocle (Tirésias, l’interrogatoire du berger, le dénouement) et à <em>Antigone</em> de Jean Anouilh.
-        Langue : colère, relatives, liens entre les faits, modes verbaux, hypothèse, fonctions de l’adjectif, ordre et défense. Brevet : analyser un échange, réécrire une phrase et composer une scène de théâtre.
-        La lecture complète reprend le cahier. La synthèse garde l’essentiel. L’extra va plus loin.
-      </p>
+      <h1>Écriture de soi et théâtre</h1>
+      <p class="lede">Qui raconte sa vie ? Comment un dialogue fait-il entendre un conflit ? Appuie-toi sur les textes et la grammaire pour préparer les questions et la rédaction du brevet.</p>
+      <nav class="reperes-complet" aria-label="Accès rapide au cours">
+        <a href="#pacte-autobiographique-rousseau">Autobiographie</a>
+        <a href="#mythe-oedipe">Œdipe</a>
+        <a href="#antigone-anouilh">Antigone</a>
+        <a href="#subordonnee-relative">Relatives</a>
+        <a href="#modes-verbaux-et-hypotheses">Modes</a>
+        <a href="#dnb-ecrire-pour-la-scene">Rédaction</a>
+      </nav>
       <div class="toolbar" role="group" aria-label="Version de la lecture">
         <button type="button" data-vue="complet" aria-pressed="true">Complet</button>
         <button type="button" data-vue="synthese" aria-pressed="false">Synthèse</button>
@@ -31,9 +31,8 @@
       </div>
     </header>
 
-    <section>
-      <article class="card">
-        <h2>Les activités, dans l’ordre du cahier</h2>
+    <details class="chronologie">
+      <summary>Les activités, dans l’ordre du cahier</summary>
         <p class="note">Le cahier ne porte pas de dates : les activités sont numérotées par le professeur.</p>
         <ol class="timeline">
           <li><time>Début d’année</time><p>Vocabulaire et étymologie (omni-, chrono-, thermo-, phon-…), programme de l’année, évaluation d’étymologie.</p></li>
@@ -59,8 +58,7 @@
           <li><time>Antigone</time><p>Chez Anouilh, le refus d’Antigone face au pouvoir de Créon. Grammaire : les fonctions de l’adjectif qualificatif, l’ordre et la défense.</p></li>
           <li><time>Méthode du DNB</time><p>Préparer et écrire un dialogue de théâtre ou un monologue.</p></li>
         </ol>
-      </article>
-    </section>
+    </details>
 
     <div class="vue-synthese">
       <section>
@@ -82,7 +80,7 @@
 
       <section>
         <article class="card">
-          <h2>À retenir : l’écriture de soi</h2>
+          <h2 id="ecriture-de-soi">À retenir : l’écriture de soi</h2>
           <ul class="bullets">
             <li>Une <strong>autobiographie</strong> est le récit de sa propre vie. Elle commence souvent par la naissance : c’est l’<strong>incipit</strong> (le début du texte).</li>
             <li>Raconter sa naissance est <strong>paradoxal</strong> : on ne peut pas s’en souvenir. L’auteur s’appuie sur des <strong>récits familiaux</strong> (« on m’a souvent conté ces détails », Chateaubriand) ou des <strong>recherches documentaires</strong> (Yourcenar).</li>
@@ -98,25 +96,25 @@
         <article class="card">
           <h2>À retenir : grammaire et orthographe</h2>
           <ul class="bullets">
-            <li><strong>Pronoms relatifs</strong> : ils introduisent une proposition subordonnée relative, qui complète le nom qu’elle suit, l’<strong>antécédent</strong>. Le pronom relatif remplace l’antécédent. Simples (invariables) : <em>qui, que, quoi, dont, où</em>. Composés (variables) : <em>lequel, laquelle, lesquels, lesquelles, duquel, auquel…</em></li>
+            <li><strong>Pronoms relatifs</strong> : ils introduisent une proposition subordonnée relative. Ils reprennent généralement un nom ou un pronom, l’<strong>antécédent</strong>, et ont une fonction dans la relative. Simples (invariables) : <em>qui, que, quoi, dont, où</em>. Composés (variables) : <em>lequel, laquelle, lesquels, lesquelles, duquel, auquel…</em></li>
             <li><strong>Sujet</strong> : on le trouve avec « qu’est-ce qui + verbe ? » ou « qui est-ce qui + verbe ? ». Sa nature : un groupe nominal, un infinitif, un pronom (personnel, relatif, indéfini…) ou une proposition subordonnée.</li>
-            <li><strong>Modalisateurs</strong> : mots qui marquent la certitude ou le doute du narrateur. Tournures impersonnelles (<em>il semble que</em>), adverbes ou locutions adverbiales (<em>sans doute, peut-être</em>), tournures à la première personne (<em>je crois que</em>). Fréquents en autobiographie, par honnêteté quand la mémoire fait défaut.</li>
+            <li><strong>Modalisateurs</strong> : mots ou expressions qui marquent un jugement, une certitude ou un doute. Compare <em>il semble que</em>, <em>je crois que</em>, <em>sans doute</em> (probablement) et <em>sans aucun doute</em> (avec certitude).</li>
             <li><strong>« Il »</strong> est <strong>personnel</strong> quand il désigne quelqu’un ou quelque chose. Il est <strong>impersonnel</strong> quand il ne désigne rien : c’est un <strong>sujet apparent</strong>, parfois suivi d’un <strong>sujet réel</strong> (« Il passe beaucoup de trains » = beaucoup de trains passent).</li>
             <li><strong>Catégories de pronoms</strong> : personnels (<em>je, tu, il, les…</em>), démonstratifs (<em>ce, ceci, ça, celui-là</em>), possessifs (<em>le mien, les nôtres</em>), relatifs (<em>qui, que…</em>), interrogatifs (<em>qui ?, que ?</em>), indéfinis (<em>certains, tous, on</em>), numéraux (<em>le cinquième, tous les trois</em>).</li>
-            <li><strong>Adjectifs de couleur</strong> : un seul adjectif de couleur s’accorde (<em>des robes bleues</em>). Deux adjectifs qui forment une seule nuance ne s’accordent pas (<em>des pulls jaune pâle</em>). Un nom employé comme couleur est invariable (<em>des chaussures marron</em>), sauf <em>rose, écarlate, mauve, pourpre, fauve</em>.</li>
+            <li><strong>Couleurs</strong> : l’adjectif simple s’accorde (<em>des robes bleues</em>), une nuance composée reste invariable (<em>des pulls jaune pâle</em>). Un nom employé comme couleur reste en général invariable (<em>des chaussures marron</em>). À retenir parmi les adjectifs qui s’accordent : <em>rose, écarlate, mauve, pourpre, fauve</em>.</li>
           </ul>
         </article>
       </section>
 
       <section>
         <article class="card">
-          <h2>L’énonciation : l’essentiel</h2>
+          <h2 id="reperes-enonciation">L’énonciation : l’essentiel</h2>
           <ul class="bullets">
             <li>Un <strong>énoncé</strong> est un message (oral ou écrit) produit par un <strong>énonciateur</strong> (ou émetteur) pour un <strong>destinataire</strong>. La <strong>situation d’énonciation</strong> réunit les circonstances du message : <em>qui parle ? à qui ? où ? quand ? dans quel but ?</em></li>
-            <li>Un énoncé <strong>coupé</strong> de la situation d’énonciation se comprend sans connaître ces circonstances (récits historiques, textes documentaires) : repères absolus (dates précises) et <strong>passé simple</strong> (« Chateaubriand naquit le 4 septembre 1768 »).</li>
-            <li>Un énoncé <strong>ancré</strong> dans la situation d’énonciation ne se comprend que si l’on sait qui parle, à qui, où et quand : 1re et 2e personnes, repères relatifs au présent, <strong>présent</strong> et <strong>passé composé</strong>.</li>
+            <li>Un énoncé <strong>coupé</strong> de la situation d’énonciation se comprend sans connaître les circonstances du message : « En 1944, la pièce fut jouée à Paris. »</li>
+            <li>Un énoncé <strong>ancré</strong> dépend de ces circonstances : dans « Je joue ici demain », il faut savoir qui parle, où et quand. Le temps du verbe ne suffit pas pour décider.</li>
             <li>Les <strong>marques d’énonciation</strong> (ou indices) sont les <strong>marques de personne</strong> (<em>je, tu, nous, vous ; mon, ma, les nôtres, les vôtres</em>) et les <strong>marques de lieu ou de temps</strong> (<em>ici, maintenant, hier, demain, la semaine prochaine…</em>).</li>
-            <li>Dans un récit autobiographique, on peut <strong>couper</strong> sa narration du moment où l’on parle (date précise + passé simple : « Le 3 mars 1950, je vins au monde… ») ou l’<strong>ancrer</strong> au moment où l’on parle (repère relatif au présent + passé composé : « Il y a bien longtemps, je suis venu au monde… »).</li>
+            <li>Dans un récit à la première personne, distingue le narrateur (<em>je</em>) et le repère temporel : <em>en 1944</em> donne une date indépendante du moment où il parle ; <em>hier</em> dépend de ce moment.</li>
           </ul>
         </article>
       </section>
@@ -164,13 +162,13 @@
         <article class="card" data-recent>
           <h2>Projet n° 2, suite : la relative, Œdipe face à Tirésias, la colère, les liens entre deux faits</h2>
           <ul class="bullets">
-            <li><strong>Réunir deux phrases par une relative</strong> : la première devient la proposition principale, la seconde une proposition subordonnée relative. Le pronom relatif remplace le mot qui reprenait l’antécédent : <em>elle, ils</em> → <strong>qui</strong> ; <em>le, la, l’</em> → <strong>que</strong> ; <em>son, leur</em> (= de…) → <strong>dont</strong> ; <em>y, là</em> → <strong>où</strong> ; préposition + nom → préposition + <strong>lequel, laquelle…</strong> ; <em>après cela</em> → <strong>après quoi</strong> (l’antécédent est alors toute la proposition). Exemple : « Œdipe a épousé Jocaste, qui était sa mère et avec laquelle il a eu quatre enfants. »</li>
+            <li><strong>Réunir deux phrases par une relative</strong> : cherche la fonction du groupe repris dans la seconde phrase. Sujet → <strong>qui</strong> ; COD ou parfois attribut → <strong>que</strong> ; complément en <em>de</em> → souvent <strong>dont</strong> ; lieu ou moment → <strong>où</strong>. Compare <em>le devin qui parle</em> et <em>le devin que le roi interroge</em>. Pour reprendre tout un fait : <em>après cela</em> → <strong>après quoi</strong>.</li>
             <li><strong>Pronom relatif composé</strong> : il prend le genre et le nombre de l’antécédent, et sa forme dépend de la préposition : <em>avec lesquelles</em> (des chaussures), <em>auxquelles</em> (les tragédies : assister à), <em>au centre duquel</em> (l’espace), <em>en l’honneur duquel</em> (le dieu). Une relative placée entre deux virgules s’arrête à la seconde virgule.</li>
             <li><strong>Sophocle, <em>Œdipe roi</em></strong> : pour faire cesser la peste, Œdipe interroge le devin aveugle Tirésias sur l’assassin de Laïos. Tirésias refuse de parler ; Œdipe s’emporte et l’accuse (« c’est toi qui as tramé le crime ») ; le devin finit par dire la vérité (« c’est toi l’assassin cherché »).</li>
             <li><strong>La violence d’Œdipe, signe de son déni et de son aveuglement</strong> : sa <strong>colère</strong> traduit son <strong>déni</strong>, le refus d’entendre une vérité insupportable (répliques courtes et vives, points d’exclamation et d’interrogation, insultes comme « charlatan », menaces). Pris au piège de son <strong>orgueil</strong>, il oppose les « ténèbres » du devin à « la clarté du jour » qu’il voit lui-même. C’est l’<strong>ironie tragique</strong> : Tirésias, bien qu’aveugle, détient « la force du vrai », tandis qu’Œdipe, qui croit tout voir, agit « sans le savoir ». Sa violence n’est pas une preuve de force, mais le symptôme de sa faiblesse face au destin.</li>
             <li><strong>Lexique de la colère</strong> : le courroux (terme littéraire), la fureur et la rage (colère extrême qui fait perdre le contrôle de soi), l’irritation (colère mêlée d’impatience), l’indignation (devant une injustice), l’exaspération (irritation extrême), l’emportement (colère incontrôlée, véhémente), la révolte (sursaut de colère, de résistance), subir les foudres de quelqu’un (essuyer ses reproches véhéments).</li>
             <li><strong>Mettre deux faits en relation</strong> : par le temps (<strong>simultanéité</strong>, avec <em>tandis que</em> ; <strong>antériorité</strong>, le fait principal précède l’autre ; <strong>postériorité</strong>, il le suit) ou par la logique : <strong>cause</strong> (<em>parce que, comme</em>), <strong>conséquence</strong> (<em>de sorte que</em>), <strong>opposition</strong> (<em>alors que</em>), <strong>concession</strong> (<em>bien que</em> : un fait aurait dû empêcher l’autre, mais les deux coexistent).</li>
-            <li><strong>Propositions</strong> : deux propositions juxtaposées ou coordonnées (<em>mais, ou, et, donc, or, ni, car</em>) sont indépendantes. Reliées par un mot subordonnant, l’une est la proposition principale, l’autre la proposition subordonnée.</li>
+            <li><strong>Propositions</strong> : la juxtaposition relie deux propositions de même niveau par la ponctuation ; la coordination les relie par un mot comme <em>mais, et, car</em>. Avec la subordination, une proposition dépend d’une autre.</li>
           </ul>
         </article>
       </section>
@@ -192,7 +190,7 @@
           <h2>Mode, hypothèse, adjectif et injonction</h2>
           <ul class="bullets">
             <li><strong>Modes personnels</strong> de la fiche : indicatif, impératif, subjonctif, conditionnel. <strong>Impersonnels</strong> : infinitif, participe, gérondif. Précise aussi le temps et la valeur en contexte.</li>
-            <li><strong>Hypothèse</strong> : si + imparfait → conditionnel présent (<em>si je savais, je parlerais</em>) ; si + plus-que-parfait → conditionnel passé (<em>si j’avais su, j’aurais parlé</em>).</li>
+            <li><strong>Hypothèse</strong> : <em>si je sais, je parlerai</em> (présent → futur) ; <em>si je savais, je parlerais</em> (imparfait → conditionnel présent) ; <em>si j’avais su, j’aurais parlé</em> (plus-que-parfait → conditionnel passé).</li>
             <li><strong>Adjectif</strong> : dans <em>la reine inquiète</em>, épithète ; dans <em>Inquiète, la reine sort</em>, apposition ; dans <em>elle paraît inquiète</em>, attribut du sujet ; dans <em>je la trouve inquiète</em>, attribut du COD.</li>
             <li><strong>Ordre ou défense</strong> : repère l’intention, puis le type de phrase et le mode du verbe. <em>Fermez la porte ! Vous fermerez la porte. Pourriez-vous fermer la porte ?</em> Même demande, trois types : injonctif, déclaratif, interrogatif.</li>
           </ul>
@@ -218,7 +216,7 @@
 
         <article class="card">
           <span class="tag">Vocabulaire</span>
-          <h2>Familles de mots et étymologie</h2>
+          <h2 id="familles-de-mots">Familles de mots et étymologie</h2>
           <p>Première page du cahier, mots surlignés en bleu, avec tes définitions (orthographe corrigée) :</p>
           <ul class="bullets">
             <li><strong>omni-</strong> : omniscient = qui sait tout ; omnipotent = qui a tous les pouvoirs ; omnivore = qui mange tout ; omnisport = tous les sports.</li>
@@ -243,7 +241,7 @@
 
         <article class="card">
           <span class="tag">Évaluation · 9,5/10 · TS</span>
-          <h2>Questions d’étymologie</h2>
+          <h2 id="questions-etymologie">Questions d’étymologie</h2>
           <ul class="bullets">
             <li><em>xylo</em> = le bois → un insecte <strong>xylophage</strong> mange du bois. ✓</li>
             <li><em>pestis</em> = la maladie → un <strong>pesticide</strong> : tu as écrit « un produit qui tue les maladies ». Demi-point retiré : en agriculture, un pesticide tue les <strong>parasites et nuisibles</strong> (insectes, champignons, mauvaises herbes) qui causent les maladies des plantes.</li>
@@ -260,7 +258,7 @@
 
         <article class="card">
           <span class="tag">Activité 1 · histoire des arts · oral</span>
-          <h2>David Bailly, <em>Autoportrait aux vanités</em> (1651)</h2>
+          <h2 id="bailly-autoportrait-aux-vanites">David Bailly, <em>Autoportrait aux vanités</em> (1651)</h2>
           <details class="source-cahier">
             <summary>Voir le document original : le tableau de David Bailly</summary>
             <figure class="figure">
@@ -283,7 +281,7 @@
 
         <article class="card">
           <span class="tag">Lecture · extraits d’autobiographie</span>
-          <h2>Comment parler de sa naissance ?</h2>
+          <h2 id="incipits-autobiographiques">Comment parler de sa naissance ?</h2>
           <details class="source-cahier">
             <summary>Voir le document original : les trois extraits autobiographiques</summary>
             <figure class="figure">
@@ -300,7 +298,7 @@
 
         <article class="card">
           <span class="tag">Corrigé · texte à trous</span>
-          <h2>Pagnol, Chateaubriand, Yourcenar</h2>
+          <h2 id="pagnol-chateaubriand-yourcenar">Pagnol, Chateaubriand, Yourcenar</h2>
           <p><strong>Le point commun des trois textes</strong> : ce sont des débuts d’autobiographie (<strong>incipits</strong>) qui évoquent la naissance de l’auteur. Ils insistent sur le lieu, l’<strong>environnement</strong> qui a entouré leur naissance, suggérant que cela a <strong>influencé</strong> le reste de leur existence.</p>
           <p><strong>Pourquoi ce récit est-il paradoxal ?</strong> Une autobiographie est constituée de souvenirs du passé : on se rappelle des <strong>expériences</strong> vécues. Or un souvenir est conservé dans la <strong>conscience</strong>, et on ne peut pas se souvenir de sa propre naissance. Ces informations viennent de recherches documentaires ou de récits <strong>familiaux</strong> (Chateaubriand : « on m’a souvent conté ces détails »). Yourcenar précise « l’être que j’appelle moi » : à sa naissance, elle n’avait pas accès à la conscience, au <strong>langage</strong>. La Marguerite Yourcenar de 1977 n’est pas la même <strong>personne</strong> que la <strong>créature</strong> née en 1903.</p>
           <p><strong>L’importance de l’environnement</strong> : il a <strong>déterminé</strong> leur personnalité et leur existence.</p>
@@ -316,7 +314,7 @@
 
         <article class="card">
           <span class="tag">Grammaire · leçon à apprendre</span>
-          <h2>Les pronoms relatifs</h2>
+          <h2 id="pronoms-relatifs">Les pronoms relatifs</h2>
           <details class="source-cahier">
             <summary>Voir le document original : les pronoms relatifs</summary>
             <figure class="figure">
@@ -362,7 +360,7 @@
 
         <article class="card">
           <span class="tag">Activité 5 · histoire des arts · oral</span>
-          <h2>Frida Kahlo, <em>Autoportrait à la frontière entre le Mexique et les États-Unis</em> (1932)</h2>
+          <h2 id="kahlo-autoportrait-frontiere">Frida Kahlo, <em>Autoportrait à la frontière entre le Mexique et les États-Unis</em> (1932)</h2>
           <p class="note">Huile sur métal, 30 × 34 cm, collection Manuel Reyero, New York. Consigne : se renseigner sur la vie de Frida Kahlo et interpréter l’autoportrait. Que nous dit-elle sur l’importance des racines ou sur le déracinement ?</p>
           <p>Frida Kahlo définit son identité par une <strong>double appartenance</strong> :</p>
           <div class="defs">
@@ -373,7 +371,7 @@
 
         <article class="card">
           <span class="tag">Activité 6 · grammaire</span>
-          <h2>Identifier le sujet d’un verbe et sa nature</h2>
+          <h2 id="sujet-du-verbe">Identifier le sujet d’un verbe et sa nature</h2>
           <p><em>Petit, j’<u>étais</u> toujours seul dans la cour de l’école. Rire avec les autres, jouer au ballon avec eux, et même me disputer avec eux m’<u>aurait rempli</u> de bonheur. Mais, persuadés que ma fragilité physique me <u>mettrait</u> en danger, tous les adultes me <u>tenaient</u> à l’écart de mes semblables. Que les autres <u>viennent</u> à moi et m’<u>invitent</u> à partager leurs jeux <u>était</u> mon rêve secret. Mais ils <u>semblaient</u> respecter scrupuleusement les protections qu’on <u>avait érigées</u> autour de moi. Aussi <u>restais</u>-je seul, désespérément seul, pendant que <u>s’étiraient</u> les longues minutes de la récréation, et jusqu’à ce que <u>résonne</u> le signal qui nous <u>autoriserait</u> à retourner en classe, où compter, lire, apprendre <u>viendraient</u> combler le vide de mon existence.</em></p>
           <ul class="bullets">
             <li><strong>étais</strong> : je (j’), pronom personnel. ✓</li>
@@ -382,14 +380,14 @@
             <li><strong>tenaient</strong> : tous les adultes, groupe nominal. ✓</li>
             <li><strong>viennent</strong>, <strong>invitent</strong> : les autres, pronom indéfini. ✓</li>
             <li><strong>était</strong> : « Que les autres viennent à moi et m’invitent à partager leurs jeux », proposition subordonnée. ✓</li>
-            <li>La suite du tableau n’est pas remplie dans le cahier. Corrigé : <strong>semblaient</strong> : ils, pronom personnel ; <strong>avait érigées</strong> : on, pronom indéfini ; <strong>restais</strong> : je, pronom personnel (sujet inversé) ; <strong>s’étiraient</strong> : les longues minutes de la récréation, GN (sujet inversé) ; <strong>résonne</strong> : le signal qui nous autoriserait à retourner en classe, GN (sujet inversé) ; <strong>autoriserait</strong> : qui, pronom relatif ; <strong>viendraient</strong> : compter, lire, apprendre, infinitifs.</li>
+            <li>Suite du tableau à compléter : délimite chaque proposition, repère son verbe et cherche son sujet, parfois placé après lui. Distingue la fonction (sujet) de la nature du groupe trouvé.</li>
           </ul>
           <p><strong>Leçon</strong> : la question « qu’est-ce qui + verbe ? » ou « qui est-ce qui + verbe ? » permet de trouver le sujet du verbe, qui peut être : un <strong>groupe nominal</strong>, un <strong>infinitif</strong>, un <strong>pronom</strong> (relatif, personnel, indéfini…) ou une <strong>proposition subordonnée</strong>. C’est la classe grammaticale (ou nature) du sujet.</p>
         </article>
 
         <article class="card">
           <span class="tag">Activité 7 · vocabulaire</span>
-          <h2>Les racines latines et grecques des mots français</h2>
+          <h2 id="racines-latines-et-grecques">Les racines latines et grecques des mots français</h2>
           <p><strong>AUTO – BIO – GRAPHIE</strong> : soi-même – la vie – écriture. L’autobiographie, c’est l’écriture de sa propre vie.</p>
           <p><strong>A. Les intrus</strong> :</p>
           <ul class="bullets">
@@ -431,7 +429,7 @@
 
         <article class="card">
           <span class="tag">Activité 8 · lecture et grammaire</span>
-          <h2>La modalisation : Georges Perec, <em>W ou le souvenir d’enfance</em></h2>
+          <h2 id="modalisation-perec">La modalisation : Georges Perec, <em>W ou le souvenir d’enfance</em></h2>
           <details class="source-cahier">
             <summary>Voir le document original : le passage de Perec</summary>
             <figure class="figure">
@@ -443,11 +441,11 @@
           <p><strong>Leçon : les modalisateurs.</strong> Dans un récit en point de vue interne ou omniscient, le narrateur manifeste sa présence. On appelle modalisateurs les mots ou expressions qui marquent la <strong>subjectivité</strong> du narrateur et introduisent des jugements ou des doutes sur la réalité de ce qu’il raconte. Ils sont fréquents dans le récit autobiographique, où la mémoire de l’auteur est parfois défaillante, ce que, par <strong>honnêteté</strong>, il tient à signaler au lecteur pour respecter le <strong>pacte autobiographique</strong>.</p>
           <p><strong>Exercice 1 : classer les modalisateurs</strong></p>
           <div class="defs">
-            <article class="def"><h3>Tournures impersonnelles</h3><p>il semble que, il est possible que, il se peut que, il est certain que, semble-t-il</p></article>
-            <article class="def"><h3>Adverbes ou locutions adverbiales</h3><p>probablement, peut-être, apparemment, sans aucun doute, certainement, à mon avis</p></article>
-            <article class="def"><h3>Tournures à la 1re personne</h3><p>je crois que, je doute que, je suppose que, je suis sûr que</p></article>
+            <article class="def"><h3>Tournures impersonnelles</h3><p>il semble que, il est possible que, il se peut que, il est certain que</p></article>
+            <article class="def"><h3>Adverbes ou locutions adverbiales</h3><p>probablement, peut-être, apparemment, sans aucun doute</p></article>
+            <article class="def"><h3>Tournures à la 1re personne</h3><p>je crois que, je doute que, je suppose que</p></article>
           </div>
-          <p class="note">Ton tableau est juste mais incomplet : « certainement », « à mon avis », « je suis sûr que » et « semble-t-il » n’y figurent pas.</p>
+          <p class="note">À classer : « certainement », « à mon avis », « je suis sûr que » et « semble-t-il ». Repère la construction de chaque expression avant d’en préciser le sens.</p>
           <p><strong>Exercice 2 : souvenirs précis et imprécis</strong> (le premier concert) :</p>
           <ul class="bullets">
             <li><strong>Imprécision</strong> : je pense, vers la fin de l’année, en 2000 ou 2001, je ne saurais dire aujourd’hui si…, qui était-ce ?, impossible de me rappeler son visage ni son nom.</li>
@@ -457,7 +455,7 @@
 
         <article class="card">
           <span class="tag">Grammaire</span>
-          <h2>Le pronom « il »</h2>
+          <h2 id="pronom-il">Le pronom « il »</h2>
           <ul class="bullets">
             <li>« Il » peut être un <strong>pronom personnel</strong> de troisième personne : il désigne une personne ou un objet masculin singulier. « Où est-il ? – Qui cela, ton fils ? – Mais non, voyons, mon sac ! »</li>
             <li>« Il » peut aussi être un <strong>pronom impersonnel</strong> : il ne désigne rien ni personne, il commande seulement l’accord du verbe. « Il faut que je parte. » Il peut alors y avoir un <strong>sujet réel</strong> dans la phrase, « il » étant le <strong>sujet apparent</strong> : « Il passe beaucoup de trains par ici » = beaucoup de trains passent par ici.</li>
@@ -482,7 +480,7 @@
 
         <article class="card">
           <span class="tag">Activité 9 · lecture</span>
-          <h2>Le pacte autobiographique : Rousseau, <em>Les Confessions</em> (1782)</h2>
+          <h2 id="pacte-autobiographique-rousseau">Le pacte autobiographique : Rousseau, <em>Les Confessions</em> (1782)</h2>
           <p>Préambule de Rousseau : « Je forme une entreprise qui n’eut jamais d’exemple et dont l’exécution n’aura point d’imitateur. Je veux montrer à mes semblables un homme dans toute la vérité de la nature ; et cet homme sera moi. […] Si je ne vaux pas mieux, au moins je suis autre. »</p>
           <p>Tu surlignes les passages où Rousseau s’engage à dire la vérité : « J’ai dit le bien et le mal avec la même franchise. Je n’ai rien tu de mauvais », « j’ai pu supposer vrai ce que je savais avoir pu l’être, jamais ce que je savais être faux ».</p>
           <p><strong>À retenir</strong> : le pacte autobiographique, c’est l’engagement de l’auteur envers le lecteur : dire la vérité sur lui-même, le bien comme le mal, et reconnaître les défauts de sa mémoire.</p>
@@ -490,7 +488,7 @@
 
         <article class="card">
           <span class="tag">Orthographe</span>
-          <h2>Comment accorder les adjectifs de couleur ?</h2>
+          <h2 id="accord-adjectifs-de-couleur">Comment accorder les adjectifs de couleur ?</h2>
           <details class="source-cahier">
             <summary>Voir le document original : les adjectifs de couleur</summary>
             <figure class="figure">
@@ -504,13 +502,13 @@
             <li><strong>Deux adjectifs</strong> (pour nuancer la couleur) : aucun ne s’accorde. <em>Des manteaux vert foncé, des pulls jaune pâle, des jupes bleu vif.</em></li>
           </ul>
           <p><strong>II. Noms de choses utilisés comme adjectifs</strong> : ils sont <strong>invariables</strong>. <em>Des chemisiers cerise, des chaussures marron, des chaussettes orange.</em></p>
-          <p><strong>Attention</strong> : cinq mots sont devenus de vrais adjectifs et s’accordent : <strong>rose, écarlate, mauve, pourpre, fauve</strong>. <em>Des robes roses, leurs joues écarlates, des pantalons mauves, des foulards pourpres, mes chaussons fauves.</em></p>
+          <p><strong>Attention</strong> : voici cinq adjectifs à retenir qui s’accordent : <strong>rose, écarlate, mauve, pourpre, fauve</strong>. <em>Des robes roses, leurs joues écarlates, des pantalons mauves, des foulards pourpres, mes chaussons fauves.</em></p>
           <p><strong>La dictée à trous</strong> applique ces règles dans un portrait : un visage ovale, des traits fins, des cheveux <em>brun foncé</em> et bouclés, des reflets <em>auburn</em>, une casquette <em>bleu foncé</em>, de petits boutons <em>roses</em>, des yeux <em>noisette</em>, des yeux <em>bleu clair</em>, des sourcils foncés, l’intérieur des narines <em>rose saumon</em>, une crème <em>rouge cerise</em>, des dents ni jaunes ni <em>jaune citron</em>, mais <em>blanc cassé</em>, de petits poils blonds.</p>
         </article>
 
         <article class="card">
           <span class="tag">Activité 11 · lexique</span>
-          <h2>La mémoire en question</h2>
+          <h2 id="vocabulaire-memoire">La mémoire en question</h2>
           <p><strong>Compléter avec</strong> : mémoire, mémorable, réminiscence, mémoriser, mnémotechnique, commémoration, amnésie, mémorial, remémorer.</p>
           <ol class="bullets">
             <li>Le discours du maire pour la <strong>commémoration</strong> de l’abolition de l’esclavage était convaincant.</li>
@@ -532,7 +530,7 @@
 
         <article class="card">
           <span class="tag">Lecture · les motivations de l’écriture autobiographique</span>
-          <h2>George Sand, <em>Histoire de ma vie</em> (1855) : pourquoi écrire sur soi ?</h2>
+          <h2 id="george-sand-ecrire-sur-soi">George Sand, <em>Histoire de ma vie</em> (1855) : pourquoi écrire sur soi ?</h2>
           <p>Passages surlignés : il n’y a pas d’orgueil ni d’impertinence à écrire l’histoire de sa vie, à choisir les souvenirs « qui nous paraissent valoir la peine d’être conservés » ; « j’ai pris la plume pour épancher quelque vive souffrance qui me débordait » ; beaucoup d’êtres humains « végètent sans se connaître » ; raconter sa vie peut être « un conseil pour les autres esprits engagés dans le labyrinthe de la vie » : « J’ai souffert les mêmes maux, j’ai traversé les mêmes écueils, et j’en suis sorti ; donc tu peux guérir et vaincre. »</p>
           <div class="defs">
             <article class="def"><h3>Pour soi-même</h3><p><strong>Exutoire</strong> : se libérer de ses souffrances en les extériorisant par l’écriture.</p></article>
@@ -543,8 +541,8 @@
 
         <article class="card">
           <span class="tag">Grammaire</span>
-          <h2>Les pronoms dans un texte autobiographique</h2>
-          <p><strong>Rappel</strong> : les pronoms remplacent un groupe nominal, par exemple pour éviter une répétition.</p>
+          <h2 id="pronoms-recit-autobiographique">Les pronoms dans un texte autobiographique</h2>
+          <p><strong>Rappel</strong> : un pronom peut reprendre un groupe nominal pour éviter une répétition. Il peut aussi désigner directement une personne, comme <em>je</em> ou <em>tu</em>.</p>
           <ul class="bullets">
             <li><strong>Personnels</strong> (je, tu…) : ils correspondent aux personnes de la conjugaison. <em>Je</em> désigne le locuteur, <em>tu</em> l’interlocuteur, <em>il</em> ce dont on parle.</li>
             <li><strong>Démonstratifs</strong> (ceci, celui-là) : désigner quelque chose ou quelqu’un.</li>
@@ -564,12 +562,12 @@
             <article class="def"><h3>il</h3><p>pronom impersonnel · ne représente rien</p></article>
             <article class="def"><h3>ça (dernier)</h3><p>pronom démonstratif · « tu veux évoquer tes souvenirs »</p></article>
           </div>
-          <p class="note">Les exercices 3 a et 3 b (remplacer par un pronom personnel, puis par un pronom possessif) ne sont pas remplis dans le cahier. Exemples de réponses : « Ne nous y fions pas », « Je la lui ai prêtée », « Nous en sommes satisfaits », « Je le comprends parfaitement », « Donne-le-leur » ; « As-tu pensé à prendre les tiens ? », « La sienne est difficile à croire », « … ne connaissent pas les nôtres », « Je trouve les leurs bien mauvaises », « Les miens m’ont coûté très cher ».</p>
+          <p class="note">Exercices 3 a et 3 b à faire : pour le pronom personnel, repère la fonction du groupe à remplacer. Pour le possessif, identifie le possesseur, puis le genre et le nombre de ce qui est possédé.</p>
         </article>
 
         <article class="card">
           <span class="tag">Activité 14 · grammaire</span>
-          <h2>L’énonciation dans le récit autobiographique</h2>
+          <h2 id="enonciation-recit-autobiographique">L’énonciation dans le récit autobiographique</h2>
           <p><strong>Question d’accroche</strong> : quelles informations nous manque-t-il pour comprendre la phrase « J’arrive demain. Soyez là pour m’ouvrir ! » ? On ne sait ni qui parle, ni à qui, ni où, ni quand : « demain » n’a de sens que si l’on connaît le jour où le message a été écrit.</p>
           <div class="defs">
             <article class="def"><h3>énoncé</h3><p>ce que dit une personne à l’écrit ou à l’oral, un message</p></article>
@@ -589,25 +587,25 @@
           </ul>
           <p><strong>Quand on raconte une histoire passée</strong>, on peut :</p>
           <div class="defs">
-            <article class="def"><h3>couper sa narration du moment de l’énonciation</h3><p>une date précise et le passé simple : « Le 3 mars 1950, je vins au monde dans une petite ville du Nord, sous un ciel gris de fin d’hiver. »</p></article>
-            <article class="def"><h3>ancrer sa narration au moment de l’énonciation</h3><p>un repère relatif au présent et le passé composé : « Il y a bien longtemps, je suis venu au monde dans une petite ville du Nord, sous un ciel gris de fin d’hiver. »</p></article>
+            <article class="def"><h3>couper sa narration du moment de l’énonciation</h3><p>date précise et passé simple : « Le 3 mai 2010, je montai sur scène pour la première fois. »</p></article>
+            <article class="def"><h3>ancrer sa narration au moment de l’énonciation</h3><p>repère relatif au présent et passé composé : « Hier, je suis monté sur scène pour la première fois. »</p></article>
           </div>
-          <p class="note">La fiche prend pour exemple un vrai récit de naissance, le tien. Comme pour l’activité 4, ces détails personnels ne sont pas reproduits ici : l’exemple ci-dessus est inventé. L’important est la méthode : même phrase, mais le repère de temps et le temps du verbe changent.</p>
+          <p class="note">Dans ces exemples inventés, <em>je</em> désigne toujours le narrateur. Pour situer l’action, demande-toi si tu dois connaître la date à laquelle il parle : oui pour <em>hier</em>, non pour <em>le 3 mai 2010</em>.</p>
           <p><strong>Exercice a</strong> : pour chacun des énoncés, imaginer deux situations d’énonciation différentes dans lesquelles la signification du message serait radicalement différente.</p>
           <ol class="bullets">
-            <li>« Rendez-vous demain au lieu habituel. » (Deux amis qui se retrouvent chaque samedi au stade ; ou deux espions qui se passent des documents.)</li>
-            <li>« Je vais te tuer… » (Une sœur qui rit après une blague de son frère ; ou une menace réelle dans une dispute.)</li>
-            <li>« Tu ne peux pas aller habillé ainsi. » ✓ (Un parent avant un mariage ; ou un ami avant une soirée déguisée où l’on est trop élégant.)</li>
-            <li>« Quelle intelligence incroyable ! » ✓ (Un professeur sincèrement admiratif ; ou une remarque ironique après une bêtise.)</li>
+            <li>« Rendez-vous demain au lieu habituel. »</li>
+            <li>« Je vais te tuer… »</li>
+            <li>« Tu ne peux pas aller habillé ainsi. » ✓</li>
+            <li>« Quelle intelligence incroyable ! » ✓</li>
           </ol>
-          <p class="note">Tu as coché les énoncés 3 et 4. Les situations entre parenthèses sont des exemples de réponses possibles, pour voir comment le même message change de sens selon qui parle, à qui et dans quel but.</p>
+          <p class="note">Les énoncés 3 et 4 sont cochés dans le cahier. Pour chaque situation, précise qui parle, à qui et avec quelle intention. Quel indice permet de comprendre le ton ?</p>
         </article>
       </section>
 
       <section>
         <article class="card">
           <span class="tag">Projet n° 2 · Activité 1 · culture générale</span>
-          <h2>Œdipe, le déchiffreur d’énigmes : le récit</h2>
+          <h2 id="mythe-oedipe">Œdipe, le déchiffreur d’énigmes : le récit</h2>
           <p><strong>Projet n° 2 : Théâtre et Antiquité.</strong> Problématique : « En quoi les mythes antiques représentés au théâtre sont-ils intemporels et universels ? » Première activité : le documentaire <em>Les Grands Mythes</em> d’ARTE, épisode 19, « Œdipe, le déchiffreur d’énigmes », avec un QCM de 15 questions corrigé (réponses surlignées).</p>
           <details class="source-cahier">
             <summary>Voir le document original : la carte de la Grèce antique</summary>
@@ -645,7 +643,7 @@
 
         <article class="card">
           <span class="tag">Projet n° 2 · Activité 2 · histoire des arts</span>
-          <h2>HDA : Ingres, <em>Œdipe explique l’énigme du Sphinx</em> (1808)</h2>
+          <h2 id="ingres-oedipe-et-le-sphinx">HDA : Ingres, <em>Œdipe explique l’énigme du Sphinx</em> (1808)</h2>
           <details class="source-cahier">
             <summary>Voir le document original : le tableau d’Ingres</summary>
             <figure class="figure">
@@ -665,7 +663,7 @@
 
         <article class="card" data-recent>
           <span class="tag">Projet n° 2 · Activité 3 · grammaire</span>
-          <h2>La proposition subordonnée relative : révision et approfondissement</h2>
+          <h2 id="subordonnee-relative">La proposition subordonnée relative : révision et approfondissement</h2>
           <details class="source-cahier">
             <summary>Voir le document original : la proposition relative</summary>
             <figure class="figure">
@@ -674,8 +672,8 @@
             </figure>
           </details>
           <p class="note">Cette activité révise la leçon « Les pronoms relatifs » du projet n° 1, plus haut dans le cours (liste des pronoms simples et composés, rôle de l’antécédent). Seul ce qui est nouveau est repris ici.</p>
-          <p><strong>Rappel de la fiche</strong> : la proposition subordonnée relative complète généralement un nom, qu’on appelle son <strong>antécédent</strong>, car ce nom est placé juste avant (préfixe latin <em>ante</em>). Elle est introduite par un pronom relatif qui remplace cet antécédent.</p>
-          <p><strong>La méthode</strong> : rejoindre des propositions indépendantes en une seule phrase. La première sera la <strong>proposition principale</strong> ; la ou les autres deviendront des <strong>propositions subordonnées relatives</strong>, dont le mot souligné sera l’antécédent.</p>
+          <p><strong>Rappel</strong> : l’<strong>antécédent</strong> est ce que reprend le pronom relatif. Ce n’est pas forcément le nom le plus proche : dans <em>les portes du palais qui grincent</em>, le pluriel de <em>grincent</em> montre que <em>qui</em> reprend <em>les portes</em>.</p>
+          <p><strong>La méthode</strong> : garde la première proposition comme <strong>proposition principale</strong>. Dans la seconde, repère le groupe qui reprend l’antécédent et cherche sa fonction. Choisis le pronom relatif correspondant pour introduire la <strong>proposition subordonnée relative</strong>.</p>
           <p><strong>Exemple de la fiche</strong> : « Dans son sanctuaire de Delphes, <u>le dieu Apollon</u> donne des réponses aux hommes qui viennent le consulter. Une prêtresse, la Pythie, entre en communication <em>avec lui</em>. » → « Dans son sanctuaire de Delphes, le dieu Apollon, [<strong>avec lequel</strong> une prêtresse, la Pythie, entre en communication], donne des réponses aux hommes qui viennent le consulter. »</p>
           <p><strong>Les treize phrases, avec tes réponses</strong> (orthographe et ponctuation corrigées). L’antécédent est souligné, le pronom relatif est en gras ; entre parenthèses, les mots de la fiche que le pronom remplace.</p>
           <ol class="bullets" type="a">
@@ -709,7 +707,7 @@
 
         <article class="card" data-recent>
           <span class="tag">Projet n° 2 · Activité 4 · lecture</span>
-          <h2>Sophocle, <em>Œdipe roi</em> : Œdipe face au devin Tirésias</h2>
+          <h2 id="oedipe-et-tiresias">Sophocle, <em>Œdipe roi</em> : Œdipe face au devin Tirésias</h2>
           <details class="source-cahier">
             <summary>Voir le document original : le dialogue entre Œdipe et Tirésias</summary>
             <figure class="figure">
@@ -739,7 +737,7 @@
 
         <article class="card" data-recent>
           <span class="tag">Projet n° 2 · Activité 5 · lexique</span>
-          <h2>Enrichir le lexique : le vocabulaire de la colère</h2>
+          <h2 id="vocabulaire-colere">Enrichir le lexique : le vocabulaire de la colère</h2>
           <p><strong>a) Les noms et adjectifs du champ lexical de la colère</strong> (fiche complétée) :</p>
           <div class="defs">
             <article class="def"><h3>le courroux · être courroucé</h3><p>terme littéraire</p></article>
@@ -759,7 +757,7 @@
 
         <article class="card" data-recent>
           <span class="tag">Projet n° 2 · Activité 6 · grammaire</span>
-          <h2>Mettre les faits en relation par la syntaxe</h2>
+          <h2 id="relations-temporelles-et-logiques">Mettre les faits en relation par la syntaxe</h2>
           <details class="source-cahier">
             <summary>Voir le document original : les liens logiques et temporels</summary>
             <figure class="figure">
@@ -776,14 +774,14 @@
           </ul>
           <p><strong>Un lien logique</strong> :</p>
           <div class="defs">
-            <article class="def"><h3>conséquence</h3><p>Le fait principal est la cause d’un autre. « <u>Œdipe est coupable</u>, <strong>de sorte qu’</strong>il subit lui-même la punition promise. »</p></article>
-            <article class="def"><h3>cause</h3><p>Le fait principal est la conséquence d’un autre. « <u>Œdipe subit la punition promise</u>, <strong>parce qu’</strong>il est coupable. »</p></article>
+            <article class="def"><h3>conséquence</h3><p>La subordonnée indique le résultat du fait principal. « <u>Œdipe est coupable</u>, <strong>de sorte qu’</strong>il subit lui-même la punition promise. »</p></article>
+            <article class="def"><h3>cause</h3><p>La subordonnée répond à « pourquoi ? ». « <u>Œdipe subit la punition promise</u> <strong>parce qu’</strong>il est coupable. »</p></article>
             <article class="def"><h3>opposition</h3><p>Le fait principal s’oppose à l’autre. « <u>Œdipe est coupable</u>, <strong>alors que</strong> celui qu’il suspecte de complot, Créon, est innocent. »</p></article>
-            <article class="def"><h3>concession</h3><p>Le fait principal devrait, normalement, empêcher l’autre, mais paradoxalement, non : les deux faits coexistent. « <u>Œdipe ne comprend pas la vérité</u>, <strong>bien que</strong> le devin Tirésias la lui ait expliquée clairement. »</p></article>
+            <article class="def"><h3>concession</h3><p>Le fait principal se produit malgré ce qui est dit dans la subordonnée. « <u>Œdipe ne comprend pas la vérité</u>, <strong>bien que</strong> le devin Tirésias la lui ait expliquée clairement. »</p></article>
           </div>
-          <p class="note">Retouche : pour la concession, la formule de la fiche se comprend mieux dans l’autre sens. Dans l’exemple, c’est le fait de la subordonnée (Tirésias a expliqué clairement) qui aurait dû empêcher le fait principal (Œdipe ne comprend pas), et pourtant celui-ci se produit. Autre détail : la fiche écrit « Sphynx » et « sphynge » ; l’orthographe française est <em>Sphinx</em>, et <em>Sphinge</em> pour la forme féminine du nom.</p>
-          <p><strong>Rappel de la fiche</strong> : quand il y a deux propositions dans une phrase, elles sont <strong>indépendantes</strong> si elles sont <strong>juxtaposées</strong> (comme les phrases de départ de l’exercice, séparées par une simple ponctuation) ou <strong>coordonnées</strong>. En revanche, si elles sont reliées par un <strong>mot subordonnant</strong>, l’une est <strong>proposition principale</strong> et l’autre <strong>proposition subordonnée</strong>.</p>
-          <p><strong>Exercice 1</strong> : connecter les propositions par un lien de cause, de conséquence ou de concession, a) d’abord avec une conjonction de coordination (<em>mais, ou, et, donc, or, ni, car</em>), b) puis avec la conjonction de subordination suggérée entre parenthèses, c) en précisant le lien logique ainsi explicité. <strong>Exercice 2</strong> : dans les phrases du 1 b), souligner la proposition principale, mettre entre crochets la proposition subordonnée et entourer le mot subordonnant.</p>
+          <p class="note">L’opposition souligne un contraste. Pour reconnaître la concession, cherche l’attente déçue : après une explication claire, on s’attend à ce qu’Œdipe comprenne. Pourtant, il ne comprend pas.</p>
+          <p><strong>Construction de la phrase</strong> : « Le rideau se lève ; la salle se tait. » Les deux indépendantes sont <strong>juxtaposées</strong> (ponctuation seule). Avec <em>et</em> à la place du point-virgule, elles sont <strong>coordonnées</strong>. Dans « Quand le rideau se lève, la salle se tait », le mot subordonnant <em>quand</em> introduit une <strong>proposition subordonnée</strong> qui dépend de la <strong>principale</strong> « la salle se tait ».</p>
+          <p><strong>Exercice 1</strong> : relier les propositions par un lien de cause, de conséquence, d’opposition ou de concession, a) d’abord avec un mot de liaison de la liste du cahier, b) puis avec la conjonction de subordination suggérée entre parenthèses, c) en précisant le lien logique. <strong>Exercice 2</strong> : dans les phrases du 1 b), souligner la proposition principale, mettre entre crochets la proposition subordonnée et entourer le mot subordonnant.</p>
           <p><strong>Tes réponses</strong> (1 b, 1 c et exercice 2) : la subordonnée est entre crochets, le mot subordonnant en gras.</p>
           <ol class="bullets" type="a">
             <li>Œdipe a tué Laïos dans un accès de colère, [<strong>alors que</strong> ce dernier l’avait simplement bousculé]. → proposition subordonnée conjonctive de <strong>concession</strong>.</li>
@@ -794,12 +792,12 @@
             <li>[<strong>Comme</strong> Œdipe ne veut plus voir ses enfants], il se crève les yeux. → proposition subordonnée de <strong>cause</strong>.</li>
           </ol>
           <p class="note">Les six analyses sont justes. À remarquer : « alors que » exprime la concession en a) (avoir été simplement bousculé aurait dû retenir Œdipe de tuer) et l’opposition en d). C’est le sens de la phrase qui décide.</p>
-          <p class="note">Retouche : le titre « La conjonction de coordination », écrit au-dessus de ces phrases dans le cahier, ne correspond pas à ce qui suit. <em>Alors que, parce que, de sorte que, bien que</em> et <em>comme</em> sont des conjonctions de <strong>subordination</strong>. La partie a) de l’exercice 1, avec les conjonctions de coordination, n’apparaît pas dans le cahier : elle reste à faire, à partir de la liste <em>mais, ou, et, donc, or, ni, car</em>.</p>
+          <p class="note">Malgré le titre du cahier, <em>alors que, parce que, de sorte que, bien que</em> et <em>comme</em> introduisent ici des <strong>subordonnées</strong>. La partie a) de l’exercice 1 reste à faire avec la liste traditionnelle du cahier : <em>mais, ou, et, donc, or, ni, car</em>.</p>
         </article>
 
         <article class="card" data-recent>
           <span class="tag">Projet n° 2 · Grammaire · exercice</span>
-          <h2>L’accord du pronom relatif composé</h2>
+          <h2 id="accord-relatif-compose">L’accord du pronom relatif composé</h2>
           <details class="source-cahier">
             <summary>Voir le document original : l’accord des relatifs composés</summary>
             <figure class="figure">
@@ -840,7 +838,7 @@
       <section>
         <article class="card" data-recent>
           <span class="tag">Projet n° 2 · Activité 7 · lecture</span>
-          <h2><em>Œdipe roi</em> : l’interrogatoire du vieux serviteur</h2>
+          <h2 id="oedipe-interrogatoire-du-berger"><em>Œdipe roi</em> : l’interrogatoire du vieux serviteur</h2>
           <p><strong>Deux témoins à distinguer.</strong> Un messager de Corinthe annonce la mort de Polybe et apprend à Œdipe que le couple royal de Corinthe l’a adopté. Il avait reçu le nourrisson d’un berger de Thèbes. C’est ce vieux serviteur que le roi fait venir.</p>
           <p>Le berger tente de se dérober. Il redoute la réaction du roi et les conséquences de la révélation pour Thèbes. Œdipe, lui, veut obtenir une réponse à tout prix : il passe des questions aux menaces. Plus le roi exerce son pouvoir, plus il approche de sa chute.</p>
           <p><strong>Écoute le rythme.</strong> Dans la <strong>stichomythie</strong>, les interlocuteurs se répondent par de très brèves répliques, souvent un vers chacun. L’alternance serrée des questions et des réponses fait sentir au spectateur que le témoin a de moins en moins de temps pour esquiver.</p>
@@ -850,7 +848,7 @@
 
         <article class="card" data-recent>
           <span class="tag">Projet n° 2 · lecture · Sophocle</span>
-          <h2>L’exodos : Œdipe aveugle devant le chœur</h2>
+          <h2 id="exodos-oedipe-roi">L’exodos : Œdipe aveugle devant le chœur</h2>
           <p>L’<strong>exodos</strong> est la partie finale de la tragédie grecque. Dans l’extrait adapté (vers 1297 à 1390), un serviteur vient d’annoncer ce qui s’est passé dans le palais : Jocaste est morte, Œdipe s’est aveuglé. Quand les portes s’ouvrent, le public voit les conséquences des événements racontés.</p>
           <ul class="bullets">
             <li><strong>Du roi au suppliant.</strong> Celui qui commandait demande désormais qu’on l’emmène loin de Thèbes. Les plaintes, les exclamations et l’image des ténèbres rendent sa souffrance sensible : c’est le registre <strong>pathétique</strong>.</li>
@@ -861,7 +859,7 @@
 
         <article class="card" data-recent>
           <span class="tag">Projet n° 2 · langue</span>
-          <h2>Les modes verbaux : forme, temps et valeur</h2>
+          <h2 id="modes-verbaux-et-hypotheses">Les modes verbaux : forme, temps et valeur</h2>
           <p>Pour analyser <em>il a parlé</em>, garde ensemble auxiliaire et participe. Le <strong>mode</strong> est l’indicatif, le <strong>temps</strong> le passé composé. La <strong>valeur</strong> dépend de la situation : ici, le locuteur présente la parole comme un fait accompli.</p>
           <p><strong>Modes personnels</strong> : ils varient selon la personne. Voici le classement de la fiche, avec des exemples d’entraînement.</p>
           <div class="defs">
@@ -871,9 +869,10 @@
             <article class="def"><h3>Conditionnel</h3><p><em>J’aurais voulu le croire.</em> Passé : le souhait ne s’est pas réalisé, d’où le regret.</p></article>
           </div>
           <p><strong>Modes impersonnels</strong> : pas de conjugaison selon la personne. Compare l’<strong>infinitif</strong> (<em>partir</em>), le <strong>participe présent</strong> (<em>voyant la foule, il recule</em>), le <strong>participe passé</strong> (<em>abandonné</em>) et le <strong>gérondif</strong> (<em>en voyant la foule</em>).</p>
-          <p><strong>Le système hypothétique</strong> : distingue la condition, dans la subordonnée introduite par <em>si</em>, et la conséquence, dans la principale.</p>
+          <p><strong>Le système hypothétique</strong> : distingue la condition, dans la subordonnée introduite par <em>si</em>, et la conséquence, dans la principale. Dans ces constructions, le conditionnel se place dans la principale, pas après le <em>si</em> de condition.</p>
           <ul class="bullets">
-            <li>Hypothèse envisagée dans le présent ou l’avenir : <em>Si je <strong>connaissais</strong> le chemin, je te <strong>guiderais</strong>.</em> Imparfait de l’indicatif → conditionnel présent.</li>
+            <li>Condition présentée comme réalisable : <em>Si je <strong>trouve</strong> le chemin, je te <strong>guiderai</strong>.</em> Présent de l’indicatif → futur simple.</li>
+            <li>Situation imaginée dans le présent : <em>Si je <strong>connaissais</strong> le chemin, je te <strong>guiderais</strong>.</em> Imparfait de l’indicatif → conditionnel présent.</li>
             <li>Hypothèse non réalisée dans le passé : <em>Si j’<strong>avais connu</strong> le chemin, je t’<strong>aurais guidé</strong>.</em> Plus-que-parfait de l’indicatif → conditionnel passé.</li>
           </ul>
           <p class="note">Attention à l’inversion dans les annotations : dans la phrase d’Œdipe, <em>si j’étais mort</em> contient l’auxiliaire à l’imparfait (plus-que-parfait de l’indicatif) ; <em>je n’aurais pas causé</em> contient l’auxiliaire au conditionnel présent (conditionnel passé).</p>
@@ -881,7 +880,7 @@
 
         <article class="card" data-recent>
           <span class="tag">Projet n° 2 · lecture</span>
-          <h2>Jean Anouilh, <em>Antigone</em> (1944) : dire oui ou dire non</h2>
+          <h2 id="antigone-anouilh">Jean Anouilh, <em>Antigone</em> (1944) : dire oui ou dire non</h2>
           <p>Anouilh reprend la tragédie de Sophocle, jouée à Athènes au Ve siècle av. J.-C. Antigone, fille d’Œdipe, veut donner une sépulture à son frère Polynice, mort au combat. Créon, son oncle et le père de son fiancé, l’a interdit.</p>
           <p><strong>Deux conceptions de la liberté.</strong> Créon a dit « oui » à la charge de roi : il présente le maintien de l’ordre à Thèbes comme un travail que quelqu’un doit accomplir. Antigone revendique le droit de dire « non », même si ce refus peut lui coûter la vie.</p>
           <p><strong>Lire aussi les gestes.</strong> Repère qui donne des ordres, qui refuse d’écouter, qui finit par supplier. Les indications de jeu montrent également les changements de ton de Créon. Pour réfléchir au rapport de force, distingue les moyens de contraindre l’autre et la capacité de le convaincre.</p>
@@ -889,7 +888,7 @@
 
         <article class="card" data-recent>
           <span class="tag">Projet n° 2 · grammaire</span>
-          <h2>Les quatre fonctions de l’adjectif qualificatif</h2>
+          <h2 id="fonctions-adjectif">Les quatre fonctions de l’adjectif qualificatif</h2>
           <p><em>Courageuse</em> reste un adjectif qualificatif : c’est sa <strong>nature</strong>. Pour trouver sa <strong>fonction</strong>, cherche le mot qu’il qualifie et la façon dont il s’y rattache.</p>
           <div class="defs">
             <article class="def"><h3>Épithète du nom</h3><p><em>La princesse <strong>courageuse</strong> avance.</em> L’adjectif appartient au groupe nominal, lié directement au nom <em>princesse</em>.</p></article>
@@ -902,7 +901,7 @@
 
         <article class="card" data-recent>
           <span class="tag">Projet n° 2 · grammaire</span>
-          <h2>L’ordre et la défense : trois types de phrases</h2>
+          <h2 id="ordre-et-defense">L’ordre et la défense : trois types de phrases</h2>
           <p>On peut ordonner, conseiller, encourager, souhaiter ou interdire. La <strong>défense</strong> est une interdiction. Ne confonds pas ce qu’on veut obtenir, le type de phrase employé et le mode du verbe.</p>
           <p><strong>1. Type injonctif</strong> : quatre constructions possibles.</p>
           <ul class="bullets">
@@ -919,7 +918,7 @@
 
         <article class="card" data-recent>
           <span class="tag">Fiche méthode · brevet</span>
-          <h2>Sujet d’imagination du DNB : écrire pour la scène</h2>
+          <h2 id="dnb-ecrire-pour-la-scene">Sujet d’imagination du DNB : écrire pour la scène</h2>
           <p>Au brevet, tu choisis entre un sujet d’imagination et un sujet de réflexion. Si le sujet d’imagination impose un texte de théâtre, pars de l’extrait étudié et respecte le moment précis où l’on te demande d’intervenir.</p>
           <ol class="bullets">
             <li><strong>Au brouillon</strong>, note qui parle, à qui, où, quand et dans quel but. Dans un dialogue, plusieurs voix se répondent. Dans un monologue, un personnage parle seul, mais il peut s’adresser à un absent, aux dieux ou à lui-même.</li>
@@ -934,7 +933,7 @@
       <section>
         <article class="card" data-recent>
           <span class="tag">Entraînement · lecture et réécriture</span>
-          <h2>Faire entendre la tension sur scène</h2>
+          <h2 id="tension-et-reecriture-theatrale">Faire entendre la tension sur scène</h2>
           <p>Scène inventée : <em>LA GARDE. — Le sceau ?<br />LE MESSAGER. — Brisé.<br />LA GARDE. — Par qui ?<br />LE MESSAGER (il cache sa main). — Par moi.</em></p>
           <p>Quel procédé donne son rythme à l’échange ? Quel détail du jeu prépare le dernier aveu ? Justifie tes réponses.</p>
           <details class="a-faire">
@@ -986,7 +985,7 @@
       <section>
         <article class="card">
           <span class="tag">Extra · les genres de l’écriture de soi</span>
-          <h2>Autobiographie, mémoires, journal</h2>
+          <h2 id="autobiographie-memoires-journal">Autobiographie, mémoires, journal</h2>
           <ul class="bullets">
             <li><strong>Autobiographie</strong> : récit rétrospectif de sa propre vie, centré sur l’histoire de sa personnalité. Sa marque : <strong>auteur = narrateur = personnage</strong>, une seule et même personne.</li>
             <li><strong>Mémoires</strong> : l’auteur raconte sa vie en lien avec les grands événements de son temps (Chateaubriand a vécu la Révolution, l’Empire et la Restauration). Les <em>Mémoires d’outre-tombe</em> devaient être publiés après sa mort, d’où le titre.</li>
@@ -998,7 +997,7 @@
 
         <article class="card">
           <span class="tag">Extra · auteurs</span>
-          <h2>Ce qu’il faut savoir sur les auteurs de la séquence</h2>
+          <h2 id="auteurs-ecriture-de-soi">Ce qu’il faut savoir sur les auteurs de la séquence</h2>
           <ul class="bullets">
             <li><strong>Rousseau</strong> (1712-1778) : philosophe des Lumières. <em>Les Confessions</em> sont publiées après sa mort ; il y avoue ses fautes, comme le vol d’un ruban dont il accuse une servante.</li>
             <li><strong>Chateaubriand</strong> (1768-1848) : né à Saint-Malo, en Bretagne, face à la mer. C’est l’un des fondateurs du romantisme.</li>
@@ -1013,7 +1012,7 @@
 
         <article class="card">
           <span class="tag">Extra · histoire des arts</span>
-          <h2>Les vanités</h2>
+          <h2 id="vanites">Les vanités</h2>
           <ul class="bullets">
             <li>Le mot vient du livre de l’Ecclésiaste : « Vanité des vanités, tout est vanité » (en latin, <em>vanitas</em> = le vide, ce qui est vain).</li>
             <li>Le genre est très populaire aux Pays-Bas au XVIIe siècle, notamment à Leyde, la ville de David Bailly.</li>
@@ -1024,7 +1023,7 @@
 
         <article class="card">
           <span class="tag">Extra · étymologie</span>
-          <h2>D’autres racines utiles</h2>
+          <h2 id="autres-racines">D’autres racines utiles</h2>
           <div class="defs">
             <article class="def"><h3>bio- (grec)</h3><p>la vie : biologie, biographie</p></article>
             <article class="def"><h3>graph- (grec)</h3><p>écrire : orthographe, calligraphie</p></article>
@@ -1037,22 +1036,22 @@
 
         <article class="card">
           <span class="tag">Extra · orthographe</span>
-          <h2>Pièges des couleurs</h2>
+          <h2 id="pieges-des-couleurs">Pièges des couleurs</h2>
           <ul class="bullets">
             <li><strong>Châtain</strong> s’accorde au pluriel (<em>des cheveux châtains</em>) ; au féminin, l’usage hésite (<em>châtain</em> ou <em>châtaine</em>).</li>
             <li><strong>Marron, orange, noisette, auburn, kaki</strong> restent invariables.</li>
-            <li>Avec deux couleurs distinctes pour un même objet, on met un trait d’union et on n’accorde pas : <em>des drapeaux bleu-blanc-rouge</em>.</li>
+            <li>Pour indiquer que chaque drapeau porte les trois couleurs, on peut écrire <em>des drapeaux bleu-blanc-rouge</em>. Si les drapeaux sont unis, on accorde : <em>des drapeaux bleus, des blancs et des rouges</em>.</li>
           </ul>
         </article>
 
         <article class="card">
           <span class="tag">Extra · théâtre antique</span>
-          <h2>Sophocle, <em>Œdipe roi</em> et la tragédie grecque</h2>
+          <h2 id="sophocle-tragedie-grecque">Sophocle, <em>Œdipe roi</em> et la tragédie grecque</h2>
           <ul class="bullets">
             <li><strong>Sophocle</strong> (vers 495-406 av. J.-C.) est l’un des trois grands auteurs tragiques d’Athènes, avec Eschyle et Euripide. Sa tragédie <strong><em>Œdipe roi</em></strong> (vers 430 av. J.-C.) commence pendant la peste de Thèbes : toute la pièce est l’enquête d’Œdipe, qui découvre peu à peu qu’il est lui-même le coupable qu’il cherche.</li>
             <li>La <strong>tragédie grecque</strong> est jouée en plein air, lors des fêtes de Dionysos, par des acteurs masqués accompagnés d’un <strong>chœur</strong> qui chante et commente l’action. Les spectateurs connaissent déjà le mythe : l’intérêt est de voir comment le héros va à sa perte.</li>
             <li>Selon Aristote, la tragédie produit la <strong>catharsis</strong> : la purification des passions du spectateur, qui éprouve la terreur et la pitié devant le malheur du héros. Le héros tragique est souvent coupable d’<strong>hubris</strong>, la démesure, l’orgueil qui défie les dieux : Œdipe croit pouvoir déjouer l’oracle par son intelligence.</li>
-            <li><strong>La suite du cycle thébain</strong> : Œdipe aveugle s’exile, guidé par sa fille Antigone (<em>Œdipe à Colone</em>). Ses fils Étéocle et Polynice s’entretuent pour le trône de Thèbes. Créon, devenu roi, interdit d’enterrer Polynice ; <strong>Antigone</strong> désobéit et est condamnée à mort (<em>Antigone</em> de Sophocle, réécrite par Jean Anouilh en 1944). Jean Cocteau a repris le mythe d’Œdipe dans <em>La Machine infernale</em> (1934).</li>
+            <li><strong>La suite du cycle thébain</strong> : Œdipe aveugle s’exile, guidé par sa fille Antigone (<em>Œdipe à Colone</em>). Ses fils Étéocle et Polynice s’entretuent pour le trône de Thèbes. Créon, devenu roi, interdit d’enterrer Polynice ; <strong>Antigone</strong> désobéit et est condamnée à mort. La tragédie de Sophocle inspire à Jean Anouilh sa pièce <em>Antigone</em>, créée en 1944. Jean Cocteau a repris le mythe d’Œdipe dans <em>La Machine infernale</em> (1934).</li>
             <li>Le psychanalyste Sigmund Freud a nommé « complexe d’Œdipe » l’attachement de l’enfant au parent de l’autre sexe : une lecture moderne du mythe, qui montre à quel point il est resté universel.</li>
           </ul>
         </article>
@@ -1070,7 +1069,7 @@
 
         <article class="card" data-recent>
           <span class="tag">Extra · théâtre antique</span>
-          <h2>Le théâtre grec : le lieu et ses mots</h2>
+          <h2 id="theatre-grec">Le théâtre grec : le lieu et ses mots</h2>
           <ul class="bullets">
             <li>Un théâtre grec est bâti à flanc de colline et compte trois parties, dont les noms sont passés en français. Le <strong><em>theatron</em></strong>, « le lieu d’où l’on regarde », désigne les gradins : c’est l’origine du mot <em>théâtre</em>. L’<strong><em>orchestra</em></strong>, l’aire circulaire du chœur, vient d’un verbe qui signifie « danser » et a donné <em>orchestre</em>. La <strong><em>skéné</em></strong>, mot qui signifie « tente, baraque », a donné <em>scène</em>.</li>
             <li>Le <strong>théâtre d’Épidaure</strong>, dans le Péloponnèse, date du IVe siècle av. J.-C. Il fait partie du sanctuaire d’Asclépios, le dieu de la médecine. Son acoustique est si bonne qu’on entend distinctement, depuis les derniers gradins, ce qui se dit au centre de l’orchestra. On y joue encore des pièces antiques chaque été.</li>
@@ -1082,7 +1081,7 @@
 
         <article class="card" data-recent>
           <span class="tag">Extra · lecture</span>
-          <h2>Voir et savoir dans <em>Œdipe roi</em></h2>
+          <h2 id="ironie-tragique-oedipe">Voir et savoir dans <em>Œdipe roi</em></h2>
           <ul class="bullets">
             <li>L’<strong>ironie tragique</strong> : le spectateur, qui connaît le mythe, en sait plus que le personnage. Au début de la pièce, Œdipe maudit publiquement le meurtrier de Laïos et interdit à tous les Thébains de l’accueillir : sans le savoir, il se maudit lui-même.</li>
             <li>Toute la pièce joue sur le <strong>regard</strong>. Tirésias est aveugle, mais il voit la vérité ; Œdipe a de bons yeux, mais il ne la voit pas. Quand il la voit enfin, il se crève les yeux. En grec ancien, « je sais » (<em>oida</em>) signifie d’ailleurs, à l’origine, « j’ai vu ».</li>
@@ -1093,19 +1092,19 @@
 
         <article class="card" data-recent>
           <span class="tag">Extra · grammaire</span>
-          <h2>Relatives et liens logiques : aller plus loin</h2>
+          <h2 id="relatives-et-liens-logiques">Relatives et liens logiques : aller plus loin</h2>
           <ul class="bullets">
             <li><strong><em>Qui</em> ou <em>lequel</em> après une préposition ?</strong> Pour une personne, les deux sont possibles : <em>le berger par qui</em> ou <em>par lequel il avait été abandonné</em>. Pour une chose, on emploie <em>lequel</em> : <em>les chaussures avec lesquelles…</em>, <em>l’amour sans lequel…</em></li>
             <li><strong><em>Dont</em> ou <em>duquel</em> ?</strong> <em>Dont</em> remplace un complément introduit par <em>de</em> : <em>ses enfants, dont la vue le remplit de honte</em>. Mais après un groupe qui contient déjà une préposition (<em>au centre de, en l’honneur de, à côté de</em>), il faut <em>duquel, de laquelle, desquels, desquelles</em> : <em>l’espace au centre duquel le chœur évoluait</em>.</li>
-            <li><strong>Le mode du verbe</strong> : <em>bien que</em> et <em>quoique</em> sont suivis du <strong>subjonctif</strong> (<em>bien que Tirésias la lui ait expliquée</em>). <em>Parce que, puisque, comme, alors que</em> et <em>tandis que</em> ne le sont pas (<em>parce qu’il est coupable</em>).</li>
+            <li><strong>Le mode du verbe</strong> : après <em>bien que</em> et <em>quoique</em>, emploie le <strong>subjonctif</strong> (<em>bien qu’il soit roi</em>). Après <em>parce que, puisque, comme, alors que</em> et <em>tandis que</em>, on utilise généralement l’<strong>indicatif</strong> (<em>parce qu’il est coupable</em>).</li>
             <li><strong>D’autres outils pour le même lien</strong>. Cause : <em>puisque</em>, <em>car</em>, <em>à cause de</em>, <em>grâce à</em>. Conséquence : <em>si bien que</em>, <em>donc</em>, <em>c’est pourquoi</em>. Opposition : <em>tandis que</em>, <em>mais</em>, <em>en revanche</em>. Concession : <em>quoique</em>, <em>même si</em>, <em>pourtant</em>, <em>cependant</em>, <em>malgré</em>.</li>
-            <li><strong>Retenir les conjonctions de coordination</strong> : la phrase « Mais où est donc Ornicar ? » donne <em>mais, ou, et, donc, or, ni, car</em>. Attention : dans cette liste, c’est <em>ou</em> sans accent (le choix), et non <em>où</em> (le lieu).</li>
+            <li><strong>« Mais où est donc Ornicar ? »</strong> rappelle la liste traditionnelle <em>mais, ou, et, donc, or, ni, car</em>. La grammaire scolaire actuelle classe <em>donc</em> parmi les adverbes de liaison : il peut se déplacer (<em>Il part donc</em>). Les six autres sont des conjonctions de coordination.</li>
           </ul>
         </article>
 
         <article class="card" data-recent>
           <span class="tag">Extra · vocabulaire du théâtre</span>
-          <h2>Qui entend quoi ? De l’aparté à la double énonciation</h2>
+          <h2 id="aparte-et-double-enonciation">Qui entend quoi ? De l’aparté à la double énonciation</h2>
           <ul class="bullets">
             <li>Une <strong>tirade</strong> est une longue réplique dans un dialogue. Les autres personnages écoutent. Un <strong>aparté</strong>, au contraire, est une parole que certains personnages présents sont censés ne pas entendre. Le public, lui, l’entend.</li>
             <li>La <strong>double énonciation</strong> : quand un personnage parle à un autre, l’auteur s’adresse aussi au public. Une menace peut ainsi faire trembler un témoin tout en révélant aux spectateurs la peur de celui qui menace.</li>
@@ -1115,9 +1114,9 @@
 
         <article class="card" data-recent>
           <span class="tag">Extra · style et grammaire</span>
-          <h2>Faire entendre un choix dans une réplique</h2>
+          <h2 id="choix-dans-une-replique">Faire entendre un choix dans une réplique</h2>
           <p>Dans <em>Je peux céder par peur, je peux résister par amour</em>, la reprise de <em>je peux</em> en début de groupe est une <strong>anaphore</strong>. Les deux groupes suivent la même construction : c’est un <strong>parallélisme</strong>. L’opposition de <em>céder</em> et <em>résister</em> crée une <strong>antithèse</strong>.</p>
-          <p><strong>Et si le choix reste ouvert ?</strong> À côté des deux hypothèses du cours, on peut employer <em>si</em> + présent de l’indicatif puis le futur simple : <em>Si tu reviens, je t’ouvrirai.</em> Dans <em>Je me demande si tu reviendras</em>, le futur après <em>si</em> est correct : le personnage pose indirectement une question, il n’énonce pas une condition.</p>
+          <p><strong>Condition ou question ?</strong> Dans <em>Si tu reviens, je t’ouvrirai</em>, le futur est dans la principale. Dans <em>Je me demande si tu reviendras</em>, le futur après <em>si</em> est correct : le personnage pose indirectement une question, il n’énonce pas une condition.</p>
         </article>
       </section>
     </div>
@@ -1142,6 +1141,6 @@
     </footer>
   </div>
 
-  <script src="../cahier.js?v=27"></script>
+  <script src="../cahier.js?v=28"></script>
 </body>
 </html>

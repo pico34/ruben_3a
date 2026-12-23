@@ -8,80 +8,99 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,680&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="cahier.css?v=27" />
+  <link rel="stylesheet" href="cahier.css?v=28" />
 </head>
 <body data-page="accueil">
   <div class="wrap">
     <header class="top">
       <p class="kicker">Ruben · 3e A · 2026-2027</p>
-      <h1>Toutes les matières</h1>
-      <p class="lede">
-        Une entrée par matière. Chaque page reprend ton cahier, dans l’ordre du cours.
-        D’abord le cours, ensuite les quiz.
-      </p>
+      <h1>Mes cahiers de révision</h1>
+      <p class="lede">Choisis une matière pour lire le cours, une synthèse pour revoir l’essentiel ou un quiz pour te tester.</p>
     </header>
 
     <nav class="matieres" aria-label="Matières">
-      <a class="matiere plein" href="histoire-geographie/">
-        <strong>Histoire</strong>
-        <span>Thème 1. La Première Guerre mondiale, l’URSS de Staline, l’Allemagne nazie jusqu’à la marche à la guerre, et la méthode du devoir.</span>
-        <em>3 chapitres + méthode</em>
-      </a>
-      <a class="matiere plein" href="geographie/">
-        <strong>Géographie</strong>
-        <span>Aires urbaines, croquis de Prades-le-Lez, périurbanisation, territoire français et migrations internes.</span>
-        <em>Croquis et cartes</em>
-      </a>
-      <a class="matiere plein" href="emc/">
-        <strong>EMC</strong>
-        <span>La République et la citoyenneté : reconnaître les symboles nationaux, expliquer leur rôle et les distinguer des clichés.</span>
-        <em>1 chapitre (début)</em>
-      </a>
-      <a class="matiere plein" href="francais/">
-        <strong>Français</strong>
-        <span>Autobiographie, théâtre et Antiquité : Œdipe, relatives, liens logiques, modes verbaux, ordre et défense, écriture au brevet.</span>
-        <em>1 séquence + 1 projet</em>
-      </a>
-      <a class="matiere plein" href="mathematiques/">
-        <strong>Mathématiques</strong>
-        <span>Fractions, racines, Pythagore, puissances, unités, fonctions, calcul littéral, Scratch et triangles semblables.</span>
-        <em>Leçons + exercices</em>
-      </a>
-      <a class="matiere plein" href="physique-chimie/">
-        <strong>Physique-chimie</strong>
-        <span>Masse volumique, atomes, ions et réactions chimiques. Énergies cinétique et potentielle, conversions et conservation de l’énergie.</span>
-        <em>4 chapitres + manuel</em>
-      </a>
-      <a class="matiere plein" href="svt/">
-        <strong>SVT</strong>
-        <span>Système nerveux, microbiote et infection. Défenses immunitaires, vaccination, antibiotiques et prévention.</span>
-        <em>2 chapitres</em>
-      </a>
-      <a class="matiere plein" href="technologie/">
-        <strong>Technologie</strong>
-        <span>La démarche de projet : six étapes, de l’idée au recyclage, avec l’exemple de la voiture et des inventions d’hier à demain.</span>
-        <em>1 séquence</em>
-      </a>
-      <a class="matiere plein" href="anglais/">
-        <strong>Anglais</strong>
-        <span>Nine Eleven et Job interview : prétérit, métiers, entretien d’embauche, présent simple, présent en BE + ING et questions.</span>
-        <em>2 séquences</em>
-      </a>
+      <article class="matiere">
+        <h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14M5 21h14M7 3v4l5 5-5 5v4M17 3v4l-5 5 5 5v4M9 7h6M9 19l3-3 3 3"/></svg><a href="histoire-geographie/">Histoire</a></h2>
+        <p>Première Guerre mondiale, URSS de Staline et Allemagne nazie.</p>
+        <div class="actions-matiere">
+          <a href="histoire-geographie/?vue=synthese" aria-label="Histoire : synthèse">Synthèse</a>
+          <a href="quiz/?m=histoire-geographie" aria-label="Histoire : quiz">Quiz</a>
+        </div>
+      </article>
+      <article class="matiere">
+        <h2><svg viewBox="0 0 24 24" aria-hidden="true"><g transform="rotate(23 12 12)"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18M5 7q7 2 14 0M5 17q7-2 14 0"/></g></svg><a href="geographie/">Géographie</a></h2>
+        <p>Aires urbaines, cartes de la France, climats et migrations.</p>
+        <div class="actions-matiere">
+          <a href="geographie/?vue=synthese" aria-label="Géographie : synthèse">Synthèse</a>
+          <a href="quiz/?m=geographie" aria-label="Géographie : quiz">Quiz</a>
+        </div>
+      </article>
+      <article class="matiere">
+        <h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8 12 3 22 8H2ZM5 11v6m5-6v6m4-6v6m5-6v6M3 20h18"/></svg><a href="emc/">EMC</a></h2>
+        <p>Citoyenneté, valeurs et symboles de la République française.</p>
+        <div class="actions-matiere">
+          <a href="emc/?vue=synthese" aria-label="EMC : synthèse">Synthèse</a>
+          <a href="quiz/?m=emc" aria-label="EMC : quiz">Quiz</a>
+        </div>
+      </article>
+      <article class="matiere">
+        <h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14M5 9l4 .5M5 13l4 .5M15 9.5l4-.5m-4 4.5 4-.5"/></svg><a href="francais/">Français</a></h2>
+        <p>Autobiographie, Œdipe, Antigone, grammaire et rédaction au brevet.</p>
+        <div class="actions-matiere">
+          <a href="francais/?vue=synthese" aria-label="Français : synthèse">Synthèse</a>
+          <a href="quiz/?m=francais" aria-label="Français : quiz">Quiz</a>
+        </div>
+      </article>
+      <article class="matiere">
+        <h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18L3 3Zm0 13h5v5m-5-10h2m-2-4h2m7 14v-2m4 2v-2"/></svg><a href="mathematiques/">Mathématiques</a></h2>
+        <p>Calcul littéral, fonctions, puissances, Pythagore, triangles et Scratch.</p>
+        <div class="actions-matiere">
+          <a href="mathematiques/?vue=synthese" aria-label="Mathématiques : synthèse">Synthèse</a>
+          <a href="quiz/?m=mathematiques" aria-label="Mathématiques : quiz">Quiz</a>
+        </div>
+      </article>
+      <article class="matiere">
+        <h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h8M9 3v7L3 19q-1 2 2 2h14q3 0 2-2l-6-9V3M6 15q3-2 6 0t6 0M12 11h.1M10 18h.1"/></svg><a href="physique-chimie/">Physique-chimie</a></h2>
+        <p>Masse volumique, atomes, réactions chimiques et énergie.</p>
+        <div class="actions-matiere">
+          <a href="physique-chimie/?vue=synthese" aria-label="Physique-chimie : synthèse">Synthèse</a>
+          <a href="quiz/?m=physique-chimie" aria-label="Physique-chimie : quiz">Quiz</a>
+        </div>
+      </article>
+      <article class="matiere">
+        <h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18C1 10 7 5 20 3c1 13-4 19-14 15ZM3 21 16 8m-6 6v-4m0 4h5"/></svg><a href="svt/">SVT</a></h2>
+        <p>Système nerveux, microbes, immunité, vaccination et prévention.</p>
+        <div class="actions-matiere">
+          <a href="svt/?vue=synthese" aria-label="SVT : synthèse">Synthèse</a>
+          <a href="quiz/?m=svt" aria-label="SVT : quiz">Quiz</a>
+        </div>
+      </article>
+      <article class="matiere">
+        <h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 9 5v10l-9 5-9-5V7l9-5ZM3 7l9 5 9-5m-9 5v10M8 4.5l9 5"/></svg><a href="technologie/">Technologie</a></h2>
+        <p>Inventions et démarche de projet, de l’idée au recyclage.</p>
+        <div class="actions-matiere">
+          <a href="technologie/?vue=synthese" aria-label="Technologie : synthèse">Synthèse</a>
+          <a href="quiz/?m=technologie" aria-label="Technologie : quiz">Quiz</a>
+        </div>
+      </article>
+      <article class="matiere">
+        <h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3h-7l-6 4v-4a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3ZM7 9h9m-9 4h6"/></svg><a href="anglais/">Anglais</a></h2>
+        <p>Nine Eleven, Job interview, prétérit, verbes irréguliers et présents.</p>
+        <div class="actions-matiere">
+          <a href="anglais/?vue=synthese" aria-label="Anglais : synthèse">Synthèse</a>
+          <a href="quiz/?m=anglais" aria-label="Anglais : quiz">Quiz</a>
+        </div>
+      </article>
     </nav>
 
-    <section>
+    <section class="raccourcis">
       <a class="card entree-reussir" href="comment-reussir/">
-        <span class="tag">Pour les contrôles et le brevet</span>
-        <h2>Comment réussir</h2>
-        <p class="note">Comprendre les consignes, éviter les erreurs fréquentes et montrer son raisonnement dans chaque matière.</p>
+        <h2>Préparer un contrôle</h2>
+        <p class="note">Décoder les consignes et justifier tes réponses, avec des exemples par matière.</p>
       </a>
-    </section>
-
-    <section>
-      <a class="card entree-quiz" href="quiz/">
-        <span class="tag">Après les cours</span>
-        <h2>S’entraîner : QCM, cartes, explications à l’oral</h2>
-        <p class="note">Une matière ou toutes mélangées. Le QCM pour reconnaître, les cartes pour retrouver la réponse sans aide, et « Expliquer à l’oral » pour redire une définition ou un point de cours en quelques phrases. Avec un bilan de ce qui reste à revoir.</p>
+      <a class="card entree-quiz" href="quiz/?m=tout">
+        <h2>Mélanger les matières</h2>
+        <p class="note">Teste-toi sur les neuf cahiers en QCM, avec des cartes ou à l’oral.</p>
       </a>
     </section>
 
@@ -90,6 +109,6 @@
       Le filtre « Récent » regroupe les ajouts du 22 novembre et du 23 décembre.
     </footer>
   </div>
-  <script src="cahier.js?v=27"></script>
+  <script src="cahier.js?v=28"></script>
 </body>
 </html>

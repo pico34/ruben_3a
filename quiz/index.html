@@ -8,19 +8,14 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,680&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../cahier.css?v=27" />
+  <link rel="stylesheet" href="../cahier.css?v=28" />
 </head>
 <body data-page="quiz">
   <div class="wrap">
     <header class="top">
       <p class="kicker">Quiz · 3e A</p>
       <h1>S’entraîner</h1>
-      <p class="lede">
-        Le quiz vient après le cours : il sert à vérifier ce que tu as retenu. Trois façons de s’entraîner :
-        le <strong>QCM</strong> pour reconnaître la bonne réponse, les <strong>cartes</strong> pour la retrouver
-        sans aide, et <strong>Expliquer à l’oral</strong> pour redire une définition ou un point de cours en
-        quelques phrases, comme face au professeur. Si tu rates beaucoup, retourne lire le cours avant de recommencer.
-      </p>
+      <p class="lede">Après le cours, teste ce que tu as retenu en QCM, avec des cartes ou à l’oral.</p>
     </header>
 
     <section>
@@ -29,6 +24,7 @@
           <h2>Choisis une matière</h2>
           <label class="pilule-recent"><input type="checkbox" id="quizRecentHaut" autocomplete="off" /> <span class="badge-recent">Récent</span> Nouveautés seulement</label>
         </div>
+        <p id="chargement" class="note" role="status">Chargement des questions…</p>
         <div class="choix-matieres" id="choix" role="group" aria-label="Matière du quiz"></div>
       </article>
     </section>
@@ -39,13 +35,13 @@
         <div class="quiz-head">
           <div>
             <h2 id="quizTitre">Quiz</h2>
-            <p class="note"><span id="quizTotal"></span> dans cette banque. QCM : 10 questions puis un bilan. Cartes et oral : sans fin, le compteur suit tes réponses, et ce que tu marques « À revoir » revient en priorité.</p>
+            <p class="note"><span id="quizTotal"></span> disponibles</p>
           </div>
         </div>
         <div class="quiz-modes" role="group" aria-label="Mode d’entraînement">
-          <label><input type="radio" name="quizMode" value="qcm" checked /> <strong>QCM</strong><span>4 réponses, une seule juste</span></label>
-          <label><input type="radio" name="quizMode" value="cartes" /> <strong>Cartes à retourner</strong><span>la question seule, puis la réponse</span></label>
-          <label><input type="radio" name="quizMode" value="expliquer" /> <strong>Expliquer à l’oral</strong><span>définitions et points de cours, à dire en quelques phrases</span></label>
+          <label><input type="radio" name="quizMode" value="qcm" checked /> <strong>QCM</strong><span>10 questions, puis un bilan</span></label>
+          <label><input type="radio" name="quizMode" value="cartes" /> <strong>Cartes</strong><span>Retrouve la réponse sans les choix</span></label>
+          <label><input type="radio" name="quizMode" value="expliquer" /> <strong>Expliquer à l’oral</strong><span>Reformule avec tes mots</span></label>
         </div>
         <div class="quiz-actions">
           <button type="button" id="quizNouveau">Nouveau tirage</button>
@@ -59,7 +55,7 @@
     <footer>Les questions reprennent ton cahier. Les questions « Extra » vont au-delà du cours.</footer>
   </div>
 
-  <script src="../cahier.js?v=27"></script>
+  <script src="../cahier.js?v=28"></script>
   <script>
     (() => {
       const banques = {};
@@ -68,12 +64,14 @@
       const rappel = document.getElementById("rappel");
       const titre = document.getElementById("quizTitre");
 
+      const chargement = document.getElementById("chargement");
+      const indisponibles = [];
       function script(src) {
-        return new Promise((resolve) => {
+        return new Promise((resolve, reject) => {
           const s = document.createElement("script");
           s.src = src;
           s.onload = resolve;
-          s.onerror = resolve;
+          s.onerror = reject;
           document.body.appendChild(s);
         });
       }
@@ -82,11 +80,16 @@
       const VERSION = (document.querySelector('link[href*="cahier.css"]').getAttribute("href").split("?v=")[1] || "0");
 
       // quiz.js crée window.QUIZ (cahier, extra) ; explications.js y ajoute QUIZ.expliquer.
-      function charger(slug) {
+      async function charger({ slug, nom }) {
         window.QUIZ = null;
-        return script("../" + slug + "/quiz.js?v=" + VERSION)
-          .then(() => script("../" + slug + "/explications.js?v=" + VERSION))
-          .then(() => { if (window.QUIZ) banques[slug] = window.QUIZ; });
+        try {
+          await script("../" + slug + "/quiz.js?v=" + VERSION);
+          await script("../" + slug + "/explications.js?v=" + VERSION);
+          if (!window.QUIZ?.cahier || !window.QUIZ.expliquer) throw new Error(slug);
+          banques[slug] = window.QUIZ;
+        } catch {
+          indisponibles.push(nom);
+        }
       }
 
       function banqueMelangee() {
@@ -110,7 +113,7 @@
         const m = MATIERES.find((x) => x.slug === slug);
         if (!m) return;
         rappel.innerHTML = "";
-        rappel.append("As-tu relu le cours avant de te tester ? ");
+        rappel.append("Besoin d’un rappel ? ");
         const lien = document.createElement("a");
         lien.href = "../" + m.slug + "/";
         lien.textContent = "Relire le cours" + (/^[AEH]/.test(m.nom) ? " d’" : " de ") + m.nom;
@@ -128,7 +131,7 @@
 
       function choisir(slug) {
         const m = MATIERES.find((x) => x.slug === slug);
-        if (!m && slug !== "tout") return;
+        if (slug !== "tout" && (!m || !banques[slug])) return;
         choix.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.slug === slug ? "true" : "false"));
         urlQuiz(slug);
         zone.hidden = false;
@@ -138,32 +141,37 @@
           Cahier.lancerQuiz({ ...banques[slug], slug: m.slug });
         } else {
           titre.textContent = "Quiz · toutes les matières";
-          rappel.textContent = "Questions mélangées de toutes les matières : idéal pour une révision générale, une fois les cours relus.";
+          rappel.textContent = "Les questions mélangent les matières disponibles.";
           Cahier.lancerQuiz(banqueMelangee());
         }
       }
 
-      MATIERES.reduce((suite, m) => suite.then(() => charger(m.slug)), Promise.resolve()).then(() => {
-        const options = MATIERES.filter((m) => banques[m.slug]).map((m) => ({
-          slug: m.slug,
-          nom: m.nom,
-          n: banques[m.slug].cahier.length,
-          r: banques[m.slug].cahier.filter((q) => q.recent).length,
-        }));
-        options.push({
-          slug: "tout",
-          nom: "Toutes les matières",
-          n: options.reduce((t, o) => t + o.n, 0),
-          r: options.reduce((t, o) => t + o.r, 0),
-        });
+      MATIERES.reduce((suite, m) => suite.then(() => charger(m)), Promise.resolve()).then(() => {
+        chargement.hidden = !indisponibles.length;
+        if (indisponibles.length) {
+          chargement.textContent = "Chargement impossible : " + indisponibles.join(", ") + ". ";
+          const relancer = document.createElement("a");
+          relancer.href = location.href;
+          relancer.textContent = "Réessayer";
+          chargement.append(relancer);
+        }
+        const options = MATIERES.filter((m) => banques[m.slug]);
+        if (!options.length) return;
+        options.push({ slug: "tout", nom: "Toutes les matières" });
+        const extra = document.getElementById("quizExtra");
         function majCompteurs() {
-          const rec = recentBas && recentBas.checked;
+          const oral = document.querySelector('input[name="quizMode"]:checked').value === "expliquer";
+          extra.closest("label").hidden = oral;
+          let total = 0;
           choix.querySelectorAll("button").forEach((b) => {
-            const o = options.find((x) => x.slug === b.dataset.slug);
-            if (!o) return;
-            b.querySelector("span").textContent = rec
-              ? o.r + " questions récentes"
-              : o.n + " questions · " + o.r + " récentes";
+            const banque = banques[b.dataset.slug];
+            let n = total;
+            if (banque) {
+              const questions = oral ? banque.expliquer : banque.cahier.concat(extra.checked ? banque.extra : []);
+              n = recentBas.checked ? questions.filter((q) => q.recent).length : questions.length;
+              total += n;
+            }
+            b.querySelector("span").textContent = n + " questions" + (recentBas.checked ? " récentes" : "");
           });
         }
         options.forEach((o) => {
@@ -193,8 +201,10 @@
         }
         if (recentHaut) recentHaut.addEventListener("change", () => syncRecent(recentHaut.checked, true));
         if (recentBas) recentBas.addEventListener("change", () => syncRecent(recentBas.checked, false));
+        extra.addEventListener("change", majCompteurs);
         document.querySelectorAll('input[name="quizMode"]').forEach((input) => {
           input.addEventListener("change", () => {
+            majCompteurs();
             const m = new URLSearchParams(location.search).get("m");
             if (m) urlQuiz(m);
           });
@@ -203,12 +213,15 @@
           if (e.persisted) syncRecent(false, true);
         });
         const params = new URLSearchParams(location.search);
-        const modeDemande = document.querySelector('input[name="quizMode"][value="' + params.get("mode") + '"]');
+        const modeDemande = Array.from(document.querySelectorAll('input[name="quizMode"]')).find((m) => m.value === params.get("mode"));
         if (modeDemande) modeDemande.checked = true;
         // Par défaut toujours décoché (sauf clic ponctuel sur « Quiz sur les nouveautés », aussitôt retiré de l'URL)
         syncRecent(params.get("recent") === "1", false);
         const demande = params.get("m");
-        if (demande) choisir(demande);
+        if (options.some((o) => o.slug === demande)) {
+          choisir(demande);
+          if (!indisponibles.length) zone.scrollIntoView({ behavior: "instant" });
+        }
       });
     })();
   </script>

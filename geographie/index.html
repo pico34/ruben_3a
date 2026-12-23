@@ -8,17 +8,21 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,680&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../cahier.css?v=27" />
+  <link rel="stylesheet" href="../cahier.css?v=28" />
 </head>
 <body data-vue="complet" data-matiere="geographie">
   <div class="wrap">
     <header class="top">
-      <p class="kicker">Géographie · 3e · Thème 1, chapitre I</p>
-      <h1>Habiter la France : des territoires sous influence urbaine</h1>
-      <p class="lede">
-        Pourquoi un village peut-il grandir sous l’influence d’une ville ? Pars de Montpellier et de Prades-le-Lez, puis change d’échelle : repère les reliefs et les climats de la France, compare les aires urbaines et explique les migrations internes.
-        <span class="reperes-complet">Retrouve directement <a href="#prades">le croquis de Prades-le-Lez</a>, <a href="#climats">le globe et les climats</a> ou <a href="#villes">la carte des villes</a>.</span>
-      </p>
+      <p class="kicker">Géographie · 3e A</p>
+      <h1>Habiter la France</h1>
+      <p class="lede">Comment une ville transforme-t-elle les villages voisins ? Pars de Montpellier et de Prades-le-Lez, puis change d’échelle pour étudier le territoire français.</p>
+      <nav class="reperes-complet" aria-label="Accès rapide au cours">
+        <a href="#prades">Croquis de Prades</a>
+        <a href="#aire-urbaine">Aire urbaine</a>
+        <a href="#climats">Globe et climats</a>
+        <a href="#villes">Villes</a>
+        <a href="#migrations-internes">Migrations</a>
+      </nav>
       <div class="toolbar" role="group" aria-label="Version de la lecture">
         <button type="button" data-vue="complet" aria-pressed="true">Complet</button>
         <button type="button" data-vue="synthese" aria-pressed="false">Synthèse</button>
@@ -32,7 +36,7 @@
           <h2>Fiche — L’agglomération et le croquis de Prades-le-Lez</h2>
           <ul class="bullets">
             <li>Thème 1 de « Habiter la France » : des territoires sous influence urbaine.</li>
-            <li><span class="rouge">Agglomération</span> : <span class="rouge">ensemble formé par une ville-centre et ses banlieues</span>.</li>
+            <li><span class="rouge">Agglomération</span> : dans le schéma, <span class="rouge">ville-centre et banlieues</span> forment un espace bâti continu.</li>
             <li>Exemples du schéma. Ville-centre : Montpellier. Banlieues : Castelnau-le-Lez, Saint-Jean-de-Védas, Lattes.</li>
             <li>La liste reliée à la ville-centre : aéroport, préfecture, gares, centres commerciaux, palais de justice, hôtel de région, hôtel de département.</li>
             <li>Petit schéma : Prades-le-Lez est dessinée à l’extérieur de l’agglomération, reliée à elle par un trait.</li>
@@ -42,7 +46,7 @@
         </article>
         <article class="card" data-recent>
           <h2>Fiche — De l’agglomération à l’aire urbaine</h2>
-          <p><strong>Aire urbaine = pôle urbain + couronne périurbaine.</strong> Dans le schéma, le pôle réunit la ville-centre et les banlieues. Les villages de la couronne sont en dehors du pôle mais en lien avec lui.</p>
+          <p><strong>Aire urbaine = pôle urbain + couronne périurbaine.</strong> Dans le schéma du cahier, le pôle réunit ville-centre et banlieues. Les trajets domicile-travail relient les communes de la couronne au pôle.</p>
           <p>Autour de Montpellier, des ménages cherchent un logement plus grand ou moins cher, le calme et la nature. Les villages gagnent des habitants. Les allers-retours réguliers entre domicile et travail sont des <strong>mouvements pendulaires</strong>.</p>
         </article>
         <article class="card" data-recent>
@@ -79,8 +83,8 @@
 
         <article class="card" data-recent>
           <span class="tag">Chapitre I · schéma</span>
-          <h2>Schéma : l’agglomération</h2>
-          <p class="rouge">Une agglomération est l’ensemble formé par une ville-centre et ses banlieues.</p>
+          <h2 id="agglomeration">Schéma : l’agglomération</h2>
+          <p class="rouge">Dans le schéma, la ville-centre et ses banlieues forment une agglomération : les constructions se suivent sans grande coupure, même quand on change de commune.</p>
           <figure class="figure schema">
             <img src="agglomeration.svg" width="560" alt="Montpellier au centre, entourée de Castelnau-le-Lez, Lattes et Saint-Jean-de-Védas. Le cercle rouge de l’agglomération exclut Prades-le-Lez." />
             <figcaption>Les deux schémas du cahier réunis, sans échelle. En bleu clair, trois exemples de communes de banlieue.</figcaption>
@@ -112,8 +116,8 @@
       <section>
         <article class="card" data-recent>
           <span class="tag">Chapitre I · décembre · page 1</span>
-          <h2>Schéma d’une aire urbaine</h2>
-          <p>Reprends le schéma de Montpellier. La ville-centre et les banlieues forment le <strong>pôle urbain</strong>. Autour, des villages restent séparés de l’agglomération mais une partie de leurs habitants y travaille. Ces communes forment la <strong>couronne périurbaine</strong>.</p>
+          <h2 id="aire-urbaine">Schéma d’une aire urbaine</h2>
+          <p>Sur le schéma de Montpellier, la ville-centre et les banlieues forment le <strong>pôle urbain</strong>. La <strong>couronne périurbaine</strong> regroupe des communes sous son influence. Pour les repérer, on regarde les trajets domicile-travail, pas la seule distance au centre.</p>
           <p class="rouge">Aire urbaine = pôle urbain + couronne périurbaine.</p>
           <figure class="figure schema">
             <img src="aire-urbaine.svg" width="460" alt="Du centre vers l’extérieur : ville-centre, banlieues et couronne périurbaine. Les flèches vont de cinq villages vers la ville-centre ou ses banlieues." />
@@ -124,20 +128,20 @@
 
         <article class="card" data-recent>
           <span class="tag">Montpellier · décembre · page 2</span>
-          <h2>Pourquoi les villages périurbains gagnent-ils des habitants ?</h2>
+          <h2 id="villages-periurbains">Pourquoi certains villages périurbains gagnent-ils des habitants ?</h2>
           <p>Le croquis de Prades-le-Lez montre <strong>où</strong> le village s’est étendu. La page sur l’aire de Montpellier aide à comprendre <strong>pourquoi</strong> des familles s’installent autour de l’agglomération.</p>
           <ul class="bullets">
             <li><strong>Le logement :</strong> en s’éloignant de la ville-centre, on espère trouver une maison plus spacieuse ou un logement moins cher.</li>
             <li><strong>Le cadre de vie :</strong> les familles recherchent le calme, le contact avec la nature, de la place pour les loisirs, moins de pollution et un sentiment de sécurité.</li>
           </ul>
-          <p>Ce sont des motivations, pas des garanties. On peut habiter au village tout en gardant son travail dans le pôle : la population du village augmente et des trajets quotidiens relient les deux espaces.</p>
+          <p>Ce sont des motivations, pas des garanties. Une famille qui s’installe au village peut garder ses emplois dans le pôle. Pour savoir si le village grandit, il faut aussi compter les départs, les naissances et les décès.</p>
         </article>
       </section>
 
       <section>
         <article class="card" data-recent>
           <span class="tag">Fiche repères · décembre · page 3</span>
-          <h2>Le territoire national : situation et caractéristiques</h2>
+          <h2 id="territoire-national">Le territoire national : situation et caractéristiques</h2>
           <p>La <strong>France métropolitaine</strong> se situe en Europe. Le document de 2011 donne une superficie d’environ <strong>551 000 km²</strong>. On simplifie la forme de sa partie continentale par un hexagone. C’est un <strong>carrefour</strong> entre l’Europe du Nord et l’Europe du Sud.</p>
           <p>Le texte distingue trois grandes ouvertures maritimes : la <strong>Manche</strong>, l’<strong>océan Atlantique</strong> et la <strong>mer Méditerranée</strong>. Sur la carte, repère aussi la <strong>mer du Nord</strong> près de la Belgique.</p>
           <p>Le territoire national s’étend au-delà de l’Europe. Il comprend des territoires d’<strong>outre-mer</strong>, dont les <strong>DROM</strong> (départements et régions d’outre-mer). La fiche cite les Caraïbes, l’Amérique du Sud, les océans Atlantique, Indien et Pacifique. Grâce à ces territoires, la France dispose d’une vaste <strong>zone économique exclusive</strong> (ZEE). Le texte de 2011 l’estime à 11 millions de km² et la classe alors au deuxième rang mondial derrière les États-Unis.</p>
@@ -153,7 +157,7 @@
         <article class="card" data-recent>
           <span class="tag">Du globe à la France · décembre · page 4</span>
           <h2 id="climats">La zone tempérée et les climats en France</h2>
-          <p>Sur le globe, l’<strong>équateur</strong> sépare les deux hémisphères. Dans chacun, la bande coloriée entre un tropique et un cercle polaire représente une <strong>zone tempérée</strong>, avec quatre saisons.</p>
+          <p>L’<strong>équateur</strong> sépare les hémisphères Nord et Sud. Sur ce schéma, la <strong>zone tempérée</strong> de chaque hémisphère se repère par sa latitude, entre un tropique et un cercle polaire. Les quatre saisons y sont plus ou moins marquées.</p>
           <figure class="figure schema">
             <img src="terre.svg" width="680" alt="Globe incliné. La France métropolitaine est dans la bande bleue entre le tropique du Cancer et le cercle polaire arctique. Au sud, la deuxième bande bleue est entre le tropique du Capricorne et le cercle polaire antarctique." />
             <figcaption>Pars de l’équateur, en rouge, et remonte vers le pôle Nord. Tu franchis le tropique du Cancer avant d’atteindre la France métropolitaine. Les lettres N et S repèrent les extrémités de l’axe de rotation.</figcaption>
@@ -205,7 +209,7 @@
 
         <article class="card" data-recent>
           <span class="tag">Mouvements de population · décembre · page 6</span>
-          <h2>Décrire et expliquer les migrations internes</h2>
+          <h2 id="migrations-internes">Décrire et expliquer les migrations internes</h2>
           <p>Une <strong>migration interne</strong> est un déplacement de population avec changement de résidence à l’intérieur du même pays. Déménager de Lille à Bordeaux en est un exemple. Rejoindre son travail chaque matin puis rentrer chez soi est un mouvement pendulaire.</p>
           <h3>Où vont les habitants ? Pour quelles raisons ?</h3>
           <ul class="bullets">
@@ -249,13 +253,13 @@
       <section>
         <article class="card" data-recent>
           <span class="tag">Extra · vocabulaire du programme</span>
-          <h2>Nommer les transformations de la ville</h2>
+          <h2 id="transformations-urbaines">Nommer les transformations de la ville</h2>
           <ul class="bullets">
-            <li>Depuis 2020, l’Insee, l’institut qui produit les statistiques en France, utilise un découpage voisin de l’aire urbaine : l’<strong>aire d’attraction d’une ville</strong>. Les limites peuvent changer : avant de comparer deux populations, vérifie le territoire mesuré.</li>
+            <li>Depuis 2020, l’Insee a remplacé les aires urbaines par les <strong>aires d’attraction des villes</strong>. Les critères ont changé : avant de comparer deux populations, vérifie les limites du territoire mesuré.</li>
             <li>Pour retenir le mot <strong>pendulaire</strong>, pense au balancier d’une pendule qui va et vient, comme entre le domicile et le lieu de travail ou d’études.</li>
-            <li><strong>Périurbanisation</strong> : des habitants s’installent dans les communes situées autour de l’agglomération, souvent dans des maisons individuelles, tout en continuant à travailler en ville. Les villages grossissent.</li>
-            <li><strong>Étalement urbain</strong> : les surfaces bâties s’étendent et gagnent sur les espaces agricoles et naturels. Le croquis du cahier en donne un exemple : une commune reliée à l’agglomération, bien plus étendue aujourd’hui qu’en 1960.</li>
-            <li>Les conséquences de l’étalement urbain : des trajets plus longs, souvent en voiture, des embouteillages, de la pollution, et moins de terres pour l’agriculture.</li>
+            <li><strong>Périurbanisation</strong> : des communes au-delà de l’agglomération se développent sous son influence. Des ménages s’y installent tout en gardant des liens avec le pôle, notamment pour le travail.</li>
+            <li><strong>Étalement urbain</strong> : les surfaces bâties gagnent sur les espaces agricoles et naturels. À Prades-le-Lez, le croquis montre l’extension du bâti, pas un changement des limites de la commune.</li>
+            <li>Conséquences possibles : trajets plus longs, dépendance à la voiture, embouteillages, pollution et recul des terres agricoles.</li>
             <li><strong>Métropole</strong> : une grande ville qui concentre les habitants, les emplois et les fonctions de commandement (politiques, économiques, culturelles), et qui organise le territoire autour d’elle. La <strong>métropolisation</strong> est la concentration croissante des habitants et des activités dans les plus grandes villes.</li>
             <li>La liste du cahier donne justement des signes du rôle d’une grande ville : la préfecture, l’hôtel de région, l’hôtel de département et le palais de justice pour commander et administrer ; l’aéroport et les gares pour être reliée aux autres villes.</li>
             <li>Certains de ces équipements demandent beaucoup de place et sont souvent installés à l’extérieur de la ville-centre, tout en servant toute l’aire urbaine. L’aéroport de Montpellier, par exemple, se trouve sur la commune de Mauguio.</li>
@@ -264,7 +268,7 @@
 
         <article class="card" data-recent>
           <span class="tag">Extra · méthode</span>
-          <h2>Réussir un croquis de géographie</h2>
+          <h2 id="methode-croquis">Réussir un croquis de géographie</h2>
           <ul class="bullets">
             <li><strong>Schéma ou croquis ?</strong> Un schéma simplifie beaucoup : des formes géométriques (ronds, traits, flèches), sans respecter les distances, comme le schéma de l’agglomération. Un croquis part d’un fond de carte : il garde la forme des lieux et il a une échelle.</li>
             <li><strong>Le titre</strong> dit le lieu et le sujet. Celui du cahier donne le lieu, le sujet (une évolution) et les deux dates.</li>
@@ -278,14 +282,14 @@
 
         <article class="card" data-recent>
           <span class="tag">Extra · repères</span>
-          <h2>Du territoire terrestre aux espaces maritimes</h2>
+          <h2 id="outre-mer-et-zee">Du territoire terrestre aux espaces maritimes</h2>
           <p>Pour situer les cinq DROM, imagine trois escales : les Antilles (Guadeloupe et Martinique), l’Amérique du Sud (Guyane), puis l’océan Indien (La Réunion et Mayotte). Tous les territoires français d’outre-mer ne sont pas des DROM : la Polynésie française, dans le Pacifique, est une collectivité d’outre-mer.</p>
           <p>Dans sa <strong>zone économique exclusive</strong>, un État dispose notamment de droits sur les ressources de la mer et du sous-sol marin. Il peut par exemple y réglementer la pêche. Ce n’est pas une portion de terre à ajouter à la superficie de la métropole.</p>
         </article>
 
         <article class="card" data-recent>
           <span class="tag">Extra · méthode</span>
-          <h2>Une ville qui grandit attire-t-elle forcément plus d’habitants qu’elle n’en perd ?</h2>
+          <h2 id="soldes-demographiques">Une ville qui grandit attire-t-elle forcément plus d’habitants qu’elle n’en perd ?</h2>
           <p>Pour une même période et un même territoire, il faut distinguer deux différences, ou <strong>soldes</strong> :</p>
           <ul class="bullets">
             <li><strong>Solde naturel</strong> = naissances − décès.</li>
@@ -314,6 +318,6 @@
     </footer>
   </div>
 
-  <script src="../cahier.js?v=27"></script>
+  <script src="../cahier.js?v=28"></script>
 </body>
 </html>

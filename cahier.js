@@ -48,11 +48,17 @@
     const ouvert = barre.classList.toggle("menu-ouvert");
     menu.setAttribute("aria-expanded", ouvert ? "true" : "false");
   });
-  puces.addEventListener("click", () => barre.classList.remove("menu-ouvert"));
+  function fermerMenu() {
+    barre.classList.remove("menu-ouvert");
+    menu.setAttribute("aria-expanded", "false");
+  }
   document.addEventListener("click", (event) => {
-    if (!barre.contains(event.target)) {
-      barre.classList.remove("menu-ouvert");
-      menu.setAttribute("aria-expanded", "false");
+    if (!menu.contains(event.target)) fermerMenu();
+  });
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && barre.classList.contains("menu-ouvert")) {
+      fermerMenu();
+      menu.focus();
     }
   });
   ligne.append(accueil, menu, puces);
@@ -70,7 +76,10 @@
     buttons.forEach((button) => {
       button.setAttribute("aria-pressed", button.dataset.vue === vue ? "true" : "false");
     });
-    if (defiler && debut && debut.getBoundingClientRect().top < 0) debut.scrollIntoView();
+    if (defiler) {
+      history.replaceState(null, "", location.pathname + (vue === "complet" ? "" : "?vue=" + vue));
+      window.scrollTo({ top: 0, behavior: "instant" });
+    }
   }
 
   if (toolbar) {
@@ -111,11 +120,23 @@
     });
     toutVoir.addEventListener("click", () => setRecent(false, false));
 
-    const bouton = el("button", { type: "button", class: "barre-sommaire", "aria-expanded": "false" }, "Sommaire");
-    const panneau = el("div", { class: "sommaire" });
+    const bouton = el("button", { type: "button", class: "barre-sommaire", "aria-controls": "sommaire", "aria-expanded": "false" }, "Sommaire");
+    const panneau = el("div", { class: "sommaire", id: "sommaire" });
+    const recherche = el("input", { type: "search", placeholder: "Chercher une notion dans cette vue…", "aria-label": "Chercher dans cette vue" });
+    const liste = el("ol");
+    const vide = el("p", { class: "note", role: "status" }, "Aucune fiche trouvée. Essaie un autre mot ou change de vue.");
+    panneau.append(recherche, liste, vide);
     panneau.hidden = true;
     outils.appendChild(bouton);
     barre.append(outils, panneau);
+
+    const normaliser = (texte) => texte.toLowerCase().replaceAll("œ", "oe").normalize("NFD")
+      .replace(/\p{M}/gu, "").replace(/[^a-z0-9]+/g, " ").trim();
+    const fiches = Array.from(document.querySelectorAll(".wrap .card:not(.suite-quiz) h2"), (titre, index) => {
+      if (!titre.id) titre.id = "titre-" + (index + 1);
+      const card = titre.closest(".card");
+      return { titre, card, texte: normaliser(card.textContent) };
+    });
 
     function fermer() {
       panneau.hidden = true;
@@ -123,36 +144,36 @@
     }
 
     function remplir() {
-      panneau.innerHTML = "";
-      const liste = el("ol");
+      liste.replaceChildren();
+      const mots = normaliser(recherche.value).split(" ").filter(Boolean);
       const haut = el("li");
       const lienHaut = el("a", { href: "#" }, "Haut de page");
       lienHaut.addEventListener("click", (event) => {
         event.preventDefault();
         fermer();
+        history.replaceState(null, "", location.pathname + location.search);
         window.scrollTo({ top: 0 });
       });
       haut.appendChild(lienHaut);
       liste.appendChild(haut);
-      document.querySelectorAll(".wrap .card h2").forEach((titre, index) => {
-        if (!titre.offsetParent) return;
-        // La numérotation reste unique quand on change de vue ou filtre les nouveautés.
-        if (!titre.id) titre.id = "titre-" + (index + 1);
+      fiches.forEach(({ titre, card, texte }) => {
+        if (!titre.offsetParent || !mots.every((mot) => texte.includes(mot))) return;
         const item = el("li");
         const lien = el("a", { href: "#" + titre.id }, titre.textContent);
-        const card = titre.closest(".card");
-        if (card && card.hasAttribute("data-recent")) {
+        if (card.hasAttribute("data-recent")) {
           lien.append(" ", el("span", { class: "badge-recent" }, "Récent"));
         }
         lien.addEventListener("click", fermer);
         item.appendChild(lien);
         liste.appendChild(item);
       });
-      panneau.appendChild(liste);
+      vide.hidden = liste.children.length > 1;
     }
 
+    recherche.addEventListener("input", remplir);
     bouton.addEventListener("click", () => {
       if (panneau.hidden) {
+        recherche.value = "";
         remplir();
         panneau.hidden = false;
         bouton.setAttribute("aria-expanded", "true");
@@ -161,20 +182,38 @@
       }
     });
     document.addEventListener("click", (event) => {
-      if (!panneau.hidden && !barre.contains(event.target)) fermer();
+      if (!panneau.hidden && !panneau.contains(event.target) && !bouton.contains(event.target)) fermer();
     });
     document.addEventListener("keydown", (event) => {
-      if (event.key === "Escape") fermer();
+      if (event.key === "Escape" && !panneau.hidden) {
+        fermer();
+        bouton.focus();
+      }
     });
 
     window.addEventListener("pageshow", (e) => {
       if (e.persisted) setRecent(false, false);
     });
-    setVue("complet", false);
-    if (new URLSearchParams(location.search).get("recent") === "1") {
-      setRecent(true, false);
-      history.replaceState(null, "", location.pathname);
+    // Un lien de correction peut viser une autre vue que celle ouverte par défaut.
+    function ouvrirCible() {
+      const cible = document.getElementById(location.hash.slice(1));
+      if (!cible || !cible.closest(".wrap")) return;
+      const vue = VUES.find((nom) => cible.closest(".vue-" + nom));
+      if (vue) setVue(vue, false);
+      if (body.dataset.recent && !cible.closest("[data-recent]")) setRecent(false, false);
+      const details = cible.closest("details");
+      if (details) details.open = true;
+      cible.scrollIntoView({ behavior: "instant" });
     }
+    const params = new URLSearchParams(location.search);
+    setVue(params.get("vue"), false);
+    if (params.get("recent") === "1") {
+      setRecent(true, false);
+      params.delete("recent");
+      history.replaceState(null, "", location.pathname + (params.size ? "?" + params : "") + location.hash);
+    }
+    window.addEventListener("hashchange", ouvrirCible);
+    if (location.hash) requestAnimationFrame(ouvrirCible);
     buttons.forEach((button) => button.addEventListener("click", () => {
       fermer();
       setVue(button.dataset.vue, true);
@@ -240,13 +279,19 @@
   const CLE_PROGRESSION = "progression-bonnes-reponses";
   const CLE_DATE = "progression-date";
   const CLE_RECORD_GLOBAL = "progression-record-global";
-  const aujourdhui = new Date().toISOString().slice(0, 10);
-  if (localStorage.getItem(CLE_DATE) !== aujourdhui) {
-    localStorage.setItem(CLE_DATE, aujourdhui);
-    localStorage.setItem(CLE_PROGRESSION, "0");
+  // La journée de révision change à minuit local, même si l’onglet reste ouvert.
+  let serieCourante = 0;
+  let recordGlobal = 0;
+  function lireProgression() {
+    const date = new Date();
+    const jour = [date.getFullYear(), String(date.getMonth() + 1).padStart(2, "0"), String(date.getDate()).padStart(2, "0")].join("-");
+    if (localStorage.getItem(CLE_DATE) !== jour) {
+      localStorage.setItem(CLE_DATE, jour);
+      localStorage.setItem(CLE_PROGRESSION, "0");
+    }
+    serieCourante = Math.max(0, Number(localStorage.getItem(CLE_PROGRESSION)) || 0);
+    recordGlobal = Math.max(serieCourante, Number(localStorage.getItem(CLE_RECORD_GLOBAL)) || 0);
   }
-  let serieCourante = Math.max(0, Number(localStorage.getItem(CLE_PROGRESSION) || 0));
-  let recordGlobal = Math.max(serieCourante, Number(localStorage.getItem(CLE_RECORD_GLOBAL) || 0));
   let jaugeEl = null;
 
   // bank : { cahier: [...], extra: [...], expliquer: [...], slug? } ; chaque question peut porter
@@ -285,13 +330,19 @@
       else if (ok / faits >= 0.6) mot = "Bien, continue.";
       else if (faits < 3) mot = "Ça démarre.";
       else mot = "Ce qui est à revoir reviendra : c’est comme ça qu’on progresse.";
-      texte.append(el("strong", {}, ok + (ok > 1 ? " réussies" : " réussie")), " sur " + faits + " " + unite + (faits > 1 ? "s" : "") + (total ? " (" + total + " au total)" : "") + " · " + mot);
+      if (!faits) {
+        texte.textContent = total ? total + (total === 1 ? " question" : " questions") + " · " + mot : "Première carte · " + mot;
+      } else {
+        const compte = total ? faits + " / " + total : faits + " " + unite + (faits > 1 ? "s" : "");
+        texte.append(compte + " · ", el("strong", {}, ok + (ok > 1 ? " réussies" : " réussie")), " · " + mot);
+      }
     }
 
     // Une mauvaise réponse ne fait pas reculer : on reste au même animal, et on repart à la bonne suivante.
     const cleRecord = "progression-record-" + (bank.slug || "tout");
-    let record = Math.max(recordGlobal, Number(localStorage.getItem(cleRecord) || 0));
     function serie(bonne) {
+      lireProgression();
+      let record = Math.max(recordGlobal, Number(localStorage.getItem(cleRecord) || 0));
       if (bonne === true) {
         serieCourante += 1;
         localStorage.setItem(CLE_PROGRESSION, String(serieCourante));
@@ -307,13 +358,11 @@
       zone.innerHTML = "";
       const palier = PALIERS.filter((p) => serieCourante >= p[0]).pop();
       const suivant = PALIERS.find((p) => p[0] > serieCourante);
-      const flammes = serieCourante <= 10 ? "🔥".repeat(serieCourante) : "🔥".repeat(10) + " ×" + serieCourante;
+      const flammes = serieCourante ? "🔥 " + serieCourante : "";
       zone.append(el("span", { class: "serie-mascotte", title: palier[2] }, palier[1]));
       let texte;
-      if (serieCourante === 0) texte = "Chaque bonne réponse te fait grandir. Prochain : " + suivant[1] + " " + suivant[2];
-      else if (bonne === false && suivant) texte = "Tu restes " + palier[2] + ". Une bonne réponse et tu deviens " + suivant[1] + " " + suivant[2];
-      else if (!suivant) texte = serieCourante + " bonnes réponses : " + palier[2] + ", le sommet !";
-      else texte = serieCourante + (serieCourante > 1 ? " bonnes réponses" : " bonne réponse") + " : tu es " + palier[2] + " ! Prochain : " + suivant[1] + " " + suivant[2];
+      if (suivant) texte = "Prochain palier : " + suivant[1] + " " + suivant[2];
+      else texte = "Légende vivante !";
       zone.append(el("span", { class: "serie-flammes" }, flammes), el("span", { class: "serie-texte" }, texte));
       if (serieCourante > 0) {
         const reinit = el("button", { type: "button", class: "serie-reset", title: "Repartir de la chenille (le record est conservé)" }, !suivant ? "Rejouer ↺" : "↺");
@@ -403,7 +452,9 @@
       const cible = item.slug || bank.slug;
       if (!cible) return null;
       const nom = item.matiere || (MATIERES.find((m) => m.slug === cible) || {}).nom || "";
-      return el("a", { class: "lien-cours", href: base + cible + "/" }, "Relire le cours" + (nom ? " de " + nom : ""));
+      const href = base + cible + "/" + (item.cours ? "#" + item.cours : "");
+      return el("a", { class: "lien-cours", href, target: "_blank", rel: "noopener", title: "Ouvrir dans un nouvel onglet" },
+        "Revoir la fiche" + (nom ? " · " + nom : "") + " ↗");
     }
 
     // Bilan de fin : les questions ratées, leur bonne réponse, et le lien vers le cours.
@@ -434,11 +485,14 @@
         actions.appendChild(refaire);
       }
       const autre = el("button", { type: "button", class: "secondaire" }, "Nouveau tirage");
-      autre.addEventListener("click", () => tirage());
+      autre.addEventListener("click", () => {
+        tirage();
+        root.scrollIntoView();
+      });
       actions.appendChild(autre);
       bloc.appendChild(actions);
       root.appendChild(bloc);
-      bloc.scrollIntoView({ block: "nearest" });
+      bloc.scrollIntoView({ block: "start" });
     }
 
     function qcm(questions) {
@@ -452,6 +506,7 @@
         const block = el("div", { class: "q" });
         const choices = el("div", { class: "choices" });
         const why = el("p", { class: "why" });
+        why.setAttribute("role", "status");
         why.hidden = true;
 
         const order = shuffle(item.choices.map((label, i) => ({ label, good: i === item.answer })));
@@ -472,7 +527,11 @@
               ratees.push(item);
             }
             why.hidden = false;
-            why.textContent = item.why;
+            why.append(el("strong", {}, choice.good ? "Bonne réponse. " : "À revoir. "), item.why || "");
+            if (!choice.good) {
+              const lien = lienCours(item);
+              if (lien) why.append(" ", lien);
+            }
             jauge(score, faites - score, questions.length, "question");
             serie(choice.good);
             if (faites === questions.length) bilan(questions, ratees, "Les questions ratées :");
@@ -484,8 +543,7 @@
       });
     }
 
-    // Flux de cartes sans fin : on parcourt la réserve mélangée, puis on recommence en
-    // présentant d'abord les cartes marquées « À revoir ». Compteur « justes / vues » en direct.
+    // Les cartes à revoir reviennent après trois autres, même en mode toutes matières.
     function cartes(pool, mode) {
       let file = shuffle(pool);
       let vues = 0;
@@ -495,8 +553,8 @@
       poserJauge();
       jauge(0, 0, 0, "carte");
       root.appendChild(el("p", { class: "consigne-cartes" }, oral
-        ? "Explique à voix haute, en quelques phrases, comme si tu répondais au professeur. Retourne ensuite la carte : les mots surlignés sont ceux qu’il attend. Tu t’arrêtes quand tu veux."
-        : "Lis la question, réponds dans ta tête ou à l’écrit, puis retourne la carte. Sois honnête : « À revoir » est une bonne réponse. Tu t’arrêtes quand tu veux."));
+        ? "Explique à voix haute, puis compare avec les mots surlignés. « À revoir » fait revenir la carte après trois autres."
+        : "Réponds de mémoire avant de retourner la carte. « À revoir » la fait revenir après trois autres."));
       const scene = el("div");
       const revoirBloc = el("details", { class: "a-revoir" });
       const revoirTitre = el("summary", {}, "À revoir (0)");
@@ -506,6 +564,11 @@
       root.append(scene, revoirBloc);
 
       function ajouterARevoir(item) {
+        // En fin de paquet, compléter sans dupliquer les cartes encore en attente.
+        if (file.length < 3) {
+          file.push(...shuffle(pool.filter((autre) => autre !== item && !file.includes(autre))));
+        }
+        file.splice(3, 0, item);
         if (aRevoir.includes(item)) return;
         aRevoir.push(item);
         const li = el("li");
@@ -519,11 +582,7 @@
       }
 
       function prochaine() {
-        if (!file.length) {
-          // Nouveau tour : d'abord ce qui reste à revoir, puis le reste mélangé.
-          const reste = shuffle(pool.filter((item) => !aRevoir.includes(item)));
-          file = shuffle(aRevoir.slice()).concat(reste);
-        }
+        if (!file.length) file = shuffle(pool);
         return file.shift();
       }
 
@@ -538,6 +597,8 @@
         reponse.hidden = true;
         reponse.appendChild(blocReponse(item));
         if (item.why) reponse.appendChild(el("p", { class: "why" }, item.why));
+        const lien = lienCours(item);
+        if (lien) reponse.appendChild(lien);
         const actions = el("div", { class: "quiz-actions carte-actions" });
         const voir = el("button", { type: "button" }, "Retourner la carte");
         voir.addEventListener("click", () => {
@@ -560,12 +621,16 @@
           revoir.addEventListener("click", () => { serie(false); ajouterARevoir(item); suivant(); });
           actions.append(su, revoir);
           su.focus({ preventScroll: true });
+          carte.scrollIntoView({ block: "nearest" });
         });
         actions.appendChild(voir);
         carte.append(reponse, actions);
         scene.appendChild(carte);
         // Si on avait défilé pour lire la réponse précédente, remonter à la question.
-        if (vues && carte.getBoundingClientRect().top < barre.offsetHeight + 10) carte.scrollIntoView();
+        if (vues) {
+          voir.focus({ preventScroll: true });
+          carte.scrollIntoView({ block: "nearest" });
+        }
       }
 
       function suivant() {
@@ -588,11 +653,14 @@
       root.dataset.mode = mode;
       if (nouveau) nouveau.textContent = "Nouveau tirage";
       if (!pool.length) {
+        if (jaugeEl) jaugeEl.hidden = true;
         root.appendChild(el("p", { class: "note" }, "Pas encore de questions pour cette sélection."));
         return;
       }
+      if (jaugeEl) jaugeEl.hidden = false;
       if (mode === "qcm") qcm(forcees || shuffle(pool).slice(0, Math.min(size, pool.length)));
       else cartes(pool, mode);
+      if (forcees) root.scrollIntoView();
     }
 
     if (nouveau) nouveau.onclick = () => tirage();

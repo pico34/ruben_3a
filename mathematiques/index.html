@@ -8,18 +8,23 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,680&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../cahier.css?v=27" />
+  <link rel="stylesheet" href="../cahier.css?v=28" />
 </head>
 <body data-vue="complet" data-matiere="mathematiques">
   <div class="wrap">
     <header class="top">
-      <p class="kicker">Mathématiques · 3e</p>
-      <h1>Fractions, racines carrées, Pythagore, fonctions, puissances, Scratch, calcul littéral et triangles semblables</h1>
-      <p class="lede">
-        Deux cahiers : les leçons et les exercices. Les pages du 23 décembre 2026 ajoutent la lecture de scripts Scratch,
-        la double distributivité, les trois identités remarquables, la comparaison de programmes de calcul et les rappels sur les triangles semblables qui ouvrent le chapitre de Thalès.
-        Dans Complet, entraîne-toi en fin de lecture. La Synthèse rassemble les fiches à revoir et l’Extra propose d’autres applications.
-      </p>
+      <p class="kicker">Mathématiques · 3e A</p>
+      <h1>Calcul, fonctions et géométrie</h1>
+      <p class="lede">Pour chaque problème, choisis une règle, vérifie ses conditions et explique tes étapes. Refais ensuite un exemple sans regarder la solution.</p>
+      <nav class="reperes-complet" aria-label="Accès rapide au cours">
+        <a href="#fractions-et-abscisses">Fractions</a>
+        <a href="#theoreme-de-pythagore">Pythagore</a>
+        <a href="#puissances-et-exposants">Puissances</a>
+        <a href="#fonctions-images-et-antecedents">Fonctions</a>
+        <a href="#scripts-scratch">Scratch</a>
+        <a href="#identites-remarquables">Identités remarquables</a>
+        <a href="#triangles-semblables">Triangles</a>
+      </nav>
       <div class="toolbar" role="group" aria-label="Version de la lecture">
         <button type="button" data-vue="complet" aria-pressed="true">Complet</button>
         <button type="button" data-vue="synthese" aria-pressed="false">Synthèse</button>
@@ -54,7 +59,7 @@
             </li>
             <li>
               <time>Contraposée</time>
-              <p>Si l’égalité de Pythagore n’est pas vérifiée, le triangle n’est pas rectangle.</p>
+              <p>Si le carré du plus grand côté diffère de la somme des carrés des deux autres, le triangle n’est pas rectangle.</p>
             </li>
             <li>
               <time>Unités</time>
@@ -62,7 +67,7 @@
             </li>
             <li>
               <time>Fonction</time>
-              <p>Une machine de calcul transforme un nombre x (l’antécédent) en un nombre f(x) (son image). On écrit le calcul avec la lettre x, par exemple f(x) = 4x + 5.</p>
+              <p>À chaque entrée autorisée x, une fonction associe une seule image f(x). Si f(x) = 4x + 5, alors f(3) = 17 : 3 est un antécédent de 17.</p>
             </li>
             <li>
               <time>a<sup>n</sup></time>
@@ -79,8 +84,8 @@
         <article class="card">
           <h2>Puissances : l’essentiel</h2>
           <ul class="bullets">
-            <li>Définition : pour n entier positif, a<sup>n</sup> = a × a × … × a (n facteurs). On passe d’un exposant au suivant en multipliant par a ; on revient en arrière en divisant par a.</li>
-            <li>a<sup>1</sup> = a ; a<sup>0</sup> = 1 (pour tout a ≠ 0) ; a<sup>−n</sup> = 1/a<sup>n</sup>. Exemples : 7<sup>−2</sup> = 1/49 ; 5<sup>−2</sup> = 0,04 ; 2035<sup>0</sup> = 1.</li>
+            <li>Pour n entier ≥ 1, a<sup>n</sup> = a × a × … × a (n facteurs). On augmente l’exposant de 1 en multipliant par a ; si a ≠ 0, on revient en arrière en divisant par a.</li>
+            <li>a<sup>1</sup> = a. Pour a ≠ 0 : a<sup>0</sup> = 1 et a<sup>−n</sup> = 1/a<sup>n</sup>. Exemples : 7<sup>−2</sup> = 1/49 ; 5<sup>−2</sup> = 0,04 ; 2035<sup>0</sup> = 1.</li>
             <li>Signe : (−3)³ = −27 mais (−2)<sup>4</sup> = 16. Une puissance d’un nombre négatif est négative si l’exposant est impair, positive s’il est pair.</li>
             <li>Trois propriétés : a<sup>m</sup> × a<sup>p</sup> = a<sup>m + p</sup> ; a<sup>r</sup> / a<sup>s</sup> = a<sup>r − s</sup> ; (a<sup>k</sup>)<sup>n</sup> = a<sup>k × n</sup>. Exemples : 7³ × 7² = 7<sup>5</sup> ; 3<sup>5</sup>/3³ = 3² ; 9³/9<sup>5</sup> = 9<sup>−2</sup>.</li>
             <li>Puissances de dix : 10<sup>n</sup> s’écrit 1 suivi de n zéros (10<sup>4</sup> = 10 000) ; 10<sup>−n</sup> a le chiffre 1 au n-ième rang après la virgule (10<sup>−4</sup> = 0,0001).</li>
@@ -101,7 +106,7 @@
           <h2>Calcul littéral : l’essentiel</h2>
           <ul class="bullets">
             <li>Une expression littérale est un calcul dans lequel certains nombres sont écrits à l’aide de lettres. Une variable peut être remplacée par différentes valeurs ; une constante exprime une valeur particulière. Dans 2 × R × π, R est une variable et π une constante.</li>
-            <li>Deux expressions sont équivalentes lorsqu’elles donnent le même résultat pour toutes les valeurs des variables. Exemples : x + x + x = 3x ; pour la bordure du carré, n × 4 − 4, n × 2 + (n − 2) × 2 et n² − (n − 2)².</li>
+            <li>Deux expressions sont équivalentes lorsqu’elles donnent le même résultat pour toutes les valeurs admises. Exemples : x + x + x = 3x ; pour la bordure du carré (n ≥ 2), n × 4 − 4 = n × 2 + (n − 2) × 2 = n² − (n − 2)².</li>
             <li>Développer, c’est trouver un calcul équivalent écrit comme une somme sans parenthèses. Distributivité simple : k(a + b) = k × a + k × b. Exemples : 5(−a + 3b − 1,2) = −5a + 15b − 6 ; −3z(9 − 3z) = −27z + 9z².</li>
             <li>Attention aux signes : chaque terme de la parenthèse est multiplié avec son signe. −17(−2a − 0,5b) = 34a + 8,5b.</li>
             <li>+(E) = E : on supprime les parenthèses sans rien changer. −(E) = opposé de (E) : −(−5x² − 7p + 17) = 5x² + 7p − 17.</li>
@@ -121,7 +126,7 @@
         </article>
         <article class="card" data-recent>
           <h2>Fiche express : triangles semblables</h2>
-          <p>Les angles correspondants sont égaux et les côtés correspondants sont proportionnels. Pour passer du premier triangle au second, calcule k = longueur d’arrivée / longueur de départ. Si k &gt; 1, on agrandit ; si 0 &lt; k &lt; 1, on réduit.</p>
+          <p>Deux paires d’angles égaux suffisent : la somme des angles d’un triangle vaut 180°. Les côtés opposés aux angles égaux se correspondent. Le rapport k = longueur d’arrivée / longueur de départ est le même pour les trois paires : si k &gt; 1, on agrandit ; si 0 &lt; k &lt; 1, on réduit.</p>
         </article>
       </section>
       <section>
@@ -129,11 +134,11 @@
           <h2>Méthodes à retenir</h2>
           <ul class="bullets">
             <li>Calculer une longueur avec Pythagore : nommer le triangle rectangle et l’angle droit, écrire l’égalité avec les lettres, remplacer par les valeurs, calculer le carré, prendre la racine carrée, donner l’unité.</li>
-            <li>Pour un côté de l’angle droit, on fait une soustraction : hypoténuse² − autre côté².</li>
+            <li>Pour un côté de l’angle droit, soustrais les carrés puis prends la racine : longueur = √(hypoténuse² − autre côté²).</li>
             <li>Savoir si un triangle est rectangle : repérer le plus grand côté, calculer séparément son carré et la somme des carrés des deux autres, comparer, conclure avec la réciproque ou la contraposée.</li>
-            <li>Additionner des fractions : les ramener au même dénominateur, ajouter les numérateurs, garder le dénominateur, simplifier.</li>
-            <li>Diviser par un nombre revient à multiplier par son inverse. L’inverse de a/b est b/a.</li>
-            <li>Marche arrière d’une machine de calcul : partir du résultat et faire les opérations contraires, dans l’ordre inverse.</li>
+            <li>Après mise au même dénominateur, additionne ou soustrais les numérateurs selon le signe, garde le dénominateur et simplifie.</li>
+            <li>Diviser par un nombre non nul revient à multiplier par son inverse. L’inverse de a/b est b/a si a et b sont non nuls.</li>
+            <li>Marche arrière : pars du résultat et remonte les opérations dans l’ordre inverse. Attention au carré : si x² = 16, x peut valoir 4 ou −4.</li>
             <li>Trouver une écriture scientifique : placer la virgule juste après le premier chiffre non nul, puis compter de combien de rangs on l’a déplacée. Vers la gauche (grand nombre) : exposant positif ; vers la droite (petit nombre) : exposant négatif.</li>
           </ul>
         </article>
@@ -144,7 +149,7 @@
       <section>
         <article class="card">
           <span class="tag">Cahier de leçons · page 5</span>
-          <h2>Retour sur les fractions (pense-bête)</h2>
+          <h2 id="fractions-et-abscisses">Retour sur les fractions (pense-bête)</h2>
           <h3>I. Fractions et droites graduées</h3>
           <ul class="bullets">
             <li>Les fractions servent à exprimer la proportion d’une unité. Elles sont utiles pour graduer des droites. Sur la droite du cours, l’unité de référence est partagée en 7 : 1/7, 2/7… jusqu’à 7/7 = 1, puis 8/7.</li>
@@ -166,7 +171,7 @@
 
         <article class="card">
           <span class="tag">Cahier de leçons · page 7</span>
-          <h2>Racines carrées et carrés parfaits</h2>
+          <h2 id="racines-carrees">Racines carrées et carrés parfaits</h2>
           <h3>I. Définition géométrique</h3>
           <p>√a est la longueur des côtés d’un carré d’aire a. Attention : a et √a sont des valeurs positives.</p>
           <ul class="bullets">
@@ -181,7 +186,7 @@
             <div class="stat"><strong>√9 = 3</strong><span>car 3² = 9 et 3 est positif</span></div>
             <div class="stat"><strong>√0,16 = 0,4</strong><span>car 0,4² = 0,16 et 0,4 est positif</span></div>
           </div>
-          <p>Remarque : au collège, la racine carrée d’un nombre négatif n’est pas définie ; la calculatrice indique un message d’erreur. Certains nombres ne peuvent s’écrire en valeur exacte qu’avec le symbole √, car ils ne sont ni décimaux ni même des fractions (√2, √3…).</p>
+          <p>Aucun carré réel n’est strictement négatif. Pour √2 ou √3, on garde le symbole √ pour donner la valeur exacte : ces nombres ne sont pas des quotients de deux entiers.</p>
           <p class="note">Le titre du cahier est écrit « Carrée parfaits » : c’est « carrés parfaits ».</p>
           <details class="source-cahier">
             <summary>Voir le document original : les racines carrées</summary>
@@ -194,7 +199,7 @@
 
         <article class="card">
           <span class="tag">Cahier de leçons · à connaître par cœur</span>
-          <h2>La ligne des carrés</h2>
+          <h2 id="carres-parfaits">La ligne des carrés</h2>
           <p>Bande collée dans le cahier, que tu as remplie, sans erreur :</p>
           <div class="stats">
             <div class="stat"><strong>1² = 1</strong><span>2² = 4 · 3² = 9</span></div>
@@ -206,7 +211,7 @@
 
         <article class="card">
           <span class="tag">Cahier de leçons · fiche mémo</span>
-          <h2>Fiche de mémorisation : racines carrées</h2>
+          <h2 id="memo-racines-carrees">Fiche de mémorisation : racines carrées</h2>
           <p>Ce que tu as rempli sur la fiche des questions :</p>
           <ul class="bullets">
             <li>√16 ; √100 ; √1,96 ; √2500 : tu as écrit 1 (?), 10, 1,4 et 50.</li>
@@ -235,7 +240,7 @@
 
         <article class="card">
           <span class="tag">Cahier de leçons · Pythagore</span>
-          <h2>Théorème de Pythagore : modèles de rédaction</h2>
+          <h2 id="theoreme-de-pythagore">Théorème de Pythagore : modèles de rédaction</h2>
           <h3>Le théorème</h3>
           <p>Si un triangle est rectangle, alors le carré de l’hypoténuse est égal à la somme des carrés des deux autres côtés. <span class="rouge">Cette relation s’appelle « l’égalité de Pythagore ».</span></p>
           <p>Dans le triangle ARE rectangle en R, l’égalité de Pythagore s’écrit z² = x² + y², soit AE² = RE² + RA². Sur la figure, les trois carrés construits sur les côtés ont pour aires x², y² et z².</p>
@@ -268,7 +273,7 @@
           <p>On connaît les longueurs des trois côtés.</p>
           <ul class="bullets">
             <li><strong>Réciproque</strong> : si, dans un triangle, l’égalité de Pythagore est vérifiée, alors ce triangle est rectangle et le plus long côté est l’hypoténuse.</li>
-            <li><strong>Contraposée</strong> : si, dans un triangle, l’égalité de Pythagore n’est pas vérifiée, alors ce triangle ne peut pas être rectangle.</li>
+            <li><strong>Contraposée</strong> : si le carré du plus grand côté diffère de la somme des carrés des deux autres, le triangle ne peut pas être rectangle. Compare les valeurs exactes, sans arrondir.</li>
           </ul>
           <p>Méthode : citer le triangle et la méthode, repérer le plus grand côté, calculer séparément, comparer, conclure en citant le raisonnement.</p>
           <p><strong>Triangle DHB</strong> (DH = 4,1 cm, DB = 5,7 cm, HB = 7 cm). HB² = 7² = 49. DH² + DB² = 4,1² + 5,7² = 49,3. On constate que HB² ≠ DH² + DB². L’égalité de Pythagore n’est pas vérifiée : d’après la contraposée du théorème, DHB n’est pas rectangle.</p>
@@ -292,7 +297,7 @@
 
         <article class="card">
           <span class="tag">Cahier de leçons · copie notée 5/5</span>
-          <h2>Problème de l’armoire</h2>
+          <h2 id="diagonale-de-l-armoire">Problème de l’armoire</h2>
           <p>On cherche à savoir si la diagonale de l’armoire passe sous le plafond, haut de 260 cm.</p>
           <ul class="bullets">
             <li>Croquis : armoire ABCD, AB = 80 cm, BC = 250 cm, angle droit en B.</li>
@@ -305,7 +310,7 @@
 
         <article class="card">
           <span class="tag">Cahier de leçons · fiche mémo</span>
-          <h2>Fiche de mémorisation : Pythagore</h2>
+          <h2 id="memo-pythagore">Fiche de mémorisation : Pythagore</h2>
           <p class="note">La fiche des questions n’est pas remplie. Voici le corrigé imprimé collé à côté.</p>
           <ul class="bullets">
             <li>Dans un triangle rectangle, l’aire du carré construit sur l’hypoténuse est égale à la somme des aires des carrés construits sur les deux autres côtés.</li>
@@ -321,7 +326,7 @@
 
         <article class="card">
           <span class="tag">Cahier de leçons · fiche</span>
-          <h2>Grandeurs et unités</h2>
+          <h2 id="grandeurs-et-unites">Grandeurs et unités</h2>
           <ul class="bullets">
             <li>Avec des mètres on mesure des longueurs, avec des m² des aires (surfaces), avec des m³ des volumes.</li>
             <li>1 cm² est l’aire d’un carré de 1 cm de côté. 1 dm² est l’aire d’un carré de 10 cm de côté : il faut 100 cm² pour recouvrir 1 dm².</li>
@@ -357,7 +362,7 @@
 
         <article class="card">
           <span class="tag">Cahier de leçons · fiche mémo</span>
-          <h2>Fiche de mémorisation : les fractions</h2>
+          <h2 id="memo-fractions">Fiche de mémorisation : les fractions</h2>
           <p>Ce que tu as rempli :</p>
           <ul class="bullets">
             <li>Q3 : 5/7 = 15/21 ; 15/35 = 3/7.</li>
@@ -368,11 +373,11 @@
           <p class="note">Retouches signalées, question 6 (calcul de tête) : tu as écrit « −15/366 » pour (−15/11) × 33, alors que le corrigé donne −45 ; et « 9 × 3 : 6 = 4,5 » pour (6/9) × 3, alors que le corrigé donne 2. À compléter pour s’entraîner : la question 6 c et les questions 1, 2 et 7.</p>
           <h3>Le corrigé de la fiche</h3>
           <ul class="bullets">
-            <li>Une fraction est supérieure à l’unité quand le numérateur est supérieur au dénominateur. Exemple : une partie hachurée qui représente 4/3 du rectangle de référence.</li>
+            <li>Si le dénominateur est strictement positif, la fraction est supérieure à 1 quand le numérateur dépasse le dénominateur. Exemple : 4/3 &gt; 3/3 = 1.</li>
             <li>On obtient une fraction égale en multipliant ou en divisant le numérateur ET le dénominateur par un même nombre différent de 0.</li>
             <li>5/7 = (5 × 3)/(7 × 3) = 15/21 ; 15/35 = (15 ÷ 5)/(35 ÷ 5) = 3/7 ; 12/20 = 3/5 ; −18/45 = −2/5.</li>
             <li>Calcul de tête : (−15/11) × 33 = −15 × 3 = −45 ; (6/9) × 3 = 18 : 9 = 2 ; −15 × (−28/7) = −15 × (−4) = 60.</li>
-            <li>Ajouter ou soustraire des fractions : 1. les ramener au même dénominateur ; 2. ajouter les numérateurs ; 3. conserver le dénominateur ; 4. simplifier.</li>
+            <li>Ajouter ou soustraire des fractions : 1. les ramener au même dénominateur ; 2. ajouter ou soustraire les numérateurs selon l’opération ; 3. conserver le dénominateur ; 4. simplifier si possible.</li>
             <li>3/4 + 2/3 = 9/12 + 8/12 = 17/12 ; −5/14 + 7/6 = −15/42 + 49/42 = 34/42 = 17/21.</li>
             <li>7/8 − 3/2 = 7/8 − 12/8 = −5/8 ; −6/15 − 7/10 = −12/30 − 21/30 = −33/30 = −11/10.</li>
           </ul>
@@ -380,9 +385,9 @@
 
         <article class="card">
           <span class="tag">Cahier de leçons · fiche Puissances · page 1</span>
-          <h2>Puissances d’un nombre relatif : a<sup>n</sup></h2>
+          <h2 id="puissances-et-exposants">Puissances d’un nombre relatif : a<sup>n</sup></h2>
           <h3>Définition</h3>
-          <p>Pour un nombre relatif a et un entier n positif, a<sup>n</sup> est le produit de n facteurs égaux à a : a<sup>n</sup> = a × a × … × a. Le nombre n est l’<strong>exposant</strong>. La fiche présente une échelle d’exposants, de −3 à 3 : on passe d’une case à la suivante en <strong>multipliant par a</strong> (vers la droite, × a) ou en <strong>divisant par a</strong> (vers la gauche, : a).</p>
+          <p>Pour un nombre relatif a et un entier n ≥ 1, a<sup>n</sup> est le produit de n facteurs égaux à a : a<sup>n</sup> = a × a × … × a. Le nombre n est l’<strong>exposant</strong>. Sur l’échelle de −3 à 3, avec a ≠ 0, on avance d’une case en <strong>multipliant par a</strong> et on recule d’une case en <strong>divisant par a</strong>.</p>
           <div class="stats">
             <div class="stat"><strong>a³ = a × a × a</strong><span>a² = a × a · a<sup>1</sup> = a</span></div>
             <div class="stat"><strong>a<sup>0</sup> = 1</strong><span>la case du milieu, encadrée en rouge</span></div>
@@ -408,7 +413,7 @@
 
         <article class="card">
           <span class="tag">Cahier de leçons · fiche Puissances · page 1</span>
-          <h2>Manipuler les puissances</h2>
+          <h2 id="calculs-sur-les-puissances">Manipuler les puissances</h2>
           <p>Les trois propriétés encadrées sur la fiche, valables pour a ≠ 0 et des exposants entiers relatifs :</p>
           <div class="stats">
             <div class="stat"><strong>a<sup>m</sup> × a<sup>p</sup> = a<sup>m + p</sup></strong><span>un produit : on ajoute les exposants</span></div>
@@ -429,7 +434,7 @@
 
         <article class="card">
           <span class="tag">Cahier de leçons · fiche Puissances · page 2</span>
-          <h2>Puissances de dix, préfixes et écriture scientifique</h2>
+          <h2 id="puissances-de-dix-et-ecriture-scientifique">Puissances de dix, préfixes et écriture scientifique</h2>
           <h3>Cas particulier : les puissances de dix</h3>
           <div class="stats">
             <div class="stat"><strong>10<sup>1</sup> = 10</strong><span>10² = 100 · 10³ = 1 000 · 10<sup>4</sup> = 10 000</span></div>
@@ -461,7 +466,7 @@
             <li>Électronique : 1 Go = 1 gigaoctet = 10<sup>9</sup> octets = 1 000 000 000 octets.</li>
             <li>Masse d’une cellule : 1 ng = 1 nanogramme = 10<sup>−9</sup> g = 0,000 000 001 g.</li>
             <li>Représentation d’un octet : 8 bits numérotés de 7 à 0, qui valent 128, 64, 32, 16, 8, 4, 2 et 1 (les puissances de 2, de 2<sup>7</sup> à 2<sup>0</sup>). L’octet de la fiche, 1 0 0 0 1 0 1 0, vaut 128 + 8 + 2 = 138.</li>
-            <li>Les dimensions dans l’Univers : un atome mesure environ 10<sup>−10</sup> m, son noyau 10<sup>−15</sup> m, l’électron et les quarks sont de l’ordre de 10<sup>−18</sup> m. Ce sont les mêmes ordres de grandeur que dans le cours de physique-chimie.</li>
+            <li>Ordres de grandeur en physique-chimie : pour l’atome, 10<sup>−10</sup> m ; pour son noyau, 10<sup>−15</sup> m. Leur rapport vaut 10<sup>−10 − (−15)</sup> = 10<sup>5</sup> = 100 000.</li>
           </ul>
           <h3>Écriture scientifique</h3>
           <p>N’importe quel nombre décimal positif non nul peut s’écrire <strong>a × 10<sup>k</sup></strong>, avec <strong>1 ≤ a &lt; 10</strong> et k un entier relatif (ce que tu as écrit en jaune sur la fiche).</p>
@@ -482,7 +487,7 @@
 
         <article class="card" data-recent>
           <span class="tag">Cahier de leçons · fiche d’algorithmique</span>
-          <h2>Scratch : du programme au script</h2>
+          <h2 id="scripts-scratch">Scratch : du programme au script</h2>
           <p>Un <strong>algorithme</strong> est une suite ordonnée d’instructions pour accomplir une tâche. Suivre une recette, construire une figure, piloter un robot ou exécuter un programme de calcul, c’est suivre un algorithme. Dans Scratch, on assemble des blocs pour former un <strong>script</strong>.</p>
           <h3>Suivre un tracé</h3>
           <p>Le lutin se déplace sur la scène. Son centre a pour coordonnées (0 ; 0). L’abscisse x augmente vers la droite, de −240 à 240 ; l’ordonnée y augmente vers le haut, de −180 à 180.</p>
@@ -499,7 +504,7 @@
 
         <article class="card" data-recent>
           <span class="tag">Cahier de leçons · page 12</span>
-          <h2>Les calculs littéraux : modéliser une situation</h2>
+          <h2 id="expressions-litterales">Les calculs littéraux : modéliser une situation</h2>
           <h3>1) Rappels, généralités</h3>
           <ul class="bullets">
             <li>Une expression littérale est <strong>un calcul</strong> dans lequel certains nombres sont écrits à l’aide de lettres.</li>
@@ -516,7 +521,7 @@
           <p>Définition : deux expressions sont <strong>équivalentes</strong> lorsque l’on est sûr qu’elles donnent le même résultat, pour toutes les valeurs de la (ou des) variable(s).</p>
           <ul class="bullets">
             <li>Premier exemple : x + x + x = 3x.</li>
-            <li>Avec les carrés bordés (document collé dans le cahier) : dans l’activité, on a vu que le nombre de carreaux sur la bordure d’un carré de n carreaux de côté peut s’exprimer de plusieurs façons. Les expressions suivantes sont équivalentes : n × 4 − 4 ; n × 2 + (n − 2) × 2 ; n² − (n − 2)².</li>
+            <li>Pour un carré de n carreaux de côté (n ≥ 2), on compte les carreaux de la bordure de trois façons équivalentes : n × 4 − 4 ; n × 2 + (n − 2) × 2 ; n² − (n − 2)². Dans la première, on retire les quatre coins comptés deux fois.</li>
           </ul>
           <figure class="figure schema">
             <img src="carre-borde.svg" alt="Carré de n carreaux de côté, ici n = 9. Les deux rangées horizontales de la bordure comptent chacune n carreaux et les deux bandes verticales, sans les coins, n − 2 chacune." width="520" />
@@ -527,7 +532,7 @@
 
         <article class="card" data-recent>
           <span class="tag">Cahier de leçons · page 13 · fiche méthode</span>
-          <h2>Fiche méthode : développer avec la distributivité simple</h2>
+          <h2 id="distributivite-simple">Fiche méthode : développer avec la distributivité simple</h2>
           <p><strong>Développer</strong>, c’est trouver un calcul équivalent à une expression, écrit comme une somme sans parenthèses (la phrase que tu as complétée en haut de la fiche).</p>
           <p>Je reconnais un produit <strong>E × F</strong>, avec E = k et F = (a + b). Rappel, la distributivité simple : <strong>k(a + b) = k × a + k × b</strong>. De gauche à droite, on développe. La fiche le dit avec humour : « Pour une fois, c’est le facteur qu’on distribue ! »</p>
           <h3>Les exemples de la fiche et leurs tableaux</h3>
@@ -556,7 +561,7 @@
 
         <article class="card" data-recent>
           <span class="tag">Cahier de leçons · page 13 · fiche méthode</span>
-          <h2>Fiche méthode : je reconnais +(E) ou −(E)</h2>
+          <h2 id="signes-et-parentheses">Fiche méthode : je reconnais +(E) ou −(E)</h2>
           <h3>Deux rappels</h3>
           <ul class="bullets">
             <li>Deux nombres sont <strong>opposés</strong> si leur somme est égale à zéro : a + (opposé de a) = a + (−a) = 0.</li>
@@ -580,7 +585,7 @@
 
         <article class="card" data-recent>
           <span class="tag">Cahier de leçons · fiche méthode III</span>
-          <h2>Développer par double distributivité</h2>
+          <h2 id="double-distributivite">Développer par double distributivité</h2>
           <p>Quand les deux facteurs sont des sommes, multiplie chaque terme du premier facteur par chaque terme du second. Dans un tableau à deux lignes et deux colonnes, chaque case contient un produit.</p>
           <p><strong>(a + b)(g + h) = ag + ah + bg + bh</strong></p>
           <h3>Exemple de la fiche : (5x + 3)(2x − 1)</h3>
@@ -594,7 +599,7 @@
 
         <article class="card" data-recent>
           <span class="tag">Cahier de leçons · fiche méthode III</span>
-          <h2>Reconnaître les trois identités remarquables</h2>
+          <h2 id="identites-remarquables">Reconnaître les trois identités remarquables</h2>
           <p>Une identité est une égalité vraie pour toutes les valeurs des lettres. Pour retrouver ces trois formules, écris les quatre produits de la double distributivité et observe les deux termes en ab.</p>
           <h3>1. Carré d’une somme</h3>
           <p>(a + b)² = (a + b)(a + b) = a² + ab + ab + b² = <strong>a² + 2ab + b²</strong>.</p>
@@ -613,7 +618,7 @@
 
         <article class="card" data-recent>
           <span class="tag">Cahier de leçons · propriétés IV</span>
-          <h2>Démontrer ou réfuter une conjecture</h2>
+          <h2 id="preuve-et-contre-exemple">Démontrer ou réfuter une conjecture</h2>
           <p>Une <strong>conjecture</strong> est une affirmation qu’on pense vraie mais qu’on n’a pas encore prouvée. Deux programmes de calcul donnent-ils toujours le même résultat pour un même nombre de départ x ?</p>
           <h3>Prouver pour tout x</h3>
           <p>Pour les expressions polynomiales étudiées ici, la forme développée et réduite est unique, à l’ordre des termes près. Développe chaque programme séparément :</p>
@@ -628,7 +633,7 @@
 
         <article class="card" data-recent>
           <span class="tag">Cahier de leçons · théorème de Thalès · I. Rappels</span>
-          <h2>Reconnaître deux triangles semblables</h2>
+          <h2 id="triangles-semblables">Reconnaître deux triangles semblables</h2>
           <p>Deux triangles sont <strong>semblables</strong> si leurs trois angles ont deux à deux la même mesure. On peut aussi les reconnaître en vérifiant que les longueurs de leurs trois côtés correspondants sont proportionnelles.</p>
           <p>Repère d’abord les sommets qui se correspondent grâce aux angles égaux. Les côtés opposés à ces angles se correspondent aussi. Compare les longueurs dans la même unité et toujours dans le même sens.</p>
           <p>Le coefficient <strong>k = longueur d’arrivée / longueur de départ</strong> est le même pour les trois paires. Si k &gt; 1, c’est un agrandissement ; si 0 &lt; k &lt; 1, une réduction ; si k = 1, les longueurs sont conservées.</p>
@@ -643,7 +648,7 @@
       <section>
         <article class="card">
           <span class="tag">Cahier d’exercices · 2026-2027</span>
-          <h2>Questions du jour : conversions</h2>
+          <h2 id="exercices-de-conversion">Questions du jour : conversions</h2>
           <h3>Q1. Unités de temps</h3>
           <p>Tes réponses, justes : 1 jour = 24 h ; 1 h = 3 600 s ; 1 jour = 86 400 s ; 1 min = 60 s ; 1 h = 60 min ; 1 semaine = 7 jours ; 1 mois ≈ 4 semaines ; 1 année non bissextile = 12 mois = 52 semaines (environ) = 365 jours.</p>
           <h3>Q2. Longueurs</h3>
@@ -690,8 +695,8 @@
 
         <article class="card">
           <span class="tag">Cahier d’exercices · fiche</span>
-          <h2>Notion de fonction</h2>
-          <p>Une machine effectue une suite de calculs à partir de n’importe quel nombre. Le nombre d’entrée x est l’<strong>antécédent</strong> ; le résultat f(x) est l’<strong>image</strong> (tes notes sur la fiche).</p>
+          <h2 id="fonctions-images-et-antecedents">Notion de fonction</h2>
+          <p>Pour chaque entrée autorisée x, la machine donne une seule <strong>image</strong> f(x). Si f(x) = y, alors x est un <strong>antécédent</strong> de y. Un nombre peut avoir zéro, un ou plusieurs antécédents.</p>
           <h3>Q1. Multiplier par 4, puis ajouter 5</h3>
           <p>f(0) = 0 × 4 + 5 = 5 ; f(3) = 12 + 5 = 17 ; f(2,5) = 10 + 5 = 15. Donc f(x) = x × 4 + 5.</p>
           <h3>Q2. Ajouter 7, multiplier par 3, soustraire 1</h3>
@@ -728,7 +733,7 @@
 
         <article class="card">
           <span class="tag">Cahier d’exercices · problèmes</span>
-          <h2>Quelques problèmes numériques</h2>
+          <h2 id="proportions-et-nombres-decimaux">Quelques problèmes numériques</h2>
           <p><strong>Problème 1.</strong> Un basketteur réussit 8 tirs sur 10, un autre 16 sur 20. Ta réponse : les deux ont la même réussite, car en multipliant par 2 pour le premier, on obtient 16 sur 20.</p>
           <p><strong>Problème 2.</strong> La fraction est-elle un nombre décimal ?</p>
           <ul class="bullets">
@@ -747,7 +752,7 @@
 
         <article class="card">
           <span class="tag">Cahier d’exercices · page 8</span>
-          <h2>Approche 1 : calculs avec des fractions</h2>
+          <h2 id="calculs-avec-des-fractions">Approche 1 : calculs avec des fractions</h2>
           <ul class="bullets">
             <li>Propriété 1 : dans un calcul en ligne, la multiplication et la division sont prioritaires devant les additions et soustractions.</li>
             <li>Propriété 2 : a/b = (k × a)/(k × b), avec b ≠ 0 et k ≠ 0.</li>
@@ -755,15 +760,15 @@
             <li>Propriété 4 : un multiple commun de deux entiers m et n est un nombre qui est à la fois dans la table de m et dans celle de n.</li>
             <li>Propriété 5 : (a/b) × (c/d) = (a × c)/(b × d), avec b ≠ 0 et d ≠ 0.</li>
             <li>Propriété 6 : le nombre a/b a pour inverse b/a (a et b non nuls).</li>
-            <li>Propriété 7 : diviser par un nombre équivaut à multiplier par son inverse.</li>
-            <li>Rappel : a/b = a : b.</li>
+            <li>Propriété 7 : diviser par un nombre non nul équivaut à multiplier par son inverse.</li>
+            <li>Rappel : a/b = a : b, avec b ≠ 0.</li>
           </ul>
           <p class="note">Travail à faire : calculer A = (5/6 + 5/2 × 1/4) / (2/3 × 7/3) en indiquant la propriété utilisée à chaque étape. Pas encore fait dans le cahier.</p>
         </article>
 
         <article class="card">
           <span class="tag">Cahier d’exercices · automatismes</span>
-          <h2>Calculer une longueur avec Pythagore</h2>
+          <h2 id="longueurs-avec-pythagore">Calculer une longueur avec Pythagore</h2>
           <h3>Exercice 1 : tout est juste</h3>
           <ul class="bullets">
             <li>Exemple : ?² = 8² + 6² = 100, ? = 10.</li>
@@ -794,7 +799,7 @@
 
         <article class="card">
           <span class="tag">Cahier d’exercices · questions du jour</span>
-          <h2>Vers le calcul littéral</h2>
+          <h2 id="programmes-et-calcul-litteral">Vers le calcul littéral</h2>
           <p>Programme A : choisir un nombre, lui ajouter 8, élever le résultat au carré. C’est la fonction f. Programme B : choisir un nombre, lui soustraire 7, élever au carré. C’est la fonction g.</p>
           <ul class="bullets">
             <li>Image de 5 : f(5) = 13² = 169 ; g(5) = (−2)² = 4.</li>
@@ -857,7 +862,7 @@
       <section>
         <article class="card">
           <span class="tag">Extra · Pythagore</span>
-          <h2>Un théorème très ancien</h2>
+          <h2 id="triplets-pythagoriciens">Un théorème très ancien</h2>
           <ul class="bullets">
             <li>Pythagore est un savant grec du VIe siècle avant J.-C. Mais la relation était connue bien avant lui : une tablette babylonienne d’environ 1800 avant J.-C., appelée Plimpton 322, contient des listes de nombres qui la vérifient.</li>
             <li>Triplets pythagoriciens : trois entiers qui vérifient l’égalité. Les plus connus : 3, 4, 5 (9 + 16 = 25) ; 5, 12, 13 ; 8, 15, 17. En multipliant un triplet par un même nombre, on en obtient un autre : 6, 8, 10.</li>
@@ -868,19 +873,19 @@
 
         <article class="card">
           <span class="tag">Extra · racines carrées</span>
-          <h2>Règles utiles et nombres irrationnels</h2>
+          <h2 id="racines-et-irrationnels">Règles utiles et nombres irrationnels</h2>
           <ul class="bullets">
             <li>Pour a et b positifs : √(a × b) = √a × √b. Exemple : √(4 × 9) = √36 = 6 = 2 × 3.</li>
             <li>Mais pas pour une somme : √(a + b) n’est en général pas égal à √a + √b, comme le montre la fiche avec 9 et 16.</li>
             <li>Carrés parfaits à connaître aussi : 13² = 169, 14² = 196, 15² = 225, 20² = 400, 25² = 625.</li>
-            <li>√2 ≈ 1,414 n’est ni entier, ni décimal, ni même une fraction : c’est un nombre irrationnel. Ses chiffres après la virgule ne s’arrêtent jamais et ne se répètent pas. Les Grecs l’ont découvert en cherchant la diagonale d’un carré de côté 1.</li>
+            <li>√2 est irrationnel : il ne peut pas s’écrire comme une fraction de deux entiers. Son écriture décimale est infinie et ne devient jamais périodique, contrairement à 1/3 = 0,333… Le nombre décimal 1,414 n’est qu’un arrondi de √2.</li>
             <li>Encadrer une racine : 6² = 36 et 7² = 49, donc √40 est entre 6 et 7.</li>
           </ul>
         </article>
 
         <article class="card">
           <span class="tag">Extra · nombres</span>
-          <h2>Les familles de nombres</h2>
+          <h2 id="familles-de-nombres">Les familles de nombres</h2>
           <ul class="bullets">
             <li>Entiers naturels (0, 1, 2…), entiers relatifs (… −2, −1, 0, 1…), décimaux (2,75 ; −0,4), rationnels (les fractions, comme 1/3), puis irrationnels (√2, π).</li>
             <li>Chacune des quatre premières familles contient la précédente (les irrationnels, eux, sont justement les nombres qui ne sont pas des fractions) : un entier est aussi un décimal, un décimal est aussi une fraction (2,75 = 275/100).</li>
@@ -890,7 +895,7 @@
 
         <article class="card">
           <span class="tag">Extra · fonctions et calcul littéral</span>
-          <h2>Écrire et réduire</h2>
+          <h2 id="ecrire-et-reduire">Écrire et réduire</h2>
           <ul class="bullets">
             <li>On note aussi une fonction f : x ↦ 4x + 5, qui se lit « f est la fonction qui à x associe 4x + 5 ».</li>
             <li>Un nombre a une seule image, mais une image peut avoir plusieurs antécédents, comme 9 avec la fonction g du cahier.</li>
@@ -903,7 +908,7 @@
 
         <article class="card" data-recent>
           <span class="tag">Extra · calcul littéral</span>
-          <h2>Vérifier un développement : bordure, signes et essais</h2>
+          <h2 id="verifier-un-developpement">Vérifier un développement : bordure, signes et essais</h2>
           <ul class="bullets">
             <li>Exemple : (x + 3)(x + 5) = x² + 5x + 3x + 15 = x² + 8x + 15. Avec des signes : (2x − 3)(x + 4) = 2x² + 8x − 3x − 12 = 2x² + 5x − 12.</li>
             <li>Pourquoi les trois expressions de la bordure comptent la même chose : n × 4 − 4, ce sont quatre côtés de n carreaux, moins les quatre coins comptés deux fois ; n × 2 + (n − 2) × 2, ce sont deux côtés entiers et deux côtés sans leurs coins ; n² − (n − 2)², c’est le grand carré moins le carré blanc du milieu.</li>
@@ -917,21 +922,21 @@
 
         <article class="card" data-recent>
           <span class="tag">Extra · identités remarquables</span>
-          <h2>Calculer de tête autour d’un nombre rond</h2>
+          <h2 id="calcul-mental-et-identites">Calculer de tête autour d’un nombre rond</h2>
           <p>48 et 52 sont à la même distance de 50. Leur produit vaut (50 − 2)(50 + 2) = 50² − 2² = 2 500 − 4 = <strong>2 496</strong>.</p>
           <p>Pour 48², les deux facteurs sont du même côté de 50. Cette fois, il faut le double produit : (50 − 2)² = 2 500 − 200 + 4 = <strong>2 304</strong>.</p>
         </article>
 
         <article class="card" data-recent>
           <span class="tag">Extra · Scratch et triangles semblables</span>
-          <h2>Tracer le même triangle à deux échelles</h2>
+          <h2 id="triangles-et-echelles-scratch">Tracer le même triangle à deux échelles</h2>
           <p>Stylo en position d’écriture, répète trois fois « avancer de 40 pas ; tourner de 120° dans le sens horaire ». Le lutin fait un tour complet (3 × 120° = 360°) et trace un triangle équilatéral. L’angle intérieur mesure 180° − 120° = 60°.</p>
           <p>Remplace 40 par 60 sans changer les rotations. Les triangles sont semblables : k = 60/40 = 1,5. Le périmètre passe de 120 à 180 pas car chaque longueur est multipliée par 1,5. Les angles, eux, ne changent pas.</p>
         </article>
 
         <article class="card">
           <span class="tag">Extra · unités</span>
-          <h2>Raccourcis de conversion</h2>
+          <h2 id="raccourcis-de-conversion">Raccourcis de conversion</h2>
           <div class="stats">
             <div class="stat"><strong>× 3,6</strong><span>m/s → km/h</span></div>
             <div class="stat"><strong>× 100</strong><span>d’une unité d’aire à l’unité juste plus petite</span></div>
@@ -947,7 +952,7 @@
 
         <article class="card">
           <span class="tag">Extra · puissances</span>
-          <h2>Pièges et repères sur les puissances</h2>
+          <h2 id="pieges-des-puissances">Pièges et repères sur les puissances</h2>
           <ul class="bullets">
             <li>Priorités : (−3)² = (−3) × (−3) = 9, mais −3² = −(3 × 3) = −9. Sans parenthèses, l’exposant ne porte que sur le 3, et le signe moins reste devant. La calculatrice applique la même règle.</li>
             <li>Signe d’une puissance d’un nombre négatif : avec un exposant pair, les signes moins vont par paires et le résultat est positif, (−2)<sup>4</sup> = 16 ; avec un exposant impair, il en reste un, (−3)³ = −27. Même chose pour les exposants négatifs : (−3)<sup>−4</sup> = 1/81, mais (−2)<sup>−3</sup> = 1/(−8) = −0,125.</li>
@@ -980,6 +985,6 @@
     </footer>
   </div>
 
-  <script src="../cahier.js?v=27"></script>
+  <script src="../cahier.js?v=28"></script>
 </body>
 </html>

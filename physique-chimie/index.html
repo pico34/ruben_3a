@@ -8,21 +8,22 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,680&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../cahier.css?v=27" />
+  <link rel="stylesheet" href="../cahier.css?v=28" />
 </head>
 <body data-vue="complet" data-matiere="physique-chimie">
   <div class="wrap">
     <header class="top">
-      <p class="kicker">Physique-chimie · 3e · Parties I et II</p>
-      <h1>La matière, puis l’énergie</h1>
-      <p class="lede">
-        Partie I, « Organisation et transformation de la matière » : trois chapitres sont dans le cahier, la masse volumique, l’atome, puis les molécules et la réaction chimique.
-        Partie II, « L’énergie, ses transferts et ses conversions » : le chapitre 4, l’énergie cinétique et l’énergie potentielle.
-        Autour du chapitre 2 s’ajoutent les pages du manuel sur le chapitre 9 (« Des atomes aux ions ») et sur le chapitre 13 (« Le noyau atomique »).
-        La lecture complète reprend les expériences et les calculs du cahier. La synthèse garde les formules et les résultats.
-        <strong>23 décembre 2026 · Chapitre 4 :</strong> compare les énergies de trois véhicules, construis une chaîne énergétique et retrouve une vitesse à partir d’une énergie.
-        La vue Complet reprend les deux feuilles de classe ; la vue Extra propose cinq exercices originaux avec corrigés à déplier.
-      </p>
+      <p class="kicker">Physique-chimie · 3e A</p>
+      <h1>Matière et énergie</h1>
+      <p class="lede">Comment identifier une matière, décrire une réaction ou calculer une vitesse ? Repère les données utiles et vérifie les unités avant de calculer.</p>
+      <nav class="reperes-complet" aria-label="Accès rapide au cours">
+        <a href="#masse-volumique">Masse volumique</a>
+        <a href="#structure-de-l-atome">Atomes</a>
+        <a href="#de-l-atome-a-l-ion">Ions</a>
+        <a href="#equilibrer-une-equation-chimique">Réactions</a>
+        <a href="#energie-cinetique">Énergie</a>
+        <a href="#bilan-energetique-et-vitesse">Vitesse</a>
+      </nav>
       <div class="toolbar" role="group" aria-label="Version de la lecture">
         <button type="button" data-vue="complet" aria-pressed="true">Complet</button>
         <button type="button" data-vue="synthese" aria-pressed="false">Synthèse</button>
@@ -33,8 +34,8 @@
     <div class="vue-synthese">
       <section>
         <article class="card">
-          <h2>Chapitre 1 — La masse volumique</h2>
-          <p class="note">ρ = m / V. Masse en g, volume en mL, masse volumique en g/mL. Pour l’eau, 1 g/mL : c’est une convention, le gramme a été défini comme la masse d’un centimètre cube d’eau.</p>
+          <h2 id="synthese-masse-volumique">Chapitre 1 — La masse volumique</h2>
+          <p class="note">ρ = m / V, donc m = ρ × V et V = m / ρ. Masse en g, volume en mL, masse volumique en g/mL. Pour l’eau liquide, on retient ρ ≈ 1 g/mL.</p>
           <ol class="timeline">
             <li>
               <time>Eau</time>
@@ -50,7 +51,7 @@
             </li>
             <li>
               <time>Laiton</time>
-              <p>Volume déplacé : 16 − 12,5 = 3,5 mL. Masse 23,5 g. ρ = 23,5 / 3,5 ≈ 6,71 g/mL.</p>
+              <p>D’après le schéma : V = 16 − 12,5 = 3,5 mL. Avec 23,5 g, on trouve ρ ≈ 6,71 g/mL, loin des 8,5 g/mL habituels du laiton. Mesures à vérifier.</p>
             </li>
           </ol>
         </article>
@@ -59,8 +60,8 @@
         <article class="card">
           <h2>Chapitre 2 — L’atome</h2>
           <ul class="bullets">
-            <li>La matière est faite d’atomes. Des atomes liés ensemble forment une molécule.</li>
-            <li>Un atome : un noyau, et des électrons qui gravitent autour. Entre les deux, du vide. Structure lacunaire.</li>
+            <li>Une molécule est un groupe électriquement neutre d’au moins deux atomes liés entre eux.</li>
+            <li>Un atome possède un noyau minuscule entouré d’un nuage d’électrons. Il est essentiellement constitué de vide : sa structure est lacunaire.</li>
             <li>Dans le noyau : protons, charge +, et neutrons, sans charge. Les électrons ont une charge −.</li>
             <li>Un atome est électriquement neutre : autant de protons que d’électrons.</li>
             <li>Z est le numéro atomique, le nombre de protons. A est le nombre de masse, protons + neutrons. N = A − Z.</li>
@@ -73,16 +74,16 @@
         <article class="card">
           <h2>Manuel, chapitre 9 — Des atomes aux ions</h2>
           <ol class="timeline">
-            <li><time>1897</time><p>Thomson et Perrin mettent en évidence l’électron, de charge négative. Modèle de Thomson : un « pudding », pâte positive avec des électrons dedans.</p></li>
-            <li><time>Perrin</time><p>Modèle planétaire : des électrons qui gravitent autour d’un noyau central positif.</p></li>
-            <li><time>Rutherford</time><p>Il montre qu’il y a du vide entre le noyau et les électrons. Le modèle de Perrin est confirmé.</p></li>
+            <li><time>Thomson</time><p>Il découvre l’électron en 1897, puis propose le modèle du « pudding » : des électrons négatifs dans une pâte positive.</p></li>
+            <li><time>Perrin</time><p>Dans son modèle planétaire, les électrons tournent autour d’un centre positif.</p></li>
+            <li><time>Rutherford</time><p>En 1911, il conclut que la charge positive se concentre dans un noyau minuscule. Cela ne prouve pas que les électrons suivent des orbites.</p></li>
           </ol>
           <ul class="bullets">
             <li>Un atome mesure environ 10<sup>−10</sup> m = 0,1 nm. Il est électriquement neutre.</li>
             <li>Z indique le nombre de charges positives du noyau. Dans un atome neutre, il y a autant d’électrons.</li>
             <li>Un ion est un atome, ou un groupe d’atomes, qui a perdu ou gagné un ou plusieurs électrons. Perdus : ion positif, un cation. Gagnés : ion négatif, un anion.</li>
             <li>Formule d’un ion : le symbole, avec la charge en exposant. Mg<sup>2+</sup>, Cl<sup>−</sup>, Na<sup>+</sup>.</li>
-            <li>Les ions rendent une solution conductrice. Une solution est neutre : s’il y a des cations, il y a aussi des anions.</li>
+            <li>Les ions mobiles transportent le courant. La solution reste électriquement neutre : les charges des cations et des anions se compensent.</li>
             <li>On identifie un ion par un test caractéristique sur un échantillon : un réactif forme un précipité caractéristique.</li>
           </ul>
         </article>
@@ -103,8 +104,8 @@
           <h2>Chapitre 3 — Les molécules et la réaction chimique</h2>
           <ul class="bullets">
             <li>Une molécule est formée d’au moins deux atomes reliés par des liaisons chimiques. On la représente par une formule et un modèle moléculaire.</li>
-            <li>Dans une réaction chimique, les atomes se réarrangent mais ne disparaissent pas. On écrit : réactifs → produits, séparés par des +. L’équation doit être équilibrée : mêmes atomes, en même nombre, des deux côtés.</li>
-            <li>Conservation de la masse (Lavoisier) : la masse des réactifs disparus est égale à la masse des produits formés. « Rien ne se perd, rien ne se crée, tout se transforme. »</li>
+            <li>Réactifs → produits. Pour conserver le nombre d’atomes de chaque élément, ajuste les coefficients devant les formules, jamais les indices dans les formules.</li>
+            <li>Conservation de la masse (Lavoisier) : masse des réactifs consommés = masse des produits formés, gaz compris.</li>
           </ul>
           <p>Combustion complète du carbone : <strong>C + O<sub>2</sub> → CO<sub>2</sub></strong>.</p>
           <p>Combustion du pentane : <strong>C<sub>5</sub>H<sub>12</sub> + <span class="rouge">8</span> O<sub>2</sub> → <span class="rouge">5</span> CO<sub>2</sub> + <span class="rouge">6</span> H<sub>2</sub>O</strong>. Les coefficients en rouge équilibrent l’équation.</p>
@@ -117,10 +118,10 @@
           <ul class="bullets">
             <li>Énergie cinétique : l’énergie qu’un système possède du fait de son mouvement. <strong>E<sub>c</sub> = ½ × m × v<sup>2</sup></strong>.</li>
             <li>Elle est proportionnelle à la masse et au carré de la vitesse : doubler la vitesse fait quadrupler l’énergie cinétique.</li>
-            <li>Quand un véhicule freine, son énergie cinétique se transforme en énergie thermique au niveau des freins.</li>
-            <li>Énergie potentielle : l’énergie de position d’un objet placé en altitude. <strong>E<sub>p</sub> = m × g × h</strong>, avec g = 9,81 N/kg, parfois arrondi à 10 N/kg. Plus l’altitude et la masse sont grandes, plus elle est grande.</li>
+            <li>Sur le plat, les freins à friction convertissent en énergie thermique la part d’énergie cinétique qu’ils font perdre au véhicule.</li>
+            <li>Énergie potentielle de pesanteur : <strong>E<sub>p</sub> = m × g × h</strong>. Mesure h depuis le niveau choisi comme zéro. Sur Terre, g ≈ 9,81 N/kg, parfois arrondi à 10 N/kg.</li>
             <li>Énergie mécanique : la somme des deux. <strong>E<sub>m</sub> = E<sub>c</sub> + E<sub>p</sub></strong>.</li>
-            <li>Chute libre, sans frottements : l’altitude diminue, donc E<sub>p</sub> diminue ; la vitesse augmente, donc E<sub>c</sub> augmente. L’énergie potentielle est convertie en énergie cinétique, et l’énergie mécanique reste constante : elle se conserve.</li>
+            <li>En chute libre, seul le poids agit : l’énergie mécanique se conserve. Pendant la descente, l’énergie potentielle diminue et l’énergie cinétique augmente d’autant.</li>
             <li>Vitesses : de km/h à m/s, on divise par 3,6 ; de m/s à km/h, on multiplie par 3,6.</li>
           </ul>
         </article>
@@ -141,16 +142,16 @@
       <section>
         <article class="card">
           <span class="tag">Chapitre 1 · définition</span>
-          <h2>La masse volumique</h2>
+          <h2 id="masse-volumique">La masse volumique</h2>
           <p>La masse volumique ρ d’un échantillon est le quotient de sa masse m par le volume V qu’il occupe.</p>
           <p><strong>ρ = m / V</strong>, avec ρ en g/mL, m en g, V en mL.</p>
-          <p>À savoir : ρ<sub>eau</sub> = 1 g/cm³. Un centimètre cube d’eau a une masse de 1 g. Ce n’est pas une coïncidence, c’est une convention.</p>
+          <p>À retenir : 1 mL = 1 cm³ exactement. Pour l’eau liquide, ρ<sub>eau</sub> ≈ 1 g/cm³ : c’est une valeur approchée, car la masse volumique varie avec la température.</p>
           <p>Expérience du cours : on mesure la masse de deux solides de même volume. Les masses sont différentes. Interprétation : la masse par unité de volume est caractéristique d’une substance. Sur le document, les balances affichent 172,5 g et 210,7 g.</p>
         </article>
 
         <article class="card">
           <span class="tag">Chapitre 1 · liquides</span>
-          <h2>Eau et huile</h2>
+          <h2 id="eau-et-huile">Eau et huile</h2>
           <p>Protocole : poser une éprouvette graduée vide sur la balance et tarer. Verser 50 mL d’huile, noter la masse. Recommencer avec l’eau.</p>
           <div class="stats">
             <div class="stat"><strong>1 g/mL</strong><span>eau, 50 g / 50 mL</span></div>
@@ -170,11 +171,10 @@
 
         <article class="card">
           <span class="tag">Chapitre 1 · solide</span>
-          <h2>Le laiton</h2>
-          <p>Protocole : verser 80 mL d’eau dans l’éprouvette, plonger une masse marquée en laiton de 23,5 g.</p>
-          <p>Sur le schéma du cahier, le volume passe de 12,5 mL à 16 mL. Volume de l’objet : V = 16 − 12,5 = 3,5 mL.</p>
-          <p class="note">Retouche : le protocole parle de 80 mL d’eau mais le schéma montre 12,5 mL, à vérifier. Le résultat (6,71 g/mL) est loin de la vraie masse volumique du laiton, environ 8,5 g/mL : il y a sans doute une erreur de lecture du volume.</p>
-          <p>ρ = 23,5 / 3,5 ≈ 6,71 g/mL. La masse volumique de cet objet est d’environ 6,71 g/mL.</p>
+          <h2 id="laiton-et-calculs-de-masse-volumique">Le laiton</h2>
+          <p>Lis le volume initial d’eau, immerge entièrement l’objet de 23,5 g sans emprisonner de bulles, puis lis le volume final.</p>
+          <p>D’après le schéma : V = 16 − 12,5 = 3,5 mL. On obtient donc ρ = 23,5 / 3,5 ≈ 6,71 g/mL.</p>
+          <p class="note">Le protocole indique 80 mL au départ et le dessin 12,5 mL : ne mélange pas les deux séries de données. Le résultat diffère de la valeur habituelle du laiton (environ 8,5 g/mL). Il faut vérifier les mesures avant de conclure.</p>
           <figure class="figure schema">
             <img src="deplacement-laiton.svg" alt="L’eau passe de 12,5 à 16 mL quand on immerge le laiton de 23,5 g. Le volume déplacé est de 3,5 mL." width="520" />
             <figcaption>Lis le bas du ménisque à hauteur des yeux. Avec les valeurs du dessin du cahier, le volume du laiton est de 16 − 12,5 = 3,5 mL.</figcaption>
@@ -199,14 +199,14 @@
 
         <article class="card">
           <span class="tag">Chapitre 2</span>
-          <h2>L’atome</h2>
+          <h2 id="structure-de-l-atome">L’atome</h2>
           <ul class="bullets">
-            <li>La matière est constituée d’atomes. Quand les atomes sont liés ensemble, ils forment une molécule.</li>
-            <li>L’atome est constitué d’un noyau autour duquel gravitent un ou plusieurs électrons, portant chacun une charge négative.</li>
+            <li>Des atomes peuvent s’assembler en molécules, comme les deux atomes d’hydrogène et l’atome d’oxygène de H<sub>2</sub>O.</li>
+            <li>L’atome est constitué d’un noyau entouré d’un nuage d’électrons, chacun de charge négative.</li>
             <li>Le noyau est constitué de particules chargées positivement, les protons, et de particules sans charge électrique, les neutrons. Protons et neutrons sont les nucléons.</li>
             <li>Structure lacunaire : entre les électrons et le noyau, il y a du vide.</li>
             <li>L’atome est électriquement neutre : autant de protons (charge +) que d’électrons (charge −).</li>
-            <li>Tous les atomes sont répertoriés dans la classification périodique des éléments. Ils sont classés selon leur numéro atomique Z.</li>
+            <li>La classification périodique range les éléments par numéro atomique Z croissant. Les isotopes d’un élément occupent la même case.</li>
           </ul>
           <p>Z correspond au nombre de protons dans le noyau. Le nombre de nucléons, aussi appelé nombre de masse, est noté A. Le nombre de neutrons est noté N. A = Z + N, donc N = A − Z.</p>
           <figure class="figure schema">
@@ -223,7 +223,7 @@
 
         <article class="card">
           <span class="tag">Méthode, dans le même scan</span>
-          <h2>Comprendre une consigne</h2>
+          <h2 id="comprendre-une-consigne">Comprendre une consigne</h2>
           <ul class="bullets">
             <li>Lire la consigne complètement.</li>
             <li>Repérer les verbes d’action : décrire, démontrer, comparer, déduire, justifier, calculer.</li>
@@ -234,15 +234,15 @@
 
         <article class="card">
           <span class="tag">Manuel · chapitre 9 · activité 1</span>
-          <h2>Des atomes aux ions : les hypothèses historiques</h2>
+          <h2 id="modeles-historiques-de-l-atome">Des atomes aux ions : les hypothèses historiques</h2>
           <p class="note">Ces pages viennent du manuel de physique-chimie (pages 109 à 117), pas du cahier. Le chapitre 9 du manuel prolonge le chapitre 2 du cahier, « L’atome ». Rien n’est écrit à la main sur ces photos.</p>
           <p>Le chapitre a trois objectifs : décrire la composition d’un atome, décrire la composition d’un ion monoatomique, identifier certains ions présents dans une solution. Trois questions l’ouvrent : comment représenter un atome ? L’eau pure peut-elle conduire le courant électrique ? Sur une bandelette de piscine, comment lit-on le taux d’une espèce chimique ?</p>
           <h3>Document 1 : des hypothèses historiques</h3>
           <ul class="bullets">
-            <li>Les physiciens Joseph John Thomson (anglais, 1856-1940) et Jean Perrin (français, 1870-1942) découvrent l’existence des électrons, des particules de charge électrique négative.</li>
+            <li>Jean Perrin montre que les rayons cathodiques transportent une charge négative. En 1897, Joseph John Thomson identifie les particules qui portent cette charge : les électrons.</li>
             <li>La matière, donc les atomes, est électriquement neutre. Les atomes doivent donc contenir aussi un constituant chargé positivement.</li>
             <li>Deux modèles s’opposent. Thomson imagine l’atome comme un pudding : une « pâte » positive contenant des « raisins » négatifs, les électrons. Perrin imagine un modèle planétaire : des électrons négatifs qui « gravitent » autour d’un noyau central positif.</li>
-            <li>Quelques années plus tard, le physicien néo-zélandais Ernest Rutherford (1871-1937), qui travaillait en Angleterre, met en évidence le vide entre le noyau et les électrons. L’hypothèse de Perrin est confirmée.</li>
+            <li>En 1911, Ernest Rutherford conclut que l’atome est surtout vide et que sa charge positive se concentre dans un très petit noyau. Cette idée rejoint celle de Perrin, sans démontrer que les électrons tournent comme des planètes.</li>
           </ul>
           <p class="note">Retouche signalée : le manuel écrit « au XX<sup>e</sup> siècle » pour la découverte de l’électron. Elle date de 1897, donc de la fin du XIX<sup>e</sup> siècle.</p>
           <h3>Document 2 : représenter un atome</h3>
@@ -259,10 +259,10 @@
 
         <article class="card">
           <span class="tag">Manuel · chapitre 9 · cours</span>
-          <h2>Constitution d’un atome</h2>
+          <h2 id="constitution-de-l-atome">Constitution d’un atome</h2>
           <ul class="bullets">
             <li>La matière est constituée de petits « grains » appelés atomes. Le diamètre d’un atome est de l’ordre de 10<sup>−10</sup> m = 0,1 nm.</li>
-            <li><strong>Un atome est constitué d’un noyau central autour duquel gravitent un ou plusieurs électrons.</strong> Le noyau et les électrons sont séparés par du vide.</li>
+            <li><strong>Un atome est constitué d’un noyau central entouré d’un ou plusieurs électrons.</strong> L’atome est essentiellement constitué de vide.</li>
             <li>Il existe une centaine d’atomes différents. Leurs noms, symboles et caractéristiques sont dans le tableau périodique des éléments, à la fin du manuel.</li>
             <li><strong>Le noyau est chargé positivement. Le numéro atomique Z indique le nombre de charges positives du noyau.</strong> Exemple du manuel : le néon, Ne, Z = 10.</li>
             <li><strong>Un atome est électriquement neutre.</strong> La charge positive du noyau est compensée par les charges négatives, portées chacune par un électron.</li>
@@ -278,13 +278,13 @@
 
         <article class="card">
           <span class="tag">Manuel · chapitre 9 · cours</span>
-          <h2>De l’atome à l’ion</h2>
+          <h2 id="de-l-atome-a-l-ion">De l’atome à l’ion</h2>
           <p><strong>Un ion est un atome (ou un groupe d’atomes) qui a perdu ou gagné un ou plusieurs électrons. Il est électriquement chargé.</strong></p>
           <ul class="bullets">
             <li>Si des électrons sont perdus, l’ion est positif : c’est un <strong>cation</strong>.</li>
             <li>Si des électrons sont gagnés, l’ion est négatif : c’est un <strong>anion</strong>.</li>
             <li>Formule chimique : le symbole de l’atome (ou du groupe d’atomes), suivi de la charge de l’ion en exposant.</li>
-            <li>Comme un ion est chargé, la présence d’ions rend une solution conductrice.</li>
+            <li>Dans une solution, les ions sont mobiles. Sous l’effet d’une tension, les cations et les anions se déplacent en sens opposés : ce déplacement de charges constitue le courant électrique.</li>
           </ul>
           <p>Exemples du manuel : ion magnésium Mg<sup>2+</sup> (noyau 12+), ion chlorure Cl<sup>−</sup> (noyau 17+).</p>
           <div class="stats">
@@ -299,7 +299,7 @@
 
         <article class="card">
           <span class="tag">Manuel · chapitre 9 · cours</span>
-          <h2>Identifier des ions dans une solution</h2>
+          <h2 id="identifier-les-ions">Identifier des ions dans une solution</h2>
           <ul class="bullets">
             <li>Une solution est électriquement neutre : si elle contient des cations, elle contient aussi des anions.</li>
             <li>Le nom d’une solution renseigne sur sa composition. Une solution de chlorure de sodium contient des ions chlorure Cl<sup>−</sup> et des ions sodium Na<sup>+</sup>. Le solvant sous-entendu est l’eau : l’eau salée en est un exemple.</li>
@@ -309,7 +309,7 @@
           </ul>
           <h3>Je retiens l’essentiel</h3>
           <ul class="bullets">
-            <li>Un atome est constitué d’un noyau central autour duquel gravitent un ou plusieurs électrons. Un atome est électriquement neutre.</li>
+            <li>Un atome est constitué d’un noyau central entouré d’un ou plusieurs électrons. Il est électriquement neutre.</li>
             <li>Un ion est un atome ou un groupe d’atomes qui a perdu ou gagné un ou plusieurs électrons. Un ion est électriquement chargé.</li>
             <li>On identifie un ion présent dans une solution en faisant subir un test caractéristique à un échantillon de la solution.</li>
           </ul>
@@ -323,7 +323,7 @@
         </article>
 
         <article class="card">
-          <h2>Les mots du chapitre 9</h2>
+          <h2 id="vocabulaire-des-ions">Les mots du chapitre 9</h2>
           <div class="defs">
             <article class="def"><h3>Noyau</h3><p>Partie centrale d’un atome, dont la charge d’ensemble est positive.</p></article>
             <article class="def"><h3>Électron</h3><p>Particule portant une charge négative.</p></article>
@@ -347,10 +347,10 @@
 
         <article class="card">
           <span class="tag">Manuel · chapitre 13 · cours</span>
-          <h2>Description du noyau atomique</h2>
+          <h2 id="description-du-noyau">Description du noyau atomique</h2>
           <p class="note">Ces pages viennent du manuel (pages 162 à 168), pas du cahier. Le chapitre 13 reprend et précise ce que le chapitre 2 du cahier dit du noyau, de Z, de A et des isotopes. Rien n’est écrit à la main dessus.</p>
           <h3>Dimension</h3>
-          <p>Un atome est constitué d’un noyau, dont la dimension a pour ordre de grandeur 10<sup>−15</sup> m, autour duquel gravitent des électrons. <strong>Le noyau atomique est 100 000 fois plus petit que l’atome.</strong></p>
+          <p>Ordres de grandeur du manuel : 10<sup>−15</sup> m pour le noyau et 10<sup>−10</sup> m pour l’atome. <strong>Le diamètre de l’atome est donc environ 100 000 fois celui du noyau.</strong></p>
           <p>Cohérence avec le chapitre 9 : l’atome mesure environ 10<sup>−10</sup> m, le noyau 10<sup>−15</sup> m. Le rapport 10<sup>−10</sup> / 10<sup>−15</sup> = 10<sup>5</sup> = 100 000, c’est bien ce que dit le manuel.</p>
           <h3>Constitution</h3>
           <p><strong>Les particules qui constituent le noyau atomique sont appelées des nucléons. Parmi ceux-ci, on distingue les protons, chargés positivement, et les neutrons, électriquement neutres.</strong></p>
@@ -361,16 +361,16 @@
             <summary>Voir le document original : le noyau de cuivre</summary>
             <figure class="figure">
               <img loading="lazy" src="../drive/files/18RLKWh4ZEfPR7hysB2-CEroYGcWEoU-R/pages/page-1.png" alt="Manuel, page 162 : description du noyau atomique et structure interne du noyau" />
-              <figcaption>Page 162 du manuel : schéma de l’atome et de son noyau (électrons, protons et neutrons = nucléons), puis Z, A, N et le symbole du noyau de cuivre.</figcaption>
+              <figcaption>Page 162 du manuel : les électrons entourent le noyau. Seuls les protons et les neutrons sont des nucléons. Puis Z, A, N et le symbole du noyau de cuivre.</figcaption>
             </figure>
           </details>
         </article>
 
         <article class="card">
           <span class="tag">Manuel · chapitre 13 · cours</span>
-          <h2>Structure interne : Z, A, N et le symbole <sup>A</sup><sub>Z</sub>X</h2>
+          <h2 id="symbole-du-noyau-et-nucleons">Structure interne : Z, A, N et le symbole <sup>A</sup><sub>Z</sub>X</h2>
           <ul class="bullets">
-            <li>Comme un atome est électriquement neutre, le nombre de protons Z dans son noyau est égal au nombre d’électrons qui gravitent autour. <strong>Le numéro atomique Z est le nombre de protons présents dans le noyau d’un atome.</strong></li>
+            <li><strong>Le numéro atomique Z est le nombre de protons du noyau.</strong> C’est aussi le nombre d’électrons de l’atome neutre, mais pas de l’ion monoatomique.</li>
             <li>La masse de l’atome étant essentiellement due aux nucléons, le nombre de nucléons est appelé nombre de masse. <strong>Le nombre de masse A est le nombre de nucléons présents dans le noyau d’un atome.</strong></li>
             <li><strong>Le nombre de neutrons N est égal à A − Z.</strong></li>
             <li>On symbolise un noyau par <sup>A</sup><sub>Z</sub>X : A en haut à gauche (nombre de nucléons), Z en bas à gauche (numéro atomique), X le symbole de l’atome.</li>
@@ -391,7 +391,7 @@
 
         <article class="card">
           <span class="tag">Manuel · chapitre 13 · cours</span>
-          <h2>Élément chimique et isotopes</h2>
+          <h2 id="elements-et-isotopes">Élément chimique et isotopes</h2>
           <p><strong>Un élément chimique est l’ensemble des atomes, ions… qui ont le même nombre de protons dans leur noyau, c’est-à-dire le même numéro atomique Z.</strong></p>
           <ul class="bullets">
             <li>Le métal Cu, l’ion Cu<sup>2+</sup> et le cuivre de l’oxyde de cuivre CuO sont des espèces chimiques contenant l’élément cuivre.</li>
@@ -475,7 +475,7 @@
 
         <article class="card">
           <span class="tag">Chapitre 3 · I</span>
-          <h2>I. Les molécules</h2>
+          <h2 id="molecules-et-modeles">I. Les molécules</h2>
           <p>La matière est un assemblage d’atomes, mais la façon dont ils s’assemblent est très différente suivant le corps considéré.</p>
           <p><strong>Une molécule est formée d’au moins deux atomes reliés ensemble par des liaisons chimiques.</strong></p>
           <p>On représente une molécule par une <strong>formule</strong> et par un <strong>modèle moléculaire</strong>. Dans la formule, le symbole de chaque atome est suivi d’un indice qui donne son nombre : O<sub>2</sub> contient 2 atomes d’oxygène, CO<sub>2</sub> contient 1 atome de carbone et 2 atomes d’oxygène, C<sub>5</sub>H<sub>12</sub> contient 5 atomes de carbone et 12 atomes d’hydrogène. Quand il n’y a qu’un seul atome, on n’écrit pas l’indice 1.</p>
@@ -490,9 +490,9 @@
 
         <article class="card">
           <span class="tag">Chapitre 3 · II</span>
-          <h2>II. La réaction chimique : équilibrer une équation</h2>
+          <h2 id="equilibrer-une-equation-chimique">II. La réaction chimique : équilibrer une équation</h2>
           <p><strong>Lors d’une réaction chimique, les atomes se réarrangent mais ne disparaissent pas.</strong></p>
-          <p>Une réaction chimique se modélise par la transformation chimique des <strong>réactifs</strong> en <strong>produits</strong>. On l’écrit sous la forme : réactifs (séparés par des +) → produits (séparés par des +). Les réactifs sont à gauche de la flèche, les produits à droite.</p>
+          <p>Une réaction chimique modélise une transformation chimique. Les <strong>réactifs</strong> sont consommés, en partie ou en totalité ; les <strong>produits</strong> se forment. On écrit les réactifs à gauche de la flèche et les produits à droite, en séparant les espèces d’un même côté par des +.</p>
           <h3>1) Combustion complète du carbone</h3>
           <p>Lors de la combustion du carbone dans le dioxygène, il se forme du dioxyde de carbone. Équation de réaction :</p>
           <p><strong>C + O<sub>2</sub> → CO<sub>2</sub></strong></p>
@@ -518,10 +518,9 @@
 
         <article class="card">
           <span class="tag">Chapitre 3 · III</span>
-          <h2>III. La conservation de la masse (Lavoisier)</h2>
-          <p>Lavoisier, en 1777 : <strong>« Rien ne se perd, rien ne se crée, tout se transforme. »</strong></p>
-          <p class="note">Retouche : cette phrase résume le <em>Traité élémentaire de chimie</em> de Lavoisier, publié en 1789. Le cahier note 1777 : garde la date du cahier pour le contrôle.</p>
-          <p>Conclusion : <strong>au cours d’une réaction chimique, la masse des réactifs disparus est égale à la masse des produits formés.</strong></p>
+          <h2 id="conservation-de-la-masse">III. La conservation de la masse (Lavoisier)</h2>
+          <p><strong>« Rien ne se perd, rien ne se crée, tout se transforme. »</strong> Cette formule résume le principe exposé par Lavoisier dans son <em>Traité élémentaire de chimie</em> (1789).</p>
+          <p><strong>La masse des réactifs consommés est égale à la masse des produits formés.</strong> Dans un récipient fermé, la masse totale reste constante, même si un gaz se forme.</p>
           <p>C’est logique avec le II : les atomes se réarrangent sans disparaître, donc la masse totale ne change pas. Exemple : si 12 g de carbone brûlent complètement avec 32 g de dioxygène, il se forme 12 + 32 = 44 g de dioxyde de carbone.</p>
         </article>
 
@@ -531,17 +530,17 @@
             <article class="def"><h3>Molécule</h3><p>Assemblage d’au moins deux atomes reliés ensemble par des liaisons chimiques.</p></article>
             <article class="def"><h3>Liaison chimique</h3><p>Ce qui relie les atomes entre eux à l’intérieur d’une molécule.</p></article>
             <article class="def"><h3>Modèle moléculaire</h3><p>Représentation d’une molécule avec des boules pour les atomes, à côté de sa formule.</p></article>
-            <article class="def"><h3>Réactif</h3><p>Espèce chimique qui disparaît au cours de la réaction. À gauche de la flèche.</p></article>
+            <article class="def"><h3>Réactif</h3><p>Espèce chimique consommée au cours de la réaction. À gauche de la flèche.</p></article>
             <article class="def"><h3>Produit</h3><p>Espèce chimique qui se forme au cours de la réaction. À droite de la flèche.</p></article>
             <article class="def"><h3>Équation de réaction</h3><p>Écriture réactifs → produits, avec des formules. Elle doit être équilibrée.</p></article>
             <article class="def"><h3>Combustion</h3><p>Réaction d’un combustible (carbone, pentane…) avec le dioxygène.</p></article>
-            <article class="def"><h3>Conservation de la masse</h3><p>Masse des réactifs disparus = masse des produits formés.</p></article>
+            <article class="def"><h3>Conservation de la masse</h3><p>Masse des réactifs consommés = masse des produits formés.</p></article>
           </div>
         </article>
 
         <article class="card" data-recent>
           <span class="tag">Chapitre 4 · I</span>
-          <h2>I. Énergie cinétique</h2>
+          <h2 id="energie-cinetique">I. Énergie cinétique</h2>
           <p class="note">Ce chapitre ouvre la Partie II du cahier : « L’énergie, ses transferts et ses conversions ».</p>
           <p><strong>L’énergie qu’un système possède du fait de son mouvement s’appelle l’énergie cinétique.</strong></p>
           <p>Elle est proportionnelle à la masse du système ainsi qu’au carré de sa vitesse.</p>
@@ -549,7 +548,7 @@
           <p>L’énergie cinétique E<sub>c</sub> (en J) d’un système se déplaçant à la vitesse v (en m/s) et de masse m (en kg) est donnée par la relation :</p>
           <p><strong>E<sub>c</sub> = ½ m v<sup>2</sup></strong>, c’est-à-dire ½ × m × v<sup>2</sup>. Seule la vitesse est au carré.</p>
           <p>C’est ce carré qui explique la phrase sur le doublement : si v est multipliée par 2, v<sup>2</sup> est multiplié par 2 × 2 = 4, donc E<sub>c</sub> aussi.</p>
-          <p>Lorsqu’un véhicule se déplace, il acquiert une énergie cinétique. En freinant, l’énergie cinétique se transforme en énergie thermique au niveau des freins.</p>
+          <p>Sur le plat, si seuls les freins à friction ralentissent le véhicule, l’énergie convertie en énergie thermique vaut E<sub>c initiale</sub> − E<sub>c finale</sub>. Elle n’est égale à toute l’énergie cinétique initiale que si le véhicule s’arrête.</p>
           <h3>Convertir une vitesse</h3>
           <p>Noté à la main sur l’intercalaire de la Partie II :</p>
           <ul class="bullets">
@@ -561,30 +560,30 @@
 
         <article class="card" data-recent>
           <span class="tag">Chapitre 4 · II</span>
-          <h2>II. Énergie potentielle de pesanteur</h2>
+          <h2 id="energie-potentielle-de-pesanteur">II. Énergie potentielle de pesanteur</h2>
           <p><strong>Un objet placé en altitude possède une énergie de position : l’énergie potentielle.</strong></p>
-          <p>L’énergie potentielle E<sub>p</sub> (en J) d’un objet dépend de son altitude (en m) par rapport au sol, mais également de sa masse (en kg) et de la valeur de l’intensité de la pesanteur (g = 9,81 N/kg, parfois arrondi à 10 N/kg).</p>
+          <p>Choisis un niveau de référence où h = 0, par exemple le sol. Garde-le pendant tout le calcul. La hauteur h s’exprime en m, la masse en kg et l’énergie potentielle E<sub>p</sub> en J. Près de la surface terrestre, g ≈ 9,81 N/kg, parfois arrondi à 10 N/kg.</p>
           <p><strong>E<sub>p</sub> = m g h</strong>, c’est-à-dire m × g × h.</p>
           <div class="stats">
             <div class="stat"><strong>E<sub>p</sub></strong><span>énergie potentielle, en J</span></div>
             <div class="stat"><strong>m</strong><span>masse, en kg</span></div>
             <div class="stat"><strong>g</strong><span>intensité de la pesanteur, 9,81 N/kg</span></div>
-            <div class="stat"><strong>h</strong><span>altitude par rapport au sol, en m</span></div>
+            <div class="stat"><strong>h</strong><span>hauteur par rapport au niveau choisi, en m</span></div>
           </div>
-          <p>L’énergie potentielle est d’autant plus grande que l’altitude du corps par rapport au sol est grande et que sa masse est importante.</p>
+          <p>À masse et pesanteur constantes, plus l’objet est haut, plus son énergie potentielle est grande. Au niveau de référence, elle est nulle, même si l’objet est en mouvement.</p>
         </article>
 
         <article class="card" data-recent>
           <span class="tag">Chapitre 4 · III</span>
-          <h2>III. L’énergie mécanique</h2>
-          <p>Un système en chute libre perd de l’altitude et gagne de la vitesse. L’énergie potentielle du système est ainsi convertie en énergie cinétique.</p>
+          <h2 id="energie-mecanique">III. L’énergie mécanique</h2>
+          <p>En chute libre, seul le poids agit. Pendant la descente, l’énergie potentielle est convertie en énergie cinétique. Pour une balle lancée vers le haut, la conversion s’effectue en sens inverse pendant la montée.</p>
           <p>L’altitude et la vitesse d’un système permettent de lui associer une « énergie mécanique » E<sub>m</sub>, somme de son énergie potentielle et de son énergie cinétique. <strong>Cette énergie est constante dans le cas d’une chute libre.</strong></p>
           <p><strong>E<sub>m</sub> = E<sub>c</sub> + E<sub>p</sub></strong></p>
         </article>
 
         <article class="card" data-recent>
           <span class="tag">Chapitre 4 · IV</span>
-          <h2>IV. La conservation de l’énergie</h2>
+          <h2 id="conservation-de-l-energie-en-chute-libre">IV. La conservation de l’énergie</h2>
           <h3>Exemple de la chute d’un objet</h3>
           <ul class="bullets">
             <li>L’altitude de l’objet par rapport au sol diminue, donc son énergie potentielle diminue.</li>
@@ -605,10 +604,10 @@
           <ul class="bullets">
             <li>La courbe Epp descend : elle part d’environ 0,5 J et arrive à 0 J vers la fin de la chute.</li>
             <li>La courbe Ec monte : presque nulle au départ, elle arrive à environ 0,5 J à la fin.</li>
-            <li>Les deux courbes se croisent vers le milieu du graphique : à cet instant, les deux énergies sont égales.</li>
+            <li>Au croisement, vers 0,18 s, les deux énergies sont égales : chacune vaut la moitié de l’énergie mécanique, soit environ 0,26 J.</li>
             <li>La courbe Ec + Epp reste presque horizontale, vers 0,5 J : c’est l’énergie mécanique, qui ne change pas.</li>
           </ul>
-          <p>Il y a donc transfert d’énergie potentielle en énergie cinétique.</p>
+          <p>Il y a donc conversion d’énergie potentielle en énergie cinétique.</p>
           <p><strong>Au cours d’une chute sans frottements, l’énergie mécanique est constante ; elle se conserve.</strong> La diminution de l’énergie potentielle est compensée par l’augmentation de l’énergie cinétique.</p>
         </article>
 
@@ -626,7 +625,7 @@
 
         <article class="card" data-recent>
           <span class="tag">Chapitre 4 · fiche méthode</span>
-          <h2>Construire une chaîne énergétique et calculer une énergie</h2>
+          <h2 id="chaine-energetique-et-calculs">Construire une chaîne énergétique et calculer une énergie</h2>
           <h3>Que devient l’énergie reçue ?</h3>
           <p>Place le <strong>convertisseur</strong> au centre. Sur la flèche qui entre, écris la forme d’énergie reçue. Sur chaque flèche qui sort, nomme une forme d’énergie obtenue. Cherche un indice dans l’énoncé : une mise en mouvement, une émission de lumière, un échauffement…</p>
           <p>Exemple : une lampe reçoit de l’énergie électrique. Trace une flèche vers la lampe et deux flèches qui en partent, l’une pour l’énergie lumineuse, l’autre pour l’énergie thermique. Les deux sorties comptent dans le bilan.</p>
@@ -655,7 +654,7 @@
 
         <article class="card" data-recent>
           <span class="tag">Chapitre 4 · calculs du cahier</span>
-          <h2>Exercice 10 p. 273 — Comparer trois véhicules</h2>
+          <h2 id="comparer-trois-vehicules">Exercice 10 p. 273 — Comparer trois véhicules</h2>
           <p>Les trois calculs sont déjà écrits dans le cahier. Les vitesses sont en m/s : inutile de les diviser par 3,6.</p>
           <ul class="bullets">
             <li><strong>Scooter</strong> de 170 kg à 19 m/s : E<sub>c</sub> = ½ × 170 × 19² = 85 × 361 = <strong>30 685 J</strong>.</li>
@@ -670,7 +669,7 @@
 
         <article class="card" data-recent>
           <span class="tag">Chapitre 4 · fiche méthode</span>
-          <h2>Passer du bilan d’énergie à la vitesse</h2>
+          <h2 id="bilan-energetique-et-vitesse">Passer du bilan d’énergie à la vitesse</h2>
           <ol class="bullets">
             <li><strong>Choisis une référence.</strong> Décide à quel niveau h = 0 et garde le même zéro tout au long du trajet. Un objet peut passer à cette hauteur tout en se déplaçant.</li>
             <li><strong>Repère les instants.</strong> Au départ, calcule E<sub>m</sub> en additionnant E<sub>p</sub> et E<sub>c</sub>. « Lâché sans vitesse » précise la vitesse initiale. « Au point le plus haut » ne suffit pas toujours : un ballon peut encore avancer horizontalement.</li>
@@ -712,17 +711,17 @@
       <section>
         <article class="card">
           <span class="tag">Extra · chapitre 1</span>
-          <h2>Les unités, sans se tromper</h2>
+          <h2 id="unites-de-masse-volumique">Les unités, sans se tromper</h2>
           <ul class="bullets">
             <li>1 mL = 1 cm³. 1 L = 1 dm³ = 1 000 mL. 1 m³ = 1 000 L.</li>
-            <li>Une même masse volumique s’écrit de plusieurs façons : 1 g/mL = 1 g/cm³ = 1 kg/L = 1 000 kg/m³. L’eau vaut donc aussi 1 kg/L : un litre d’eau pèse 1 kg.</li>
+            <li>Une même masse volumique s’écrit de plusieurs façons : 1 g/mL = 1 g/cm³ = 1 kg/L = 1 000 kg/m³. Un litre d’eau liquide a une masse d’environ 1 kg.</li>
             <li>Avant de calculer, on met la masse et le volume dans des unités qui vont ensemble : g avec mL, kg avec L.</li>
           </ul>
         </article>
 
         <article class="card">
           <span class="tag">Extra · chapitre 1</span>
-          <h2>Flotter ou couler</h2>
+          <h2 id="flotter-ou-couler">Flotter ou couler</h2>
           <p>Un objet plein flotte sur un liquide si sa masse volumique est plus petite que celle du liquide. Il coule si elle est plus grande. C’est la même règle que pour l’huile au-dessus de l’eau.</p>
           <div class="stats">
             <div class="stat"><strong>0,92 g/cm³</strong><span>glace : elle flotte sur l’eau</span></div>
@@ -738,9 +737,9 @@
 
         <article class="card">
           <span class="tag">Extra · chapitre 2</span>
-          <h2>L’atome, à quelle échelle ?</h2>
+          <h2 id="echelle-de-l-atome">L’atome, à quelle échelle ?</h2>
           <ul class="bullets">
-            <li>Les ordres de grandeur sont dans le manuel (10<sup>−10</sup> m pour l’atome, 10<sup>−15</sup> m pour le noyau, 100 000 fois plus petit). Image pour s’en souvenir : si le noyau avait la taille d’une bille au centre d’un stade, les électrons tourneraient aux tribunes. Tout le reste est vide : c’est la structure lacunaire.</li>
+            <li>Avec les ordres de grandeur du manuel (10<sup>−10</sup> m et 10<sup>−15</sup> m), si le noyau mesurait 1 mm de diamètre, l’atome mesurerait environ 100 m. C’est l’image d’une structure lacunaire.</li>
             <li>Pourquoi la masse est dans le noyau : un proton ou un neutron est environ 1 836 fois plus lourd qu’un électron. Même avec 29 électrons, le cuivre n’a presque rien hors de son noyau.</li>
             <li>Conséquence utile pour les exercices : la masse d’un atome vaut à peu près le nombre de nucléons A multiplié par la masse d’un nucléon, 1,67 × 10<sup>−27</sup> kg. À l’inverse, en divisant la masse d’un atome par celle d’un nucléon, on retrouve A.</li>
             <li>Pour écrire une puissance de 10 : 10<sup>−10</sup> m = 0,000 000 000 1 m, avec 10 rangs après la virgule. 1 nm (nanomètre) = 10<sup>−9</sup> m, donc 0,000 002 nm = 2 × 10<sup>−15</sup> m, l’ordre de grandeur d’un noyau.</li>
@@ -749,12 +748,12 @@
 
         <article class="card">
           <span class="tag">Extra · chapitre 2</span>
-          <h2>Comment on a découvert l’atome</h2>
+          <h2 id="decouvertes-sur-l-atome">Comment on a découvert l’atome</h2>
           <ol class="timeline">
             <li><time>Antiquité</time><p>Le philosophe grec Démocrite imagine des grains insécables, les « atomos ».</p></li>
             <li><time>1897</time><p>Joseph John Thomson découvre l’électron. En 1904, il propose son modèle du « pudding ».</p></li>
             <li><time>1901</time><p>Jean Perrin propose un modèle planétaire. Il recevra le prix Nobel de physique en 1926, pour d’autres travaux sur les atomes.</p></li>
-            <li><time>1911</time><p>Ernest Rutherford, avec ses élèves Geiger et Marsden, bombarde une très fine feuille d’or avec des particules. Presque tout passe à travers ; quelques-unes rebondissent. L’atome est surtout du vide, avec un petit noyau positif : le pudding de Thomson est abandonné.</p></li>
+            <li><time>1911</time><p>Rutherford interprète l’expérience de Geiger et Marsden : la plupart des particules traversent une fine feuille d’or presque sans déviation, quelques-unes sont fortement déviées. Il en déduit l’existence d’un minuscule noyau positif.</p></li>
             <li><time>1913</time><p>Niels Bohr précise le modèle : les électrons tournent sur des orbites bien définies.</p></li>
             <li><time>1932</time><p>James Chadwick découvre le neutron, en bombardant du béryllium avec des particules alpha. L’exercice 22 du manuel raconte cette découverte.</p></li>
           </ol>
@@ -762,7 +761,7 @@
 
         <article class="card">
           <span class="tag">Extra · chapitre 2</span>
-          <h2>Isotopes, plus loin</h2>
+          <h2 id="isotopes-et-radioactivite">Isotopes, plus loin</h2>
           <ul class="bullets">
             <li>Un exemple hors manuel : l’aluminium <sup>27</sup><sub>13</sub>Al a 13 protons et 27 − 13 = 14 neutrons. C’est son seul isotope présent dans la nature.</li>
             <li>Le carbone 14 est radioactif : ses noyaux se transforment lentement en azote 14. Tous les 5 730 ans, la moitié des noyaux a disparu : c’est sa demi-vie. En mesurant ce qu’il reste de carbone 14 dans des os ou du bois, on calcule leur âge, jusqu’à environ 50 000 ans.</li>
@@ -773,7 +772,7 @@
 
         <article class="card">
           <span class="tag">Extra · chapitre 9</span>
-          <h2>Les ions, plus loin</h2>
+          <h2 id="ions-dissous-et-tests">Les ions, plus loin</h2>
           <ul class="bullets">
             <li>Quand un atome devient un ion, seul le nombre d’électrons change. Le noyau, donc Z, reste le même : l’élément chimique ne change pas.</li>
             <li>Astuce pour la charge : charge de l’ion = nombre de charges + du noyau − nombre d’électrons. Un ion 2+ a deux électrons de moins que l’atome.</li>
@@ -786,7 +785,7 @@
 
         <article class="card">
           <span class="tag">Extra · chapitre 3</span>
-          <h2>Des formules à connaître</h2>
+          <h2 id="formules-et-modeles-chimiques">Des formules à connaître</h2>
           <div class="stats">
             <div class="stat"><strong>H<sub>2</sub>O</strong><span>eau</span></div>
             <div class="stat"><strong>CO<sub>2</sub></strong><span>dioxyde de carbone</span></div>
@@ -804,7 +803,7 @@
 
         <article class="card">
           <span class="tag">Extra · chapitre 3</span>
-          <h2>Combustions et Lavoisier, plus loin</h2>
+          <h2 id="combustions-et-lavoisier">Combustions et Lavoisier, plus loin</h2>
           <ul class="bullets">
             <li>Ne pas confondre <strong>transformation chimique</strong> et <strong>transformation physique</strong> : lors d’un changement d’état (glace qui fond, eau qui bout), les molécules H<sub>2</sub>O restent les mêmes, aucune nouvelle espèce chimique ne se forme ; lors d’une réaction chimique, les liaisons se cassent et les atomes se réarrangent pour former de nouvelles molécules.</li>
             <li>Combustion <strong>complète</strong> : assez de dioxygène, il se forme du dioxyde de carbone CO<sub>2</sub>. Combustion <strong>incomplète</strong> : manque de dioxygène, il se forme du monoxyde de carbone CO, un gaz invisible, inodore et très toxique. D’où le danger d’un chauffage mal réglé dans une pièce fermée.</li>
@@ -817,7 +816,7 @@
 
         <article class="card" data-recent>
           <span class="tag">Extra · chapitre 4</span>
-          <h2>Vitesse, énergie cinétique et freinage</h2>
+          <h2 id="vitesse-et-freinage">Vitesse, énergie cinétique et freinage</h2>
           <ul class="bullets">
             <li>Pourquoi 3,6 ? 1 km = 1 000 m et 1 h = 3 600 s. Avancer à 1 m/s, c’est parcourir 3 600 m en une heure, donc 3,6 km/h. Repères : 36 km/h = 10 m/s, 72 km/h = 20 m/s, 108 km/h = 30 m/s.</li>
             <li>Les énergies deviennent vite grandes, alors on compte souvent en kilojoules : 1 kJ = 1 000 J.</li>
@@ -831,7 +830,7 @@
           <ul class="bullets">
             <li>Vitesse × 2, énergie × 4. Vitesse × 3, énergie × 9.</li>
             <li>Le piège classique : oublier de convertir. Avec 72 au lieu de 20 dans le calcul, on trouverait 2 592 000 J, presque 13 fois trop.</li>
-            <li>Pour arrêter la voiture, les freins doivent transformer toute cette énergie cinétique en énergie thermique. Sur une même route, la <strong>distance de freinage</strong> est donc à peu près proportionnelle au carré de la vitesse : si la vitesse double, elle est multipliée par 4. Ordre de grandeur sur route sèche : environ 14 m à 50 km/h, environ 56 m à 100 km/h.</li>
+            <li>Sur le plat, à force de freinage constante et pour la même voiture, la <strong>distance de freinage</strong> est proportionnelle au carré de la vitesse initiale. Si la vitesse double, la distance de freinage est multipliée par 4. Exemple sur route sèche : environ 14 m à 50 km/h, 56 m à 100 km/h.</li>
             <li><strong>Distance d’arrêt</strong> = distance de réaction + distance de freinage. La distance de réaction est celle que le véhicule parcourt pendant que le conducteur réagit, environ 1 seconde. À 50 km/h, soit environ 14 m/s, cela fait déjà 14 m avant même de freiner.</li>
             <li>Sur route mouillée, les pneus adhèrent moins bien : la distance de freinage s’allonge.</li>
           </ul>
@@ -839,13 +838,13 @@
 
         <article class="card" data-recent>
           <span class="tag">Extra · chapitre 4</span>
-          <h2>La conservation de l’énergie mécanique, plus loin</h2>
+          <h2 id="chute-et-frottements">La conservation de l’énergie mécanique, plus loin</h2>
           <ul class="bullets">
             <li>Un exemple chiffré, avec g = 10 N/kg : une balle de 0,5 kg lâchée sans vitesse à 2 m du sol, sans frottements. Au départ, E<sub>p</sub> = 0,5 × 10 × 2 = 10 J et E<sub>c</sub> = 0 J, donc E<sub>m</sub> = 10 J. À mi-hauteur, à 1 m du sol, E<sub>p</sub> = 5 J, donc E<sub>c</sub> = 10 − 5 = 5 J. Juste avant le sol, E<sub>p</sub> = 0 J et E<sub>c</sub> = 10 J.</li>
             <li>Trouver la vitesse à l’arrivée : toute l’énergie potentielle du départ est devenue cinétique, donc m × g × h = ½ × m × v<sup>2</sup>, ce qui donne v<sup>2</sup> = 2 × g × h. Pour une chute de 5 m : v<sup>2</sup> = 2 × 10 × 5 = 100, donc v = 10 m/s, soit 36 km/h.</li>
             <li>La masse disparaît de ce calcul : sans frottements, une bille et une boule de pétanque lâchées de la même hauteur arrivent au sol à la même vitesse. En 1971, sur la Lune, où il n’y a pas d’air, l’astronaute David Scott a lâché un marteau et une plume : ils ont touché le sol en même temps.</li>
             <li>Avec les frottements de l’air, l’énergie mécanique diminue : une partie est convertie en énergie thermique. Un parachutiste qui descend à vitesse constante garde la même énergie cinétique alors que son énergie potentielle diminue. L’énergie ne disparaît pas pour autant, elle change de forme.</li>
-            <li>Deux mots du titre de la Partie II. Une <strong>conversion</strong> : l’énergie change de forme, par exemple de potentielle à cinétique dans une chute, ou de cinétique à thermique dans les freins. Un <strong>transfert</strong> : l’énergie passe d’un système à un autre, par exemple d’une plaque chaude à l’eau d’une casserole. Pour la chute, le cahier emploie les deux mots : au contrôle, garde les phrases du cours.</li>
+            <li>Une <strong>conversion</strong> : l’énergie change de forme, par exemple de potentielle à cinétique dans une chute, ou de cinétique à thermique dans les freins. Un <strong>transfert</strong> : l’énergie passe d’un système à un autre, par exemple d’une plaque chaude à l’eau d’une casserole.</li>
             <li>L’intensité de la pesanteur dépend de l’astre : environ 1,6 N/kg sur la Lune, contre 9,81 N/kg sur la Terre. À la même altitude, le même objet y a une énergie potentielle environ six fois plus petite.</li>
             <li>Ordre de grandeur : 1 J, c’est à peu près l’énergie potentielle que gagne une pomme de 100 g soulevée d’un mètre (0,1 × 9,81 × 1 ≈ 1 J). L’unité porte le nom du physicien anglais James Prescott Joule (1818-1889).</li>
           </ul>
@@ -853,7 +852,7 @@
 
         <article class="card" data-recent>
           <span class="tag">Extra · chapitre 4 · exercices originaux</span>
-          <h2>Comparer, accélérer, freiner</h2>
+          <h2 id="exercices-acceleration-et-freinage">Comparer, accélérer, freiner</h2>
           <p class="note">Écris ton calcul avec les unités avant de déplier chaque corrigé.</p>
           <h3>1. Deux chiens de course</h3>
           <p>Deux chiens de 24 kg et de 36 kg courent à 36 km/h. Calcule leurs énergies cinétiques. Le premier accélère jusqu’à 54 km/h, le second garde sa vitesse. Le classement change-t-il ?</p>
@@ -882,7 +881,7 @@
 
         <article class="card" data-recent>
           <span class="tag">Extra · chapitre 4 · exercices originaux</span>
-          <h2>Retrouver une vitesse et tracer un bilan</h2>
+          <h2 id="exercices-chute-et-pendule">Retrouver une vitesse et tracer un bilan</h2>
           <p class="note">Pour les deux exercices, prends g = 10 N/kg et néglige les frottements.</p>
           <h3>4. Une balle au-dessus d’un tapis</h3>
           <p>On lâche sans vitesse une balle de 300 g à 7,2 m au-dessus d’un tapis. Choisis le tapis comme niveau zéro. Calcule l’énergie mécanique initiale, puis l’énergie cinétique et la vitesse à 2,2 m du tapis. À quelle vitesse la balle touche-t-elle le tapis ?</p>
@@ -926,6 +925,6 @@
     </footer>
   </div>
 
-  <script src="../cahier.js?v=27"></script>
+  <script src="../cahier.js?v=28"></script>
 </body>
 </html>

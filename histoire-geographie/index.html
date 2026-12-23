@@ -8,23 +8,20 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,680&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../cahier.css?v=27" />
+  <link rel="stylesheet" href="../cahier.css?v=28" />
 </head>
 <body data-vue="complet" data-matiere="histoire-geographie">
   <div class="wrap">
     <header class="top">
-      <p class="kicker">Histoire · 3e A · Mme Grillon</p>
-      <h1>L’Europe, un théâtre majeur des guerres totales</h1>
-      <p class="lede">
-        Thème 1, 1914-1945. Trois chapitres sont dans le cahier :
-        civils et militaires pendant la Première Guerre mondiale, l’URSS de Staline (1924-1953),
-        puis l’Allemagne nazie (1933-1945).
-        Le manuel, chapitre 2 (p. 62-71), est aussi résumé : ses cartes portent le tag « Manuel ».
-        Dernier ajout, 5 pages numérisées le 22 novembre : la suite du chapitre 3 (la dictature s’installe,
-        l’idéologie nazie, les persécutions, la marche à la guerre) et la méthode du développement construit.
-        La lecture complète reprend le cours. La synthèse suit les dates.
-        L’extra va plus loin que le cahier, sur les mêmes chapitres.
-      </p>
+      <p class="kicker">Histoire · 3e A</p>
+      <h1>Guerre mondiale et régimes totalitaires</h1>
+      <p class="lede">Comment la Première Guerre mondiale bouleverse-t-elle l’Europe ? Compare ensuite les moyens employés par Staline et Hitler pour contrôler la société.</p>
+      <nav class="reperes-complet" aria-label="Accès rapide au cours">
+        <a href="#alliances-1914">1914-1918</a>
+        <a href="#urss-de-staline">URSS</a>
+        <a href="#arrivee-hitler">Allemagne nazie</a>
+        <a href="#developpement-construit">Développement construit</a>
+      </nav>
       <div class="toolbar" role="group" aria-label="Version de la lecture">
         <button type="button" data-vue="complet" aria-pressed="true">Complet</button>
         <button type="button" data-vue="synthese" aria-pressed="false">Synthèse</button>
@@ -32,20 +29,18 @@
       </div>
     </header>
 
-    <section>
-      <article class="card">
-        <h2>Frise de la couverture</h2>
+    <details class="chronologie">
+      <summary>Frise de la couverture</summary>
         <p class="note">Repères écrits sur la première page du cahier, complétés par les trois chapitres étudiés.</p>
         <ol class="timeline">
-          <li><time>1492</time><p>Découverte de l’Amérique. Repère de couverture, pas encore de leçon.</p></li>
+          <li><time>1492</time><p>Christophe Colomb atteint les Antilles. La « découverte de l’Amérique » est un repère européen : le continent est déjà peuplé.</p></li>
           <li><time>1789</time><p>Révolution française. Repère de couverture, pas encore de leçon. <span class="note">Retouche : la couverture indique « 1792 », c’est une erreur. La Révolution commence en 1789 ; 1792 est l’année de la proclamation de la Ire République.</span></p></li>
           <li><time>1914 – 1918</time><p>Première Guerre mondiale. Chapitre 1.</p></li>
-          <li><time>1924 – 1953</time><p>L’URSS de Staline. Chapitre 2.</p></li>
-          <li><time>1933 – 1945</time><p>L’Allemagne nazie : Hitler détient tous les pouvoirs. Chapitre 3.</p></li>
+          <li><time>1924 – 1953</time><p>L’URSS de Staline : de la mort de Lénine à celle de Staline. Chapitre 2.</p></li>
+          <li><time>1933 – 1945</time><p>L’Allemagne nazie : de la nomination de Hitler comme chancelier à la chute du régime. Chapitre 3.</p></li>
           <li><time>1939 – 1945</time><p>Seconde Guerre mondiale. Annoncée sur la couverture, pas encore de leçon.</p></li>
         </ol>
-      </article>
-    </section>
+    </details>
 
     <div class="vue-synthese">
       <section>
@@ -55,15 +50,15 @@
           <ol class="timeline">
             <li>
               <time>28 juin 1914</time>
-              <p>Attentat de Sarajevo : l’héritier d’Autriche-Hongrie est assassiné par un Serbe. L’Autriche-Hongrie déclare la guerre à la Serbie, la Russie mobilise à son tour. Les alliances s’enchaînent.</p>
+              <p>Attentat de Sarajevo : un nationaliste serbe de Bosnie assassine l’archiduc François-Ferdinand. Un mois plus tard, le 28 juillet, l’Autriche-Hongrie déclare la guerre à la Serbie.</p>
             </li>
             <li>
               <time>1914</time>
-              <p>Triple Entente : France, Royaume-Uni, Russie, rejoints ensuite par l’Italie, la Grèce, la Roumanie et le Portugal. Triple Alliance, les empires centraux : Autriche-Hongrie et Allemagne, rejoints par la Bulgarie et l’Empire ottoman. Guerre de mouvement, puis guerre de position.</p>
+              <p>Triple Entente : France, Royaume-Uni, Russie. Triple Alliance avant-guerre : Allemagne, Autriche-Hongrie et Italie. L’Italie reste neutre en 1914 puis combat aux côtés de l’Entente en 1915.</p>
             </li>
             <li>
-              <time>1915</time>
-              <p>Génocide des Arméniens dans l’Empire ottoman. 1,5 million de morts, environ les deux tiers de la communauté arménienne de l’Empire ottoman.</p>
+              <time>1915 – 1916</time>
+              <p>Génocide des Arméniens de l’Empire ottoman : massacres et déportations. Le cours retient une estimation de 1,5 million de morts.</p>
             </li>
             <li>
               <time>Fév. – déc. 1916</time>
@@ -71,15 +66,16 @@
             </li>
             <li>
               <time>1917</time>
-              <p>Mutineries. Les États-Unis entrent aux côtés de la Triple Entente. Février : le tsar abdique. 24-25 octobre : les bolcheviks, menés par Lénine et Trotski, prennent le pouvoir. La Russie quitte la guerre.</p>
+              <p>Entrée en guerre des États-Unis aux côtés de l’Entente. Mutineries dans l’armée française. En Russie, la révolution de Février entraîne l’abdication du tsar ; celle d’Octobre porte les bolcheviks au pouvoir.</p>
             </li>
+            <li><time>3 mars 1918</time><p>Traité de Brest-Litovsk : la Russie signe une paix séparée avec les puissances centrales.</p></li>
             <li>
               <time>11 nov. 1918</time>
-              <p>Armistice de Rethondes. On cesse les combats.</p>
+              <p>Armistice de Rethondes avec l’Allemagne : les combats cessent sur le front occidental. Ce n’est pas encore le traité de paix.</p>
             </li>
             <li>
-              <time>Juin 1919</time>
-              <p>Traité de Versailles. L’Allemagne est jugée responsable, paie, perd des territoires et des colonies, et se voit privée de sa puissance militaire. Le cours parle d’une paix fragile et humiliante.</p>
+              <time>28 juin 1919</time>
+              <p>Traité de Versailles : pertes territoriales, armée limitée et réparations imposées à l’Allemagne. Beaucoup d’Allemands y voient une humiliation.</p>
             </li>
           </ol>
         </article>
@@ -87,12 +83,12 @@
 
       <section>
         <article class="card">
-          <h2>À retenir</h2>
+          <h2 id="bilan-grande-guerre">À retenir</h2>
           <ul class="bullets">
-            <li>Deux alliances se font face. Les empires centraux sont limitrophes. L’Entente les prend en étau : ils doivent se battre sur deux fronts. L’Entente est plus nombreuse.</li>
-            <li>De nouvelles armes tuent en masse : obus, mitrailleuses, gaz, chars, lance-flammes. C’est une violence de masse, puis une guerre totale : le pays, les civils et de nombreux États sont pris dans la guerre.</li>
+            <li>L’Allemagne combat sur deux fronts principaux : à l’ouest contre la France et ses alliés, à l’est contre la Russie.</li>
+            <li><strong>Mondiale</strong> : le conflit touche plusieurs continents. <strong>Totale</strong> : les États mobilisent les soldats, les civils et l’économie. <strong>Violence de masse</strong> : les violences frappent un très grand nombre de personnes.</li>
             <li>À l’arrière, usines d’armement, femmes au travail, censure, pénurie, inflation. Dans le Nord et en Belgique, l’occupation pèse sur les habitants.</li>
-            <li>Bilan noté en fin de chapitre : environ 10 millions de morts, des millions de mutilés, des veuves, des orphelins, des dégâts matériels, la pénurie et l’inflation.</li>
+            <li>Bilan : environ 10 millions de soldats morts, auxquels s’ajoutent des millions de victimes civiles. La guerre laisse aussi de nombreux mutilés, veuves et orphelins.</li>
           </ul>
         </article>
       </section>
@@ -102,14 +98,13 @@
           <h2>Chapitre 2, en dates : l’URSS de Staline</h2>
           <p class="note">URSS : Union des républiques socialistes soviétiques. Compétences : carte mentale, langage oral et écrit, analyse de documents de propagande.</p>
           <ol class="timeline">
-            <li><time>Février 1917</time><p>Ouvriers et paysans se soulèvent : le tsar abdique.</p></li>
-            <li><time>24-25 oct. 1917</time><p>Les bolcheviks de Lénine et Trotski prennent le pouvoir. Lénine signe une paix séparée avec l’Allemagne et abolit la propriété privée : guerre civile.</p></li>
-            <li><time>1924</time><p>Lénine meurt. Staline lui succède et poursuit sa tâche.</p></li>
-            <li><time>1929 – 1953</time><p>Collectivisation forcée (« Grand tournant » en 1929) et terreur : les koulaks qui refusent sont déportés au goulag. 20 millions de déportés entre 1929 et 1953.</p></li>
-            <li><time>1933</time><p>Famine en Ukraine, orchestrée par Staline : 6 millions de morts d’après le cours.</p></li>
-            <li><time>31 août 1935</time><p>L’ouvrier Stakhanov bat un record de production à la mine. Le régime en fait un héros.</p></li>
-            <li><time>1936 – 1938</time><p>La <span class="rouge">Grande Terreur</span> : délation, quotas d’exécution, procès truqués. Staline élimine « les ennemis du Parti », les grandes figures du Parti et ses anciens proches. 0,7 million de morts.</p></li>
-            <li><time>1937</time><p>93 % des terres sont collectivisées.</p></li>
+            <li><time>1917</time><p>Révolutions de Février et d’Octobre (calendrier russe de l’époque) : chute du tsar puis prise du pouvoir par les bolcheviks.</p></li>
+            <li><time>1922</time><p>Création de l’URSS.</p></li>
+            <li><time>1924</time><p>Mort de Lénine. Staline écarte progressivement ses rivaux et s’impose à la fin des années 1920.</p></li>
+            <li><time>1929</time><p>« Grand tournant » : collectivisation forcée et répression des paysans désignés comme « koulaks ».</p></li>
+            <li><time>1932 – 1933</time><p>La famine fait plusieurs millions de morts en URSS, notamment en Ukraine (Holodomor).</p></li>
+            <li><time>31 août 1935</time><p>La propagande fait du mineur Stakhanov un héros de la production.</p></li>
+            <li><time>1936 – 1938</time><p>Procès de Moscou. La <span class="rouge">Grande Terreur</span> culmine en 1937-1938 : environ 700&nbsp;000 exécutions.</p></li>
             <li><time>1953</time><p>Fin du pouvoir de Staline (1924-1953).</p></li>
           </ol>
         </article>
@@ -122,9 +117,9 @@
             <li><strong>Un seul chef</strong> : Staline détient tous les pouvoirs. C’est une <span class="rouge">dictature</span>.</li>
             <li><strong>Une idéologie, le communisme</strong>, et des symboles : drapeau rouge, couleur de la révolution ; marteau (les ouvriers) et faucille (les paysans) ; étoile, la révolution doit s’étendre au monde.</li>
             <li><strong>Le contrôle de la population par la propagande</strong> : omniprésente, elle montre la réalité « non pas telle qu’elle est, mais telle qu’elle devrait être ». Journaux, cinéastes et écrivains servent le régime. Chiffres truqués, héros inventés, grands rassemblements à la gloire du régime. Staline est déifié, glorifié : c’est le <span class="rouge">culte de la personnalité</span>.</li>
-            <li><strong>Le contrôle de la population par la Terreur</strong> : un système policier pour un contrôle permanent du peuple. La police politique, le NKVD : arrestations, torture, déportations au goulag. De 1936 à 1938, la <span class="rouge">Grande Terreur</span> : procès truqués, quotas d’exécution, délation encouragée, 0,7 million de morts. Les anciens du Parti sont éliminés : ce sont les purges staliniennes.</li>
-            <li><strong>Le contrôle de l’économie</strong> : agriculture collectivisée de force, priorité à l’industrie lourde. Le contrôle de l’économie est total.</li>
-            <li><strong>Conclusion du cours, en rouge</strong> : <span class="rouge">système totalitaire : aucun individu n’échappe au contrôle du régime</span>.</li>
+            <li><strong>La terreur</strong> : la police politique, intégrée au NKVD en 1934, arrête et torture. Les victimes des purges risquent l’exécution ou les travaux forcés dans les camps du Goulag.</li>
+            <li><strong>Le contrôle de l’économie</strong> : plans quinquennaux, agriculture collectivisée de force et priorité à l’industrie lourde.</li>
+            <li><span class="rouge">Un système totalitaire cherche à contrôler toute la société.</span> Cela ne signifie pas que toute résistance disparaît.</li>
           </ul>
         </article>
       </section>
@@ -137,17 +132,18 @@
             <li><time>1918</time><p>La République de Weimar est mise en place en Allemagne. Le cahier place le président Hindenburg à sa tête <span class="note">(retouche : Friedrich Ebert est le premier président ; Hindenburg est élu en 1925)</span>.</p></li>
             <li><time>1919</time><p>Traité de Versailles : le Diktat, l’humiliation. Hitler promet de laver l’affront et séduit les anciens combattants.</p></li>
             <li><time>1920</time><p>Création du NSDAP, le parti nazi.</p></li>
-            <li><time>1923</time><p>D’après le cahier, Hitler expose son idéologie dans <em>Mein Kampf</em> (« Mon combat ») <span class="note">(retouche : 1923 est l’année de son coup d’État manqué ; le livre est rédigé en prison en 1924 et publié en 1925)</span>.</p></li>
+            <li><time>1923</time><p>Échec du putsch de Hitler. Il commence à rédiger <em>Mein Kampf</em> (« Mon combat ») en prison en 1924 ; le premier tome paraît en 1925.</p></li>
             <li><time>1929</time><p>Crise aux États-Unis. L’Amérique rapatrie ses capitaux investis en Europe : l’Allemagne plonge dans une crise profonde.</p></li>
-            <li><time>1932</time><p>6 millions de chômeurs, un record absolu. Aux élections législatives, le parti nazi arrive en tête : les autres partis n’ont pas réussi à s’unir pour le contrer.</p></li>
-            <li><time>30 janvier 1933</time><p>Hitler devient chancelier (Premier ministre).</p></li>
-            <li><time>Février 1933</time><p>L’incendie du Reichstag sert de prétexte à Hitler pour interdire les autres partis. Les libertés individuelles et fondamentales sont suspendues : plus de liberté d’opinion, de presse, de réunion, donc plus de démocratie.</p></li>
-            <li><time>Mars 1933</time><p>Hitler se fait voter les pleins pouvoirs. La même année, Dachau, le premier camp de concentration nazi, ouvre pour les opposants, et les magasins juifs sont boycottés.</p></li>
+            <li><time>1932</time><p>Environ 6 millions de chômeurs en début d’année. Le parti nazi arrive en tête aux législatives, sans majorité absolue (37,3 % des voix en juillet).</p></li>
+            <li><time>30 janvier 1933</time><p>Le président Hindenburg nomme Hitler chancelier, chef du gouvernement.</p></li>
+            <li><time>Février 1933</time><p>L’incendie du Reichstag sert de prétexte à la suspension des libertés fondamentales et à l’arrestation de nombreux communistes.</p></li>
+            <li><time>Mars 1933</time><p>Ouverture du camp de concentration de Dachau. Le Reichstag vote les pleins pouvoirs au gouvernement de Hitler.</p></li>
             <li><time>Juillet 1933</time><p>Un seul parti est désormais toléré.</p></li>
             <li><time>Août 1934</time><p>Hindenburg meurt. Hitler devient le seul dirigeant de l’Allemagne : il cumule les fonctions de chancelier et de président du Reich. Il détient tous les pouvoirs.</p></li>
-            <li><time>1935</time><p>Lois de Nuremberg : elles séparent les Juifs des non-Juifs et remettent en cause la citoyenneté des Juifs. Le cahier date aussi de 1935 la remilitarisation de la Rhénanie <span class="note">(retouche : elle a lieu en mars 1936)</span>.</p></li>
+            <li><time>1935</time><p>Mars : rétablissement du service militaire obligatoire. Septembre : les lois de Nuremberg privent les Juifs de la citoyenneté du Reich.</p></li>
+            <li><time>Mars 1936</time><p>Remilitarisation de la Rhénanie.</p></li>
             <li><time>1938</time><p>Mars : l’Anschluss, l’annexion de l’Autriche. Septembre : Hitler revendique les Sudètes, en Tchécoslovaquie ; la France et le Royaume-Uni cèdent. La même année, la « nuit de cristal » : les synagogues sont brûlées, les vitres des magasins juifs cassées.</p></li>
-            <li><time>Mars 1939</time><p>Les nazis envahissent Prague. Désormais, Hitler a les yeux tournés vers la Pologne.</p></li>
+            <li><time>1939</time><p>En mars, l’armée allemande entre à Prague. Le 1er septembre, elle envahit la Pologne : début de la Seconde Guerre mondiale en Europe.</p></li>
             <li><time>1945</time><p>Fin de la dictature de Hitler, le Führer (1933-1945).</p></li>
           </ol>
         </article>
@@ -157,14 +153,14 @@
         <article class="card" data-recent>
           <h2>À retenir : l’Allemagne nazie</h2>
           <ul class="bullets">
-            <li><strong>Pourquoi Hitler arrive au pouvoir</strong> : l’humiliation de Versailles, la peur des communistes (Hitler se présente comme le rempart), la crise de 1929 et ses 6 millions de chômeurs (Hitler se présente comme le sauveur, promet du travail et de l’aide sociale), le soutien de la grande bourgeoisie et des grands industriels, et la victoire aux législatives de 1932.</li>
-            <li><strong>En quelques mois, la dictature s’installe</strong> : l’incendie du Reichstag sert de prétexte pour interdire les autres partis ; les libertés d’opinion, de presse et de réunion sont suspendues ; les opposants (communistes, syndicalistes, socialistes) sont éliminés, envoyés à Dachau, le premier camp de concentration ; Hitler se fait voter les pleins pouvoirs ; un seul parti est toléré.</li>
-            <li><strong>Un seul chef</strong> : Hitler, le Führer, détient tous les pouvoirs de 1933 à 1945 et le peuple le suit. À la mort de Hindenburg, il cumule les fonctions de chancelier et de président du Reich. C’est une <span class="rouge">dictature</span>.</li>
-            <li><strong>Une idéologie</strong> : le nazisme, antisémite et raciste. Des symboles : la croix gammée, le salut nazi, l’emblème du parti nazi, la race aryenne, le culte du corps, <em>Mein Kampf</em>, le livre de Hitler. Il y expose ses idées : le chef est le Führer (le guide), à qui le peuple doit obéir ; les races seraient inégales, avec une race supérieure, les Aryens ; cette race aurait droit à un « espace vital » (<em>Lebensraum</em>) à conquérir à l’Est, par la guerre si nécessaire ; les Juifs sont désignés comme un danger, à séparer des Allemands.</li>
+            <li><strong>L’arrivée au pouvoir</strong> : Hitler exploite le rejet du traité de Versailles, la peur du communisme et le chômage pour gagner des voix. Des dirigeants conservateurs soutiennent sa nomination comme chancelier.</li>
+            <li><strong>La dictature s’installe</strong> : suspension des libertés en février 1933, pleins pouvoirs en mars, parti unique en juillet. Des opposants sont internés à Dachau.</li>
+            <li><strong>Un seul chef</strong> : en août 1934, à la mort de Hindenburg, Hitler cumule les fonctions de chancelier et de président du Reich. Il impose l’obéissance au Führer (« guide »).</li>
+            <li><strong>Une idéologie</strong> : le nazisme est raciste, antisémite et expansionniste. Hitler invente une hiérarchie entre de prétendues « races », désigne les Juifs comme boucs émissaires et revendique un « espace vital » à conquérir à l’Est.</li>
             <li><strong>Dès 1933, les Juifs sont persécutés</strong>, et cela empire au fil des années : 1933, boycott des magasins juifs ; 1935, lois de Nuremberg ; 1938, « nuit de cristal ». La plupart des professions leur sont interdites.</li>
-            <li><strong>Le contrôle de la population par la propagande</strong> : le <span class="rouge">culte de la personnalité</span>, la supériorité de la race aryenne, la jeunesse embrigadée, obligatoirement dès 10 ans (le <em>Jungvolk</em>, puis la <em>Hitlerjugend</em>). À l’école, des programmes « corrigés » pour enseigner le racisme et l’eugénisme. Des livres brûlés dans de grands autodafés. Le salut nazi obligatoire, la croix gammée omniprésente, de grands rassemblements à Nuremberg.</li>
-            <li><strong>Le contrôle de la population par la Terreur</strong> : toute personne jugée « socialement nuisible » peut être arrêtée, déportée dans un camp, torturée ou exécutée. La terreur s’impose grâce à la SA (jusqu’en 1934), puis la SS et la police politique, la Gestapo. L’opposition est éliminée.</li>
-            <li><strong>Le contrôle de l’économie</strong> : une économie tournée vers la guerre, production d’armes, moins de chômeurs. D’après le cahier, de 1933 à 1938, les dépenses d’armement sont presque multipliées par 3, la production industrielle double et le nombre de chômeurs recule des deux tiers (voir la retouche dans la lecture complète).</li>
+            <li><strong>La propagande</strong> : <span class="rouge">culte de la personnalité</span>, salut nazi, croix gammée, rassemblements à Nuremberg et embrigadement des jeunes dès 10 ans. Le régime diffuse le racisme à l’école et brûle des livres lors d’autodafés.</li>
+            <li><strong>La terreur</strong> : la SA, la SS et la Gestapo (police politique) persécutent les opposants et les groupes visés par le régime. La SA perd de son influence en 1934.</li>
+            <li><strong>L’économie tournée vers la guerre</strong> : le réarmement stimule la production industrielle et contribue à la baisse du chômage.</li>
             <li><strong>La marche à la guerre</strong> : dès 1933, Hitler viole le traité de Versailles. Il remilitarise la Rhénanie, annexe l’Autriche (l’Anschluss, mars 1938), revendique les Sudètes (septembre 1938) : la France et le Royaume-Uni cèdent. En mars 1939, les nazis envahissent Prague. Ensuite, Hitler se tourne vers la Pologne.</li>
           </ul>
         </article>
@@ -178,7 +174,7 @@
             <li><strong>Au brouillon, quatre étapes</strong> : 1. repérer et définir les mots-clés du sujet, repérer ses bornes chronologiques ou géographiques, identifier la partie de la leçon qui le traite ; 2. noter en vrac des mots-clés et des savoirs ; 3. trouver un plan (par thèmes ou selon un ordre chronologique) et y répartir ses idées ; 4. prévoir une introduction (rédigée à la fin du brouillon), des paragraphes clairement identifiables et des mots de liaison.</li>
             <li><strong>La grille d’évaluation</strong> : travail au brouillon sur 5, qualité de la langue sur 5, contenu sur 10. Un brouillon entièrement rédigé est classé « fragile ».</li>
             <li><strong>Sur la forme</strong> : commencer en haut de page, mettre de la ponctuation (en particulier des virgules), ne jamais employer « etc. », utiliser un brouillon et des mots de liaison (or, cependant, pourtant, mais, alors que).</li>
-            <li><strong>Sur le fond</strong> : préciser la nature du document, dire qui est le personnage (« Qui est Staline ? »), prouver par des exemples précis et nombreux, utiliser le vocabulaire spécifique (propagande, Terreur, culte de la personnalité, goulags).</li>
+            <li><strong>Sur le fond</strong> : préciser la nature du document, identifier le personnage, appuyer ses idées sur des exemples précis et employer le vocabulaire du cours (propagande, terreur, culte de la personnalité, Goulag).</li>
           </ul>
         </article>
       </section>
@@ -186,8 +182,8 @@
       <section>
         <article class="card">
           <span class="tag">Manuel · chapitre 2 · p. 64-65</span>
-          <h2>Le mot du manuel : régime totalitaire</h2>
-          <p>Un régime totalitaire est une <strong>dictature qui contrôle l’ensemble de la société</strong>, au moyen :</p>
+          <h2 id="regime-totalitaire">Le mot du manuel : régime totalitaire</h2>
+          <p>Un régime totalitaire est une <strong>dictature qui cherche à contrôler l’ensemble de la société</strong>, au moyen :</p>
           <ul class="bullets">
             <li>d’un <strong>parti unique</strong> ;</li>
             <li>de la <strong>terreur</strong> ;</li>
@@ -203,11 +199,11 @@
       <section>
         <article class="card">
           <span class="tag">Cahier · partie 1 · 1914</span>
-          <h2>Les forces en présence</h2>
+          <h2 id="alliances-1914">Les forces en présence</h2>
           <ul class="bullets">
-            <li>Triple Entente : France, Royaume-Uni et Russie. Après 1914, l’Italie, la Grèce, la Roumanie et le Portugal les rejoignent.</li>
-            <li>Triple Alliance, les puissances centrales : Empire austro-hongrois et Empire allemand. La Bulgarie et l’Empire ottoman les rejoignent ensuite.</li>
-            <li>Le 28 juin 1914, l’héritier du trône d’Autriche-Hongrie est assassiné par un Serbe. L’enchaînement des alliances suit : l’Autriche-Hongrie déclare la guerre à la Serbie ; la Russie, alliée de la Serbie, mobilise, et l’Allemagne lui déclare la guerre le 1er août.</li>
+            <li><strong>Avant la guerre</strong> : la Triple Entente réunit la France, le Royaume-Uni et la Russie ; la Triple Alliance, l’Allemagne, l’Autriche-Hongrie et l’Italie.</li>
+            <li><strong>Pendant la guerre</strong> : l’Empire ottoman (1914) puis la Bulgarie (1915) rejoignent l’Allemagne et l’Autriche-Hongrie parmi les puissances centrales. L’Italie, neutre en 1914, combat aux côtés de l’Entente dès 1915.</li>
+            <li>Le 28 juin 1914, à Sarajevo, un nationaliste serbe de Bosnie assassine l’héritier d’Autriche-Hongrie. Le 28 juillet, l’Autriche-Hongrie déclare la guerre à la Serbie. La Russie mobilise pour soutenir la Serbie ; l’Allemagne lui déclare la guerre le 1er août.</li>
           </ul>
           <details class="source-cahier">
             <summary>Voir le document original : les alliances de 1914</summary>
@@ -220,7 +216,7 @@
 
         <article class="card">
           <span class="tag">Exercice du cahier</span>
-          <h2>Les armes, et le passage à la violence de masse</h2>
+          <h2 id="violence-de-masse">Les armes, et le passage à la violence de masse</h2>
           <p>Tu relèves : fusils, canon, obus, baïonnette, couteau, grenades, gaz asphyxiant, mitrailleuse, chars, avions équipés de mitrailleuses, lance-flammes.</p>
           <p>Phrase de conclusion du cahier : de nouvelles armes ont pour but de tuer le plus grand nombre de soldats ennemis. On entre dans la violence de masse.</p>
           <p>Autre réponse, sur la violence des combats : sur les fronts, des obus tombent à la seconde, des assauts sont lancés, les soldats se font mitrailler, reçoivent des obus, avancent parfois à partir de sacs de sable. Ils sentent la mort. Ils sont terrorisés.</p>
@@ -228,8 +224,8 @@
 
         <article class="card">
           <span class="tag">Schéma du cahier</span>
-          <h2>Les tranchées</h2>
-          <p>Le front n’évolue presque plus. Les armées sont en défense dans les tranchées : c’est la guerre de position. Avant cela, les armées se déplacent et attaquent : c’est la guerre de mouvement. La frise du cahier colore en clair la guerre de mouvement, en foncé la guerre de position.</p>
+          <h2 id="tranchees">Les tranchées</h2>
+          <p>Sur le front occidental, la guerre de mouvement domine au début du conflit puis en 1918. Entre les deux, les armées s’enterrent dans les tranchées : malgré les offensives, le front bouge peu. C’est la guerre de position.</p>
           <figure class="figure schema">
             <img src="tranchees.svg" alt="Vue en coupe : chaque armée a trois lignes de tranchées. Les deux premières lignes se font face de part et d’autre du no man’s land. L’artillerie se trouve derrière les troisièmes lignes." width="520" />
             <figcaption>À l’arrière, l’artillerie tire des obus. Pour donner l’assaut, les soldats sortent de la première ligne et tentent de franchir les barbelés du <em>no man’s land</em>.</figcaption>
@@ -238,15 +234,15 @@
 
         <article class="card">
           <span class="tag">Cahier · 1915</span>
-          <h2>Le génocide arménien</h2>
-          <p>En 1915 a lieu un génocide. Il est commis sur les populations arméniennes de l’Empire ottoman. Des civils arméniens sont regroupés, puis déportés dans le désert syrien. Ils meurent de faim, de soif, d’épuisement et de maladies. Le cours donne 1,5 million de morts, soit les deux tiers de la communauté arménienne de l’Empire ottoman. La Turquie actuelle refuse de reconnaître ce génocide.</p>
+          <h2 id="genocide-armenien">Le génocide arménien</h2>
+          <p>En 1915-1916, le gouvernement jeune-turc de l’Empire ottoman organise le génocide des Arméniens. Des civils sont massacrés ou déportés vers le désert syrien. Beaucoup meurent de faim, de soif, d’épuisement ou de maladie. Le cours retient une estimation de 1,5 million de morts.</p>
           <p>Ta réponse à l’exercice : les victimes sont les Arméniens, les bourreaux sont le gouvernement ottoman (les Jeunes-Turcs). Tu notes parmi les méthodes les violences, les marches forcées, la faim et la soif.</p>
-          <p><strong>Génocide.</strong> Destruction, en partie ou en totalité, d’un peuple pour des raisons ethniques, raciales ou religieuses. Cela suppose une planification.</p>
+          <p><strong>Génocide.</strong> Le critère décisif est l’intention de détruire tout ou partie d’un groupe en tant que tel, et non le seul nombre de victimes.</p>
         </article>
 
         <article class="card">
           <span class="tag">Cahier · partie 2 · 1916-1917</span>
-          <h2>L’enfer de Verdun</h2>
+          <h2 id="verdun">L’enfer de Verdun</h2>
           <div class="stats">
             <div class="stat"><strong>Fév. – déc. 1916</strong><span>Durée de la bataille</span></div>
             <div class="stat"><strong>+ de 300&nbsp;000</strong><span>morts, d’après le cours</span></div>
@@ -256,15 +252,15 @@
             <li>Un front qui n’évolue que très peu. Pourtant les Français empêchent la percée allemande.</li>
             <li>Violence extrême : millions d’obus, armes nouvelles, gaz, lance-flammes, mitrailleuses, mines.</li>
             <li>La souffrance des poilus : déluge de feu, peur, froid, boue, poux, fatigue. Des camarades meurent dans des assauts meurtriers. Des cadavres restent dans le no man’s land. Il y a le gaz et les rats.</li>
-            <li>En 1917, des mutineries éclatent. Des soldats désespérés refusent d’obéir aux ordres. Certains sont condamnés à mort par le tribunal militaire. Dans l’exercice, tu as écrit qu’ils en ont marre de la guerre et qu’ils se soulèvent pour la quitter.</li>
+            <li>En 1917, après l’échec de l’offensive du Chemin des Dames, des soldats français refusent collectivement de remonter à l’assaut. Ces mutineries ne signifient pas forcément un refus de défendre les lignes.</li>
           </ul>
-          <p>Le cours donne aussi un bilan plus large de la mobilisation : environ 70 millions de soldats mobilisés, Européens, Américains et soldats des colonies, plus de 9 millions de tués et 6 millions de mutilés. La fin du chapitre arrondit le bilan à 10 millions de morts.</p>
+          <p>Pour l’ensemble de la guerre, le cours donne environ 70 millions de soldats mobilisés et arrondit le bilan militaire à 10 millions de morts. Ce n’est pas le bilan de la seule bataille de Verdun.</p>
         </article>
 
         <article class="card">
           <span class="tag">Cahier · partie 3</span>
-          <h2>La guerre totale : la mobilisation de l’arrière</h2>
-          <p>La guerre est <strong>totale</strong> parce que chaque pays mobilise toute sa population et toutes ses ressources pour combattre.</p>
+          <h2 id="guerre-totale">La guerre totale : la mobilisation de l’arrière</h2>
+          <p>La guerre est <strong>totale</strong> parce que les États mobilisent à la fois les armées, les civils et les ressources économiques. Le mot « mondiale » désigne, lui, l’étendue du conflit.</p>
           <div class="defs">
             <article class="def">
               <h3>Une économie au service de la guerre</h3>
@@ -287,11 +283,11 @@
 
         <article class="card">
           <span class="tag">Cahier · partie 5 · 1917-1918</span>
-          <h2>Le bouleversement à l’Est, puis en Europe</h2>
+          <h2 id="revolutions-russes">Le bouleversement à l’Est, puis en Europe</h2>
           <ul class="bullets">
-            <li>Février 1917 : un mouvement révolutionnaire, ouvriers et paysans, conduit le tsar à abdiquer. Tu notes aussi les échecs militaires de la Russie.</li>
-            <li>24 et 25 octobre 1917 : les bolcheviks, communistes révolutionnaires dirigés par Lénine et Trotski, prennent le pouvoir. <span class="note">Retouche : le cahier dit « parti social-communiste fondé par Lénine » ; les bolcheviks sont en fait la branche, menée par Lénine, du parti social-démocrate russe.</span></li>
-            <li>Décisions de Lénine notées ensuite : paix séparée avec l’Allemagne, abolition de la propriété privée, guerre civile.</li>
+            <li>Révolution de Février : à Petrograd, les grèves et le ralliement de soldats aux manifestants conduisent le tsar à abdiquer. Un gouvernement provisoire se forme.</li>
+            <li>Révolution d’Octobre : les bolcheviks de Lénine et Trotski renversent le gouvernement provisoire. Les noms des deux révolutions suivent le calendrier russe de l’époque : les 24 et 25 octobre correspondent aux 6 et 7 novembre 1917 du calendrier actuel.</li>
+            <li>Les bolcheviks appellent à la paix et abolissent la propriété privée de la terre. Un armistice est conclu en décembre 1917 ; la paix de Brest-Litovsk est signée le 3 mars 1918.</li>
             <li>En Europe : vague de grèves. Certains mouvements s’inspirent du modèle russe, comme les spartakistes en Allemagne. Ces mouvements échouent.</li>
             <li>1917, sur la frise : les États-Unis entrent en guerre aux côtés de la Triple Entente.</li>
             <li>11 novembre 1918 : armistice de Rethondes.</li>
@@ -300,31 +296,30 @@
 
         <article class="card">
           <span class="tag">Cahier · partie 6 · juin 1919</span>
-          <h2>Une paix fragile</h2>
-          <p>Paix officielle, extraite du traité de Versailles, juin 1919.</p>
+          <h2 id="traite-versailles">Une paix fragile</h2>
+          <p>Le 11 novembre 1918, l’armistice suspend les combats avec l’Allemagne. Le 28 juin 1919, le traité de Versailles fixe les conditions de la paix.</p>
           <ul class="bullets">
             <li>L’Allemagne rend l’Alsace-Lorraine à la France, annexée en 1871 par l’Allemagne après la guerre de 1870.</li>
-            <li>Elle cède une bande au sud du Danemark, toutes ses colonies, et un territoire à l’est donné à la Pologne : le couloir de Dantzig, qui coupe l’Allemagne en deux.</li>
-            <li>Elle est privée de sa puissance militaire. La Rhénanie, le long du Rhin, est occupée.</li>
-            <li>Elle est jugée responsable de la guerre et doit payer des réparations, dont le montant est fixé en 1921 à 132 milliards de marks-or.</li>
-            <li>Le cours dit qu’elle est vue comme un « géant enchaîné » par les articles du traité, jugés ignominieux et accablants. C’est une paix humiliante, le Diktat, selon les Allemands qui n’ont pas pu participer aux négociations.</li>
+            <li>Elle perd ses colonies. Le corridor polonais, dit « couloir de Dantzig », donne à la Pologne accès à la Baltique et sépare la Prusse-Orientale du reste de l’Allemagne. Dantzig elle-même devient une ville libre.</li>
+            <li>Son armée de terre est limitée à 100&nbsp;000 hommes. La Rhénanie est démilitarisée et temporairement occupée par les Alliés.</li>
+            <li>L’article 231 tient l’Allemagne et ses alliés pour responsables des dommages de guerre. Le montant des réparations allemandes est fixé en 1921 à 132 milliards de marks-or.</li>
+            <li>L’Allemagne n’a pas participé aux négociations entre les vainqueurs. Beaucoup d’Allemands dénoncent une paix imposée, un <em>Diktat</em>.</li>
             <li>D’autres traités démembrent ensuite les empires centraux.</li>
           </ul>
-          <p>Ta réponse à l’exercice sur l’Allemagne : elle doit faire la paix avec la France, payer, elle est tenue pour la cause du début de la guerre, elle perd des colonies et des territoires, son économie est en désordre.</p>
-          <p>Bilan du chapitre : 10 millions de morts, des millions de mutilés, des veuves, des orphelins, des dégâts matériels importants, pénurie et inflation.</p>
+          <p>Bilan de la guerre : environ 10 millions de soldats morts, sans compter les victimes civiles, et d’importants dégâts matériels.</p>
         </article>
 
         <article class="card">
-          <h2>Vocabulaire du chapitre 1</h2>
+          <h2 id="vocabulaire-grande-guerre">Vocabulaire du chapitre 1</h2>
           <div class="defs">
             <article class="def"><h3>Front</h3><p>Lieu où les armées s’affrontent.</p></article>
-            <article class="def"><h3>Guerre de mouvement</h3><p>Les armées se déplacent et attaquent. Ce sont des offensives.</p></article>
+            <article class="def"><h3>Guerre de mouvement</h3><p>Les armées manœuvrent et le front se déplace rapidement.</p></article>
             <article class="def"><h3>Guerre de position</h3><p>Le front n’évolue presque plus. Les armées sont en position défensive dans les tranchées.</p></article>
-            <article class="def"><h3>Armistice</h3><p>On cesse les combats.</p></article>
+            <article class="def"><h3>Armistice</h3><p>Accord qui suspend les combats, à distinguer du traité de paix.</p></article>
             <article class="def"><h3>Pénurie</h3><p>Manque.</p></article>
-            <article class="def"><h3>Inflation</h3><p>Très forte hausse des prix.</p></article>
+            <article class="def"><h3>Inflation</h3><p>Hausse générale et durable des prix.</p></article>
             <article class="def"><h3>Réquisition</h3><p>Ordre qui oblige à fournir un service ou un bien matériel.</p></article>
-            <article class="def"><h3>Génocide</h3><p>Destruction en partie ou en totalité d’un peuple, pour des raisons ethniques, raciales ou religieuses. Suppose une planification.</p></article>
+            <article class="def"><h3>Génocide</h3><p>Actes commis dans l’intention de détruire, en tout ou en partie, un groupe national, ethnique, racial ou religieux en tant que tel.</p></article>
           </div>
         </article>
       </section>
@@ -332,21 +327,21 @@
       <section>
         <article class="card">
           <span class="tag">Chapitre 2 · introduction</span>
-          <h2>L’URSS de Staline (1924-1953)</h2>
+          <h2 id="urss-de-staline">L’URSS de Staline (1924-1953)</h2>
           <p><strong>URSS</strong> : Union des républiques socialistes soviétiques.</p>
           <p class="note">Compétences : pratiquer différents langages (élaboration de carte mentale, langage oral et écrit) ; analyser des documents de propagande.</p>
           <h3>Le bouleversement à l’Est</h3>
           <ul class="bullets">
-            <li>Février 1917 : un mouvement révolutionnaire, ouvriers et paysans, conduit le tsar à abdiquer.</li>
-            <li>24 et 25 octobre 1917 : les bolcheviks, communistes révolutionnaires dirigés par Lénine et Trotski, s’emparent du pouvoir.</li>
-            <li>Aussitôt, deux mesures sont prises par Lénine : la signature d’une paix séparée avec l’Allemagne, et l’abolition de la propriété privée, qui mène à la guerre civile.</li>
-            <li>Lénine meurt en 1924. Staline prend alors le pouvoir et le garde de 1924 à 1953. Il succède à Lénine et va poursuivre la tâche entreprise par ce dernier.</li>
+            <li>En Russie, la révolution de Février 1917 provoque l’abdication du tsar. En octobre, les bolcheviks de Lénine et Trotski renversent le gouvernement provisoire.</li>
+            <li>Les décrets sur la paix et sur la terre appellent à négocier et abolissent la propriété privée des terres. La paix séparée est signée en mars 1918.</li>
+            <li>Pendant la guerre civile, les bolcheviks installent une dictature. L’URSS est fondée en 1922.</li>
+            <li>1924-1953 est le repère du cahier : de la mort de Lénine à celle de Staline. Staline ne devient pas le chef incontesté dès 1924 : il écarte progressivement ses rivaux.</li>
           </ul>
         </article>
 
         <article class="card">
           <span class="tag">Carte mentale du cahier</span>
-          <h2>L’URSS de Staline : un système totalitaire</h2>
+          <h2 id="systeme-stalinien">L’URSS de Staline : un système totalitaire</h2>
           <div class="defs">
             <article class="def">
               <h3>Un seul chef</h3>
@@ -371,17 +366,17 @@
 
         <article class="card">
           <span class="tag">Cahier · 1. Dans les campagnes</span>
-          <h2>La collectivisation forcée</h2>
+          <h2 id="collectivisation">La collectivisation forcée</h2>
           <ul class="bullets">
-            <li>Mise en place de la <span class="rouge">collectivisation</span> dans les campagnes : mise en commun des terres, des bâtiments et des outils dans de grandes exploitations collectives. 93 % des terres sont collectivisées en 1937.</li>
-            <li>Mais la collectivisation est forcée. Les paysans, surtout les plus aisés, les <strong>koulaks</strong>, sont réticents. Malgré la propagande, ils redoutent la perte de leur autonomie et refusent de livrer leurs biens.</li>
-            <li>Le parti et la police politique, le <strong>NKVD</strong>, sont donc chargés de faire appliquer cette décision par la force. Ceux qui refusent sont déportés au <strong>goulag</strong>, camp de concentration et de travaux forcés.</li>
-            <li>Bilan : une famine (6 millions de morts d’après le cours) et 20 millions de déportés entre 1929 et 1953.</li>
+            <li>La <span class="rouge">collectivisation</span> regroupe terres, bâtiments et outils dans de grandes exploitations collectives. Beaucoup de paysans craignent de perdre leurs biens et leur autonomie.</li>
+            <li>Le régime désigne comme <strong>koulaks</strong> des paysans aisés mais aussi de simples opposants à cette politique. Il confisque leurs biens et déporte des familles entières. Certains sont exécutés.</li>
+            <li>La police politique impose ces mesures par la force. Elle est intégrée au <strong>NKVD</strong> en 1934, après le début de la collectivisation.</li>
+            <li>La collectivisation forcée et les réquisitions de récoltes provoquent une famine meurtrière en URSS, notamment en Ukraine.</li>
           </ul>
           <div class="stats">
-            <div class="stat"><strong>93 %</strong><span>des terres collectivisées en 1937</span></div>
-            <div class="stat"><strong>6 millions</strong><span>de morts de la famine, d’après le cours</span></div>
-            <div class="stat"><strong>20 millions</strong><span>de déportés entre 1929 et 1953</span></div>
+            <div class="stat"><strong>1929</strong><span>« Grand tournant »</span></div>
+            <div class="stat"><strong>1932-1933</strong><span>famine en URSS</span></div>
+            <div class="stat"><strong>93 %</strong><span>chiffre de collectivisation retenu par le cahier pour 1937</span></div>
           </div>
         </article>
 
@@ -397,7 +392,7 @@
 
         <article class="card">
           <span class="tag">Schéma du cahier</span>
-          <h2>Le goulag</h2>
+          <h2 id="goulag">Le goulag</h2>
           <details class="source-cahier">
             <summary>Voir le document original : le schéma du goulag</summary>
             <figure class="figure">
@@ -405,23 +400,23 @@
               <figcaption>Schéma en étoile autour du mot « goulag », au crayon, au milieu de la page.</figcaption>
             </figure>
           </details>
-          <p>Branches du schéma : travaux forcés, rations de famine, esclavage, Sibérie, opposants, conditions extrêmes, tortures, koulaks arrêtés, 10 millions de morts.</p>
-          <p class="note">Retouche à vérifier : « 10 millions de morts » est écrit sur le schéma. Les historiens comptent plutôt environ 18 millions de personnes passées par le goulag et 1,5 à 2 millions de morts dans les camps. À vérifier avec le cours de Mme Grillon. La lecture de « esclavage » et de « rations » est incertaine sur le scan.</p>
+          <p>Le <strong>Goulag</strong> désigne l’administration soviétique des camps puis, par extension, le système des camps de travaux forcés. Les détenus y subissent la faim, l’épuisement et les violences.</p>
+          <p class="note">Ne confonds pas les personnes passées par les camps, celles qui y sont mortes et les familles déportées vers des lieux de résidence forcée. Toutes les personnes déportées ne sont pas détenues dans un camp.</p>
         </article>
 
         <article class="card">
           <span class="tag">Cahier · 2. Dans l’industrie</span>
-          <h2>Priorité à l’industrie, et un héros : Stakhanov</h2>
+          <h2 id="stakhanov">Priorité à l’industrie, et un héros : Stakhanov</h2>
           <ul class="bullets">
             <li>Priorité à l’industrie lourde. Les chiffres sont truqués.</li>
-            <li>On invente des héros, comme l’ouvrier Stakhanov, qui a battu un record de productivité. Note en marge du cahier : travail à la mine, 31 août 1935.</li>
-            <li>Conclusion du cours, en rouge : le contrôle de l’économie est total.</li>
+            <li>Le 31 août 1935, la propagande attribue au mineur Stakhanov un record obtenu avec l’aide d’une équipe. Elle en fait un héros à imiter.</li>
+            <li>L’État fixe les objectifs de production : c’est une économie planifiée.</li>
           </ul>
         </article>
 
         <article class="card">
           <span class="tag">Cahier · 3. Le contrôle des hommes</span>
-          <h2>3. Le contrôle des hommes : purges, culte de la personnalité, Grande Terreur</h2>
+          <h2 id="purges-staliniennes">3. Le contrôle des hommes : purges, culte de la personnalité, Grande Terreur</h2>
           <details class="source-cahier">
             <summary>Voir le document original : le contrôle des hommes</summary>
             <figure class="figure">
@@ -429,7 +424,7 @@
               <figcaption>La leçon, avec en rouge « la Grande Terreur », « c’est le culte de la personnalité » et la phrase de conclusion. En bas de page, le début de ta réponse sur l’affiche de propagande.</figcaption>
             </figure>
           </details>
-          <p>La délation, les quotas d’exécution, les anciens du Parti sont éliminés : on appelle cela « les <strong>purges staliniennes</strong> ».</p>
+          <p>Les <strong>purges staliniennes</strong> écartent ou éliminent des adversaires réels ou supposés, notamment au sein du Parti et de l’armée.</p>
           <h3>a. La propagande</h3>
           <ul class="bullets">
             <li>Désormais, il faut « montrer la réalité, non pas comme elle est, mais telle qu’elle devrait être ».</li>
@@ -438,11 +433,11 @@
           </ul>
           <h3>b. La Terreur s’intensifie</h3>
           <ul class="bullets">
-            <li>De 1936 à 1938, Staline instaure <span class="rouge">la Grande Terreur</span>. Par la délation, des quotas d’exécution, des procès truqués, il fait éliminer « les ennemis du Parti », les grandes figures du Parti et tous ses anciens proches : 0,7 million de morts.</li>
+            <li>Le cahier retient 1936-1938, des premiers procès de Moscou à la fin de la <span class="rouge">Grande Terreur</span>. Les opérations de masse du NKVD en 1937-1938 font environ 700&nbsp;000 exécutés, bien au-delà des dirigeants du Parti.</li>
             <li>Les opposants sont torturés, jugés sommairement. Des procès politiques condamnent des scientifiques, des ingénieurs accusés de saboter l’économie soviétique.</li>
-            <li>Les « ennemis du peuple » sont condamnés à mort ou à la « rééducation par le travail » dans les goulags.</li>
+            <li>Les « ennemis du peuple » risquent la mort ou les travaux forcés dans les camps du Goulag.</li>
           </ul>
-          <p>Conclusion du cours, en rouge : <span class="rouge">système totalitaire : aucun individu n’échappe au contrôle du régime</span>.</p>
+          <p>La formule du cahier <span class="rouge">« aucun individu n’échappe au contrôle du régime »</span> décrit une ambition de contrôle total, pas une adhésion unanime.</p>
         </article>
 
         <article class="card">
@@ -455,33 +450,32 @@
               <figcaption>En haut, le bilan du contrôle de l’économie. Au milieu, le schéma en étoile autour du mot « Terreur », au crayon. En bas, la méthode d’analyse de document.</figcaption>
             </figure>
           </details>
-          <p>Branches du schéma : victimes, collectivisation, famine, Ukraine, 1933, 6 millions de morts, Grande Terreur, condamnation des opposants, environ 1 000 morts par jour, goulags, quotas d’exécution, déportation, camps de concentration, Sibérie, travaux forcés.</p>
-          <p>En dessous, tu as écrit : ennemis = fusillés, torturés, tout le monde y passe.</p>
-          <p class="note">Retouche : dans un brouillon, « 1 000 morts par jour » et « 6 millions de morts condamnés » mélangent deux épisodes différents. La famine de 1933 en Ukraine (environ 6 millions de morts d’après le cours) et la Grande Terreur de 1936-1938 (0,7 million d’exécutés, soit environ 700&nbsp;000 personnes) sont deux choses distinctes. Le « 0,7 M » du cahier correspond bien aux exécutions de 1936-1938.</p>
+          <p>Deux épisodes à distinguer : la famine de 1932-1933 et les exécutions de masse de 1937-1938. Les quotas d’exécution et les procès truqués relèvent de la Grande Terreur.</p>
+          <p class="note">Les estimations varient : 6 à 7 millions de morts de la famine est un ordre de grandeur pour l’ensemble de l’URSS, pas pour la seule Ukraine.</p>
         </article>
 
         <article class="card">
           <span class="tag">Méthode du cahier</span>
-          <h2>Méthode : analyser une affiche de propagande</h2>
+          <h2 id="analyse-affiche">Méthode : analyser une affiche de propagande</h2>
           <p>Trois étapes, dans l’ordre : <strong>1. Ce que je vois</strong>, <strong>2. Ce que je sais</strong>, <strong>3. Ce que j’en déduis</strong>.</p>
           <h3>Affiche 1 : Staline au gouvernail</h3>
           <ul class="bullets">
             <li><strong>Je vois</strong> : Staline tient un gouvernail sur lequel est écrit « URSS ». Derrière lui, le drapeau rouge avec le marteau et la faucille occupe la moitié de l’affiche, et une étoile rouge est dans le fond. Staline porte la tenue d’un capitaine de navire, il se tient droit et regarde devant lui. Trois éléments prennent toute la place : Staline, le drapeau, l’URSS ; les trois ne font qu’un.</li>
-            <li><strong>Je sais</strong> : Staline dirige seul l’URSS, c’est un régime totalitaire dirigé par un seul homme. L’étoile représente la révolution qui doit s’étendre au monde.</li>
-            <li><strong>J’en déduis</strong> : Staline veut conquérir le monde et être le seul chef. Il est sûr de lui, il regarde le peuple.</li>
+            <li><strong>Je sais</strong> : Staline impose une dictature en URSS. Le cahier associe l’étoile à l’idée de révolution mondiale.</li>
+            <li><strong>J’en déduis</strong> : l’affiche présente Staline comme le seul guide du pays. L’image ne suffit pas à établir ses intentions personnelles.</li>
           </ul>
           <h3>Affiche 2 : Staline avec des enfants</h3>
           <ul class="bullets">
             <li><strong>Je vois</strong> : Staline avec des enfants qui ont l’air joyeux, souriants et habillés correctement. Il regarde les enfants. Au fond, une ville et de la verdure, le drapeau de l’URSS et l’étoile rouge. Staline porte un ensemble de capitaine. Un petit lui offre un dessin du Kremlin en rouge avec les symboles du communisme.</li>
-            <li><strong>Je sais</strong> : Staline dirige seul l’URSS, régime totalitaire. Il n’aime pas le peuple, et le peuple le craint : Grande Terreur de 1936 à 1938, famine de 1933 avec 6 millions de morts.</li>
-            <li><strong>J’en déduis</strong> : c’est de la propagande, pour faire croire que l’URSS va bien et que les gens sont contents d’être communistes, ce qui n’est pas le cas du tout. Staline est présenté comme un père protecteur, déifié : c’est le culte de la personnalité. Staline manipule la jeunesse et encourage à dénoncer toute opposition.</li>
+            <li><strong>Je sais</strong> : le régime de Staline recourt à la propagande et à la terreur.</li>
+            <li><strong>J’en déduis</strong> : l’affiche présente Staline comme un père protecteur. C’est le culte de la personnalité. Le sourire des enfants sur l’affiche ne prouve pas ce que pense la population.</li>
           </ul>
           <p class="note">Les réponses sont résumées à partir de plusieurs brouillons du cahier. La deuxième affiche est décrite sur une page qui n’est pas affichée ici.</p>
         </article>
 
         <article class="card" data-recent>
           <span class="tag">Méthode du cahier</span>
-          <h2>Méthodologie : la forme et le fond d’un devoir</h2>
+          <h2 id="methode-devoir">Méthodologie : la forme et le fond d’un devoir</h2>
           <p class="note">Page « Méthodologie » du cahier : des conseils notés à propos d’un devoir sur Staline. Ceux sur la forme valent pour tous les devoirs rédigés.</p>
           <h3>1. Sur la forme</h3>
           <ol class="bullets">
@@ -496,44 +490,43 @@
             <li>Préciser la nature du document.</li>
             <li>Qui est Staline ?</li>
             <li>La Terreur est à prouver par des exemples précis et nombreux.</li>
-            <li>Il faut utiliser le vocabulaire spécifique. Exemples : propagande, Terreur, culte de la personnalité, goulags.</li>
+            <li>Il faut utiliser le vocabulaire spécifique. Exemples : propagande, terreur, culte de la personnalité, camps du Goulag.</li>
           </ol>
           <p class="note">Pour les points 2 et 3, tout est dans le cours plus haut. Staline : le seul chef de l’URSS, de 1924 à 1953, qui détient tous les pouvoirs. Des exemples précis pour la Terreur : la police politique (le NKVD), les déportations au goulag, la Grande Terreur de 1936 à 1938, les procès truqués, les quotas d’exécution, 0,7 million de morts.</p>
         </article>
 
         <article class="card">
-          <h2>Vocabulaire du chapitre 2</h2>
+          <h2 id="vocabulaire-urss">Vocabulaire du chapitre 2</h2>
           <div class="defs">
             <article class="def"><h3>URSS</h3><p>Union des républiques socialistes soviétiques.</p></article>
-            <article class="def"><h3>Dictature</h3><p>Un seul chef détient tous les pouvoirs.</p></article>
-            <article class="def"><h3>Système totalitaire</h3><p>Un seul chef, une idéologie, le contrôle de la population par la propagande et la Terreur, le contrôle de l’économie : aucun individu n’échappe au contrôle du régime.</p></article>
+            <article class="def"><h3>Dictature</h3><p>Régime où une personne ou un groupe concentre le pouvoir, sans véritable contre-pouvoir.</p></article>
+            <article class="def"><h3>Système totalitaire</h3><p>Dictature qui cherche à contrôler toute la société et à imposer une idéologie par le parti unique, la propagande et la terreur.</p></article>
             <article class="def"><h3>Collectivisation</h3><p>Mise en commun des terres, des bâtiments et des outils dans de grandes exploitations collectives.</p></article>
-            <article class="def"><h3>Koulaks</h3><p>Paysans aisés, propriétaires de leurs terres, réticents à la collectivisation : ils refusent de livrer leurs biens. Le régime en fait des ennemis et les déporte.</p></article>
-            <article class="def"><h3>NKVD</h3><p>La police politique : arrestations, torture, déportations dans les goulags. Chargée avec le parti d’imposer la collectivisation par la force.</p></article>
-            <article class="def"><h3>Goulag</h3><p>Camp de concentration et de travaux forcés où sont déportés ceux qui refusent, et où les « ennemis du peuple » sont envoyés en « rééducation par le travail ».</p></article>
-            <article class="def"><h3>Propagande</h3><p>Montrer la réalité non pas telle qu’elle est, mais telle qu’elle devrait être. Elle est omniprésente.</p></article>
+            <article class="def"><h3>Koulaks</h3><p>À l’origine, paysans aisés. Le régime étend cette étiquette aux paysans accusés de résister à la collectivisation.</p></article>
+            <article class="def"><h3>NKVD</h3><p>Organisme soviétique chargé des affaires intérieures, qui intègre la police politique en 1934.</p></article>
+            <article class="def"><h3>Goulag</h3><p>Administration et, par extension, ensemble des camps de travaux forcés soviétiques.</p></article>
+            <article class="def"><h3>Propagande</h3><p>Ensemble de moyens utilisés pour influencer l’opinion et faire adhérer à une idée ou à un régime.</p></article>
             <article class="def"><h3>Culte de la personnalité</h3><p>Staline est déifié, glorifié par la propagande : journaux, écrivains et cinéastes le présentent comme un père protecteur.</p></article>
-            <article class="def"><h3>Purges staliniennes</h3><p>L’élimination des anciens du Parti, par la délation et des quotas d’exécution.</p></article>
-            <article class="def"><h3>Grande Terreur</h3><p>De 1936 à 1938, Staline fait éliminer « les ennemis du Parti », les grandes figures du Parti et ses anciens proches par la délation, des quotas d’exécution et des procès truqués. 0,7 million de morts.</p></article>
+            <article class="def"><h3>Purges staliniennes</h3><p>Exclusion, arrestation ou exécution de personnes jugées déloyales, notamment dans le Parti et l’armée.</p></article>
+            <article class="def"><h3>Grande Terreur</h3><p>Répression de masse qui culmine en 1937-1938 : arrestations, quotas d’exécution et environ 700&nbsp;000 personnes fusillées.</p></article>
           </div>
-          <p class="note">Le cahier ne donne pas de définition formelle de ces mots : les définitions reprennent les phrases du cours.</p>
+          <p class="note">Ces définitions précisent le vocabulaire du cahier.</p>
         </article>
       </section>
 
       <section>
         <article class="card">
           <span class="tag">Chapitre 3 · I. Quelles causes portent Hitler au pouvoir ?</span>
-          <h2>L’Allemagne nazie : l’arrivée de Hitler au pouvoir</h2>
+          <h2 id="arrivee-hitler">L’Allemagne nazie : l’arrivée de Hitler au pouvoir</h2>
           <p class="note">Le cahier laisse la ligne « compétence travaillée » vide pour ce chapitre.</p>
-          <p><strong>Intro.</strong> En Allemagne, le régime de la <strong>République de Weimar</strong> est mis en place dès 1918. Le président Hindenburg est à sa tête.</p>
-          <p class="note">Retouche : la République de Weimar est bien proclamée en novembre 1918, mais son premier président est Friedrich Ebert. Hindenburg n’est élu président qu’en 1925, et c’est bien lui qui est à la tête de l’État au moment de l’arrivée de Hitler.</p>
+          <p>La République est proclamée en novembre 1918. En 1919, Friedrich Ebert devient son premier président et la Constitution de Weimar est adoptée. Hindenburg est élu président en 1925.</p>
           <h3>Un contexte favorable aux nazis</h3>
           <ul class="bullets">
             <li><strong>Laver l’affront de Versailles</strong>, le Diktat, l’humiliation : Hitler séduit les anciens combattants.</li>
-            <li><strong>La peur des communistes</strong> : l’Allemagne est touchée par des violences des partis extrémistes, notamment les communistes. Hitler se présente comme le rempart contre les communistes.</li>
+            <li><strong>La peur des communistes</strong> : Hitler se présente comme un rempart contre le communisme, alors que les milices nazies participent elles-mêmes aux violences politiques.</li>
             <li><strong>La crise de 1929</strong>, survenue aux États-Unis, plonge l’Amérique dans une crise profonde (chômage, faillites). Le pays rapatrie alors les capitaux investis en Europe, ce qui plonge l’Allemagne dans une crise profonde : 6 millions de chômeurs en 1932, un record absolu. Hitler se présente comme le sauveur, promet du travail et un programme d’aide sociale.</li>
-            <li><strong>Le soutien des élites</strong> : la grande bourgeoisie et les grands industriels apportent leur soutien à Hitler. Plutôt les nazis que les communistes.</li>
-            <li><strong>Les élections de 1932</strong> : aux élections législatives, le parti nazi arrive en tête. Les autres partis n’ont pas réussi à s’unir pour le contrer.</li>
+            <li><strong>Des soutiens</strong> : une partie des industriels et des responsables conservateurs soutient Hitler, notamment par anticommunisme.</li>
+            <li><strong>Les élections de 1932</strong> : le parti nazi arrive en tête, sans majorité absolue. Hitler n’est pas élu chancelier : le président Hindenburg le nomme le 30 janvier 1933.</li>
           </ul>
           <div class="stats">
             <div class="stat"><strong>1918</strong><span>République de Weimar</span></div>
@@ -544,28 +537,25 @@
 
         <article class="card" data-recent>
           <span class="tag">Chapitre 3 · II. La dictature s’installe</span>
-          <h2>En quelques mois, la dictature s’installe</h2>
+          <h2 id="dictature-nazie">En quelques mois, la dictature s’installe</h2>
           <p class="note">Le cahier renvoie ici à l’activité « carte mentale » : elle est dans les deux cartes qui suivent.</p>
           <ul class="bullets">
-            <li>Dès <strong>février 1933</strong>, l’incendie du Reichstag sert de prétexte à Hitler pour interdire les autres partis.</li>
-            <li>Des premières mesures suspendent les libertés individuelles et fondamentales : désormais, il n’y a plus de liberté d’opinion, de presse, de réunion, donc plus de démocratie.</li>
-            <li>Les opposants allemands sont éliminés. <strong>Dachau</strong>, le premier camp de concentration nazi, ouvre dès 1933 et, d’après le cahier, 1 million d’Allemands y mourront avant 1939 : les communistes, syndicalistes, socialistes, opposants de toutes sortes…</li>
-            <li>En <strong>mars 1933</strong>, Hitler se fait voter les pleins pouvoirs. En <strong>juillet</strong>, un seul parti est désormais toléré.</li>
-            <li>En <strong>août 1934</strong>, à la mort de Hindenburg, Hitler devient le « Reichsführer », le seul dirigeant de l’Allemagne (cumulant les fonctions de chancelier et de président du Reich).</li>
+            <li>Après l’incendie du Reichstag du <strong>27 février 1933</strong>, un décret suspend les libertés d’expression, de presse et de réunion. Des milliers de communistes sont arrêtés.</li>
+            <li>Le <strong>22 mars 1933</strong>, le camp de concentration de <strong>Dachau</strong> ouvre pour interner des opposants politiques, notamment des communistes, des socialistes et des syndicalistes.</li>
+            <li>Le <strong>23 mars</strong>, le Reichstag vote sous la contrainte les pleins pouvoirs : le gouvernement peut faire des lois sans le Parlement. En <strong>juillet</strong>, le parti nazi reste seul autorisé.</li>
+            <li>En <strong>août 1934</strong>, à la mort de Hindenburg, Hitler cumule les fonctions de chancelier et de président sous le titre de « Führer et chancelier du Reich ».</li>
           </ul>
           <div class="stats">
             <div class="stat"><strong>Février 1933</strong><span>incendie du Reichstag, libertés suspendues</span></div>
             <div class="stat"><strong>Mars 1933</strong><span>Hitler se fait voter les pleins pouvoirs</span></div>
             <div class="stat"><strong>Juillet 1933</strong><span>un seul parti est toléré</span></div>
           </div>
-          <p class="note">Retouche : après l’incendie du Reichstag, c’est d’abord le parti communiste qui est interdit, comme l’écrit le manuel. Les autres partis disparaissent dans les mois qui suivent, jusqu’à juillet 1933, où le parti nazi reste le seul autorisé : c’est la date que donne aussi le cahier.</p>
-          <p class="note">Retouche à vérifier : Dachau ouvre bien en 1933, mais « 1 million » de morts avant 1939 ne peut pas être le bilan de ce camp. Environ 200&nbsp;000 personnes y sont détenues entre 1933 et 1945 et environ 41&nbsp;500 y meurent, surtout pendant la guerre. Le million correspond probablement aux Allemands arrêtés et internés pour des raisons politiques avant 1939, et non à des morts. À vérifier avec le cours de Mme Grillon.</p>
-          <p class="note">Retouche : le cahier écrit « Reichsführer », comme le manuel. Le titre exact que prend Hitler en août 1934 est « Führer et chancelier du Reich ». « Reichsführer » est en réalité le titre du chef de la SS, Himmler. L’idée à retenir est la bonne : Hitler cumule les deux fonctions et devient le seul dirigeant.</p>
+          <p class="note">Dachau et ses camps annexes : plus de 200&nbsp;000 détenus entre 1933 et 1945, dont environ 41&nbsp;500 morts. Ne confonds pas internements et décès.</p>
         </article>
 
         <article class="card">
           <span class="tag">Carte mentale du cahier</span>
-          <h2>L’Allemagne nazie : un seul chef, une idéologie</h2>
+          <h2 id="hitler-et-nsdap">L’Allemagne nazie : un seul chef, une idéologie</h2>
           <details class="source-cahier">
             <summary>Voir le document original : la dictature et l’idéologie nazies</summary>
             <figure class="figure">
@@ -574,19 +564,19 @@
             </figure>
           </details>
           <ul class="bullets">
-            <li><strong>Un seul chef</strong> : Hitler détient tous les pouvoirs de 1933 à 1945. On doit l’appeler le <strong>Führer</strong>. <span class="rouge">Une dictature</span> : Hitler détient tous les pouvoirs et le peuple le suit.
+            <li><strong>Un seul chef</strong> : Hitler concentre progressivement les pouvoirs et impose une <span class="rouge">dictature</span>. La propagande le présente comme le <strong>Führer</strong> (« guide »).
               <ul class="bullets">
                 <li>1920 : création du NSDAP, le parti nazi ;</li>
                 <li>30 janvier 1933 : Hitler devient chancelier (Premier ministre) ;</li>
                 <li>août 1934 : Hindenburg meurt.</li>
               </ul>
             </li>
-            <li><strong>Une idéologie</strong> : le totalitarisme, le nazisme, antisémite et raciste. Des symboles :
+            <li><strong>Une idéologie</strong> : le nazisme, antisémite et raciste. Symboles et thèmes de propagande :
               <ul class="bullets">
                 <li>la croix gammée ;</li>
                 <li>le salut nazi ;</li>
                 <li>l’emblème du parti nazi ;</li>
-                <li>la race aryenne ;</li>
+                <li>le mythe de la « race aryenne » ;</li>
                 <li>le culte du corps : « le peuple allemand n’a pas le droit d’avoir des failles » ;</li>
                 <li><em>Mein Kampf</em>, le livre de Hitler.</li>
               </ul>
@@ -597,7 +587,7 @@
 
         <article class="card">
           <span class="tag">Carte mentale du cahier</span>
-          <h2>L’Allemagne nazie : contrôle de la population, contrôle de l’économie</h2>
+          <h2 id="controle-nazi">L’Allemagne nazie : contrôle de la population, contrôle de l’économie</h2>
           <details class="source-cahier">
             <summary>Voir le document original : le contrôle de la population et de l’économie</summary>
             <figure class="figure">
@@ -610,7 +600,7 @@
               <ul class="bullets">
                 <li><span class="rouge">le culte de la personnalité</span> : des pratiques diverses qui poussent à considérer un homme comme un héros, un surhomme ;</li>
                 <li>la jeunesse est embrigadée dès 10 ans, pour penser allemand, vivre allemand, soutenir l’Allemagne ;</li>
-                <li>une vision d’un corps parfait et la supériorité de la race aryenne.</li>
+                <li>le culte du corps et la prétendue supériorité d’une « race aryenne ».</li>
               </ul>
             </li>
             <li><strong>Le contrôle de la population, <span class="rouge">par la Terreur</span></strong> :
@@ -623,7 +613,7 @@
             <li><strong><span class="rouge">Le contrôle de l’économie</span></strong> : une économie tournée vers la guerre.
               <ul class="bullets">
                 <li>développement de la production d’armes ;</li>
-                <li>moins de chômeurs, plus de travail, plus de productivité.</li>
+                <li>hausse de la production industrielle et baisse du chômage.</li>
               </ul>
             </li>
           </ul>
@@ -632,26 +622,24 @@
 
         <article class="card" data-recent>
           <span class="tag">Chapitre 3 · III. L’idéologie nazie</span>
-          <h2>L’idéologie nazie : totalitaire, raciale et raciste</h2>
-          <p>1923 : dans <em>Mein Kampf</em> (« Mon combat »), Hitler expose son idéologie.</p>
+          <h2 id="ideologie-nazie">L’idéologie nazie : totalitaire, raciale et raciste</h2>
+          <p>Après son coup d’État manqué de 1923, Hitler commence à rédiger <em>Mein Kampf</em> (« Mon combat ») en prison en 1924. Le premier tome paraît en 1925.</p>
           <ul class="bullets">
             <li>Le chef est le <strong>Führer</strong> (le guide) : il a tous les pouvoirs et conduit le peuple, qui doit lui obéir.</li>
-            <li>Elle repose sur l’<strong>inégalité des races</strong>, l’affirmation d’une race supérieure (les Aryens).</li>
-            <li>La race supérieure doit bénéficier d’un <strong>espace vital</strong> (<em>Lebensraum</em>) important : il lui faut conquérir des territoires à l’Est, par la guerre si nécessaire.</li>
-            <li>Les Juifs sont présentés comme un danger pour la race supérieure, comme les responsables des malheurs de l’Allemagne : ils seraient un « virus », des « parasites ». Pour les nazis, il faut donc les séparer des Allemands.</li>
+            <li>Les nazis prétendent hiérarchiser les humains en « races » et affirment la supériorité des « Aryens ». Cette croyance raciste n’a aucun fondement scientifique.</li>
+            <li>Hitler revendique un <strong>espace vital</strong> (<em>Lebensraum</em>) pour justifier la conquête de territoires à l’Est.</li>
+            <li>Par antisémitisme, les nazis rendent les Juifs responsables des malheurs du pays et veulent les exclure de la société allemande.</li>
           </ul>
-          <p class="note">Ces quatre points résument ce que Hitler écrit : ce sont les idées des nazis, fausses et dangereuses, que le cours expose pour comprendre la suite. Elles ne décrivent pas la réalité.</p>
-          <p class="note">Retouche : le cahier date <em>Mein Kampf</em> de 1923. C’est l’année du coup d’État manqué de Hitler ; il rédige le livre en prison en 1924 et le publie en 1925. Le manuel le dit de la même façon : après la tentative de 1923, il « rédige <em>Mein Kampf</em> en prison ».</p>
         </article>
 
         <article class="card" data-recent>
           <span class="tag">Cahier · III (suite) · 1933-1938</span>
-          <h2>Dès 1933, les Juifs sont persécutés</h2>
+          <h2 id="persecutions-antisemites">Dès 1933, les Juifs sont persécutés</h2>
           <p>Dès 1933, les Juifs sont persécutés, et cela va empirer au fil des années.</p>
           <ul class="bullets">
             <li><strong>1933</strong> : boycott des magasins juifs. Les SA en interdisent l’entrée.</li>
-            <li><strong>1935</strong> : lois de Nuremberg, qui séparent les Juifs des non-Juifs et remettent en cause la citoyenneté des Juifs.</li>
-            <li><strong>1938</strong> : c’est la « nuit de cristal » (<em>Kristallnacht</em>), un pogrom : les synagogues sont brûlées et les vitres des magasins juifs sont cassées. De plus, la plupart des professions sont désormais interdites aux Juifs.</li>
+            <li><strong>1935</strong> : les lois de Nuremberg privent les Juifs de la citoyenneté du Reich et leur interdisent d’épouser des personnes considérées comme « de sang allemand ».</li>
+            <li><strong>9-10 novembre 1938</strong> : la « nuit de cristal » est un pogrom organisé par les nazis. Des Juifs sont assassinés, des milliers sont arrêtés, des synagogues incendiées et des magasins pillés.</li>
           </ul>
           <div class="stats">
             <div class="stat"><strong>1933</strong><span>boycott des magasins juifs</span></div>
@@ -662,37 +650,32 @@
 
         <article class="card" data-recent>
           <span class="tag">Cahier · III (suite) · la population</span>
-          <h2>Une population à la fois embrigadée et terrorisée</h2>
+          <h2 id="embrigadement-et-terreur">Une population à la fois embrigadée et terrorisée</h2>
           <ul class="bullets">
-            <li><strong>La jeunesse est embrigadée</strong>, c’est obligatoire dès l’âge de 10 ans : dans le <em>Jungvolk</em>, puis la <em>Hitlerjugend</em> (les Jeunesses hitlériennes), où on lui apprend le racisme et le maniement des armes.</li>
-            <li><strong>À l’école</strong>, les programmes sont revus et « corrigés » dans une optique d’éducation au racisme et à l’eugénisme (pour les nazis, une race pure ne peut tolérer d’éléments handicapés mentaux en son sein : l’opération T4 les éliminera par le gaz…).</li>
-            <li><strong>On brûle les livres</strong> jugés indésirables dans de grands autodafés (rassemblements autour d’un feu).</li>
-            <li><strong>Le salut nazi est obligatoire</strong> (« Heil Hitler »), la croix gammée est omniprésente et la population est fanatisée dans de grands rassemblements à Nuremberg.</li>
-            <li><strong>La terreur</strong> s’impose grâce à la SA (jusqu’en 1934), puis la SS et la Gestapo. L’opposition est éliminée.</li>
+            <li><strong>La jeunesse est embrigadée</strong> dès 10 ans. Les garçons entrent au <em>Jungvolk</em>, puis, à 14 ans, dans la branche adolescente de la <em>Hitlerjugend</em>. Les filles ont des organisations distinctes. L’obligation de service dans ces organisations est précisée en 1939.</li>
+            <li><strong>À l’école</strong>, les programmes diffusent le racisme et l’eugénisme. Au nom de cette idéologie, les nazis organisent notamment le meurtre de personnes handicapées (opération T4).</li>
+            <li><strong>Les autodafés</strong> sont des destructions publiques par le feu de livres jugés indésirables.</li>
+            <li>Le salut nazi, la croix gammée et les grands rassemblements de Nuremberg servent à afficher l’unité autour du chef.</li>
+            <li><strong>La terreur</strong> repose sur la SA, la SS et la Gestapo. Après l’assassinat de ses dirigeants en 1934, la SA perd de son influence au profit de la SS.</li>
           </ul>
-          <p class="note">Ces lignes complètent les branches « par la propagande » et « par la Terreur » de la carte mentale. Le <em>Jungvolk</em> est le « Jeune Peuple » du manuel (à partir de 10 ans) ; la <em>Hitlerjugend</em>, ce sont les Jeunesses hitlériennes (de 14 à 18 ans).</p>
         </article>
 
         <article class="card" data-recent>
           <span class="tag">Chapitre 3 · V. La marche à la guerre</span>
-          <h2>La marche à la guerre</h2>
+          <h2 id="marche-vers-la-guerre">La marche à la guerre</h2>
           <ul class="bullets">
-            <li>Dès 1933, Hitler viole le traité de Versailles.</li>
-            <li>De 1933 à 1938, les dépenses consacrées à l’armement sont quasiment multipliées par 3.</li>
-            <li>Conséquences : la production industrielle double entre 1933 et 1938 ; le nombre de chômeurs recule des deux tiers.</li>
-            <li>Dès 1935, la Rhénanie est remilitarisée.</li>
+            <li>Dès 1933, Hitler accélère le réarmement en violation du traité de Versailles. Le chômage recule et, d’après le cahier, la production industrielle double entre 1933 et 1938.</li>
+            <li>En <strong>mars 1935</strong>, il rétablit le service militaire obligatoire. Le <strong>7 mars 1936</strong>, il remilitarise la Rhénanie.</li>
             <li>En <strong>mars 1938</strong>, c’est l’<strong>Anschluss</strong>, l’annexion de l’Autriche dans un grand Reich germanophone.</li>
-            <li>En <strong>septembre 1938</strong>, Hitler revendique les Sudètes, en Tchécoslovaquie. Malgré l’accord qui les lie à ce pays agressé, la France et le Royaume-Uni vont céder face à Hitler, et dès <strong>mars 1939</strong> les nazis envahissent Prague.</li>
-            <li>Désormais, Hitler a les yeux tournés vers la Pologne…</li>
+            <li>En <strong>septembre 1938</strong>, aux accords de Munich, la France et le Royaume-Uni acceptent la cession des Sudètes à l’Allemagne sans la participation de la Tchécoslovaquie.</li>
+            <li>En <strong>mars 1939</strong>, les troupes allemandes entrent à Prague. Le <strong>1er septembre 1939</strong>, l’Allemagne envahit la Pologne.</li>
           </ul>
-          <p class="note">Retouche : la Rhénanie est remilitarisée en mars 1936, et non en 1935. En 1935, Hitler rétablit le service militaire obligatoire, ce qui est une autre violation du traité de Versailles.</p>
-          <p class="note">Retouche à vérifier : « quasiment multipliées par 3 » paraît faible. Selon les chiffres les plus cités, les dépenses militaires passent d’environ 2 milliards de marks en 1933 à environ 17 milliards en 1938, soit près de neuf fois plus. Le chômage recule lui aussi davantage : environ 6 millions de chômeurs au début de 1933, moins de 500&nbsp;000 en 1938. À vérifier avec le document étudié en classe ; pour le contrôle, garde les chiffres du cours.</p>
           <p class="note">Le cahier passe de la partie III à la partie V : aucun titre « IV » n’apparaît dans les pages numérisées.</p>
         </article>
 
         <article class="card" data-recent>
           <span class="tag">Méthode du cahier · fiches distribuées</span>
-          <h2>Méthode : le développement construit</h2>
+          <h2 id="developpement-construit">Méthode : le développement construit</h2>
           <p><strong>Le sujet donné.</strong> « En t’appuyant sur tes connaissances, tu rédigeras un développement construit d’une trentaine de lignes sur la politique antisémite en Allemagne nazie, de l’idéologie aux actes. »</p>
           <p class="note">Le bord droit de la page est coupé sur le scan : quelques mots coupés du sujet sont restitués. Le brouillon de ce devoir n’est pas reproduit ici.</p>
           <details class="source-cahier">
@@ -758,22 +741,22 @@
             <article class="def"><h3>Diktat</h3><p>Nom donné par les Allemands au traité de Versailles : une paix humiliante, imposée sans eux. Hitler promet de laver cet affront.</p></article>
             <article class="def"><h3>NSDAP</h3><p>Le parti nazi, créé en 1920. Il arrive en tête aux élections législatives de 1932.</p></article>
             <article class="def"><h3>Chancelier</h3><p>Le Premier ministre en Allemagne. Hitler le devient le 30 janvier 1933.</p></article>
-            <article class="def"><h3>Führer</h3><p>« Le guide ». Le nom que l’on doit donner à Hitler, qui détient tous les pouvoirs de 1933 à 1945.</p></article>
-            <article class="def"><h3>Gestapo</h3><p>La police politique de l’Allemagne nazie. Elle arrête, déporte, torture ou exécute toute personne jugée « socialement nuisible ».</p></article>
-            <article class="def"><h3>Race aryenne</h3><p>La race que les nazis prétendent supérieure. Le régime impose une vision d’un corps parfait et le culte du corps.</p></article>
+            <article class="def"><h3>Führer</h3><p>« Le guide ». Titre donné à Hitler. En août 1934, il devient « Führer et chancelier du Reich ».</p></article>
+            <article class="def"><h3>Gestapo</h3><p>Police politique de l’Allemagne nazie, créée en 1933. Elle traque les opposants et participe aux persécutions.</p></article>
+            <article class="def"><h3>« Race aryenne »</h3><p>Mythe raciste sans fondement scientifique utilisé par les nazis pour justifier les persécutions.</p></article>
             <article class="def"><h3>Culte de la personnalité</h3><p>Des pratiques diverses qui poussent à considérer un homme comme un héros, un surhomme.</p></article>
             <article class="def"><h3>Mein Kampf</h3><p>« Mon combat ». Le livre de Hitler, où il expose l’idéologie nazie.</p></article>
-            <article class="def"><h3>Dachau</h3><p>Le premier camp de concentration nazi, ouvert dès 1933 pour les opposants : communistes, syndicalistes, socialistes.</p></article>
+            <article class="def"><h3>Dachau</h3><p>Un des premiers camps de concentration nazis, ouvert en mars 1933 pour interner des opposants politiques.</p></article>
             <article class="def"><h3>Espace vital (Lebensraum)</h3><p>Dans l’idéologie nazie, les territoires que la « race supérieure » doit conquérir à l’Est, par la guerre si nécessaire.</p></article>
-            <article class="def"><h3>Lois de Nuremberg</h3><p>1935. Elles séparent les Juifs des non-Juifs et remettent en cause la citoyenneté des Juifs.</p></article>
-            <article class="def"><h3>Nuit de cristal</h3><p>1938, <em>Kristallnacht</em>. Un pogrom : les synagogues sont brûlées, les vitres des magasins juifs sont cassées.</p></article>
-            <article class="def"><h3>Jungvolk et Hitlerjugend</h3><p>Les organisations où la jeunesse est embrigadée, obligatoirement dès 10 ans : le <em>Jungvolk</em>, puis la <em>Hitlerjugend</em> (Jeunesses hitlériennes). On y apprend le racisme et le maniement des armes.</p></article>
-            <article class="def"><h3>Autodafé</h3><p>Grand rassemblement autour d’un feu, où l’on brûle les livres jugés indésirables.</p></article>
-            <article class="def"><h3>Eugénisme</h3><p>Dans le cours : l’idée nazie qu’une « race pure » ne peut tolérer de handicapés mentaux en son sein. Elle mène à l’opération T4, qui les éliminera par le gaz.</p></article>
-            <article class="def"><h3>SA et SS</h3><p>Avec la Gestapo, elles imposent la terreur : la SA jusqu’en 1934, puis la SS.</p></article>
+            <article class="def"><h3>Lois de Nuremberg</h3><p>Lois antisémites de septembre 1935 qui privent notamment les Juifs de la citoyenneté du Reich.</p></article>
+            <article class="def"><h3>Nuit de cristal</h3><p>Pogrom des 9 et 10 novembre 1938 : meurtres et arrestations de Juifs, incendies de synagogues et pillages.</p></article>
+            <article class="def"><h3>Jungvolk et Hitlerjugend</h3><p>Dans les Jeunesses hitlériennes, les garçons passent du <em>Jungvolk</em> (10-14 ans) à la branche adolescente (14-18 ans).</p></article>
+            <article class="def"><h3>Autodafé</h3><p>Ici, destruction publique de livres par le feu.</p></article>
+            <article class="def"><h3>Eugénisme</h3><p>Idéologie qui prétend « améliorer » une population en sélectionnant les personnes autorisées à avoir des enfants. Les nazis l’utilisent pour justifier des stérilisations forcées et des meurtres.</p></article>
+            <article class="def"><h3>SA et SS</h3><p>Organisations nazies qui exercent la terreur. La SA perd de son influence en 1934 au profit de la SS.</p></article>
             <article class="def"><h3>Anschluss</h3><p>Mars 1938 : l’annexion de l’Autriche dans un grand Reich germanophone.</p></article>
           </div>
-          <p class="note">Le cahier ne donne pas de définition formelle de ces mots, sauf pour le culte de la personnalité et l’autodafé : les autres définitions reprennent les phrases du cours. Les neuf derniers mots, de « Dachau » à « Anschluss », viennent des pages numérisées le 22 novembre.</p>
+          <p class="note">Ces définitions précisent le vocabulaire du cahier.</p>
         </article>
       </section>
 
@@ -782,7 +765,7 @@
           <span class="tag">Manuel · chapitre 2 · p. 62-63</span>
           <h2>Ce que le manuel demande de savoir faire</h2>
           <p>Chapitre 2 du manuel : <strong>Démocraties et totalitarismes dans l’entre-deux-guerres</strong>. Il complète les chapitres 2 et 3 du cahier (l’URSS de Staline, l’Allemagne nazie).</p>
-          <p>Ouverture : après la Première Guerre mondiale, des régimes totalitaires apparaissent (Italie, URSS, Allemagne). Face à eux, les démocraties (France, Royaume-Uni) cherchent à résister. Le témoin choisi est Albert Einstein, physicien juif allemand, qui doit fuir son pays après l’arrivée au pouvoir de Hitler en 1933. La photo d’ouverture montre Hitler au Reichstag (l’assemblée allemande) en 1939, dominé par les nazis : à partir de janvier 1933, la démocratie disparaît, le NSDAP est le seul parti autorisé.</p>
+          <p>Le manuel compare trois régimes totalitaires (Italie, URSS, Allemagne) aux démocraties (France, Royaume-Uni). La photo d’ouverture montre Hitler au Reichstag, l’assemblée allemande, en 1939. Nommé chancelier en janvier 1933, Hitler démantèle la démocratie en quelques mois. Le NSDAP devient le seul parti autorisé en juillet 1933.</p>
           <p><strong>Problématique</strong> : quels régimes politiques s’opposent dans l’Europe de l’entre-deux-guerres ?</p>
           <ul class="bullets">
             <li><strong>Décrire</strong> les caractéristiques d’un régime totalitaire.</li>
@@ -790,14 +773,14 @@
             <li><strong>Raconter</strong> comment l’État contrôle et embrigade les sociétés dans les régimes totalitaires.</li>
           </ul>
           <p>Le thème I du manuel, « L’Europe, un théâtre majeur des guerres totales (1914-1945) », compte quatre chapitres : la Première Guerre mondiale ; démocraties et totalitarismes dans l’entre-deux-guerres ; la Seconde Guerre mondiale ; la France dans la Seconde Guerre mondiale.</p>
-          <p class="note">« Que sais-je ? » du manuel, en rappel : la Triple-Entente réunit la France, la Russie et la Grande-Bretagne ; les communistes arrivent au pouvoir en URSS par la force, après la révolution d’octobre 1917 ; le traité signé en 1919 est celui de Versailles.</p>
+          <p class="note">Repères : la Triple Entente réunit la France, la Russie et le Royaume-Uni. Les bolcheviks prennent le pouvoir en Russie en octobre 1917, avant la création de l’URSS en 1922. Le traité de Versailles est signé en 1919.</p>
         </article>
 
         <article class="card">
           <span class="tag">Manuel · chapitre 2 · p. 64-69</span>
-          <h2>Les notions du manuel</h2>
+          <h2 id="notions-entre-deux-guerres">Les notions du manuel</h2>
           <div class="defs">
-            <article class="def"><h3>Régime totalitaire</h3><p>Une dictature qui contrôle l’ensemble de la société, au moyen d’un parti unique, de la terreur, de la propagande et du contrôle de l’économie.</p></article>
+            <article class="def"><h3>Régime totalitaire</h3><p>Une dictature qui cherche à contrôler l’ensemble de la société au moyen d’un parti unique, de la terreur, de la propagande et du contrôle de l’économie.</p></article>
             <article class="def"><h3>Démocratie</h3><p>Régime politique dans lequel le pouvoir appartient au peuple.</p></article>
             <article class="def"><h3>Idéologie</h3><p>Ensemble d’idées politiques, économiques et sociales qui constituent une vision du monde et guident le choix d’un système politique.</p></article>
             <article class="def"><h3>Parti unique</h3><p>Seul parti politique autorisé dans un régime totalitaire. Il contrôle étroitement l’État.</p></article>
@@ -806,18 +789,18 @@
             <article class="def"><h3>Nazisme</h3><p>Idéologie raciste, antisémite, agressive et totalitaire élaborée par Hitler.</p></article>
             <article class="def"><h3>Collectivisation</h3><p>Mise en commun des terres agricoles dans de grandes exploitations collectives.</p></article>
             <article class="def"><h3>Kolkhoze</h3><p>Exploitation agricole appartenant à un groupe de paysans, qui mettent en commun leurs terres, leur bétail et leurs outils.</p></article>
-            <article class="def"><h3>Koulak</h3><p>Paysan aisé opposé à la collectivisation.</p></article>
+            <article class="def"><h3>Koulak</h3><p>À l’origine, paysan aisé. L’étiquette est aussi appliquée à des paysans accusés de résister à la collectivisation.</p></article>
             <article class="def"><h3>Dictature du prolétariat</h3><p>Pour Lénine, l’étape obligée vers le communisme : la classe ouvrière, exploitée par le capitalisme, prend le pouvoir pour briser la résistance des capitalistes.</p></article>
             <article class="def"><h3>Komintern</h3><p>La IIIe Internationale, créée par Lénine en 1919 pour coordonner l’action de tous les partis communistes et permettre une révolution communiste mondiale.</p></article>
             <article class="def"><h3>Plan quinquennal</h3><p>Programme économique fixé par l’État pour cinq ans. Le premier (1929-1933) doit faire passer l’URSS d’un pays agraire et arriéré à un pays industriel et puissant.</p></article>
             <article class="def"><h3>Grand tournant et dékoulakisation</h3><p>En 1929, Staline décide d’exproprier les paysans et de collectiviser les terres : c’est le « Grand tournant ». La dékoulakisation est la suppression des koulaks, décidée la même année.</p></article>
           </div>
-          <p class="note">Les définitions de « dictature du prolétariat », « Komintern », « plan quinquennal » et « Grand tournant » sont reformulées à partir des documents du manuel ; les autres sont les notions et le vocabulaire tels que le manuel les écrit. Le cahier dit « système totalitaire », le manuel « régime totalitaire » : c’est la même idée.</p>
+          <p class="note">Définitions reformulées à partir du manuel. Le cahier dit « système totalitaire », le manuel « régime totalitaire » : c’est la même idée.</p>
         </article>
 
         <article class="card">
           <span class="tag">Manuel · chapitre 2 · p. 64-65 · repères</span>
-          <h2>L’Europe en 1938 : trois totalitarismes</h2>
+          <h2 id="europe-1938">L’Europe en 1938 : trois totalitarismes</h2>
           <details class="source-cahier">
             <summary>Voir le document original : la carte des régimes politiques</summary>
             <figure class="figure">
@@ -829,7 +812,7 @@
           <ul class="bullets">
             <li><strong>Les démocraties</strong> : France, Royaume-Uni, Irlande, Belgique, Pays-Bas, Suisse, Danemark, Norvège, Suède, Finlande, Tchécoslovaquie.</li>
             <li><strong>Les régimes autoritaires</strong> : Espagne, Portugal, Pologne, Hongrie, Roumanie, Bulgarie, Yougoslavie, Grèce, Turquie, les pays baltes (Estonie, Lettonie, Lituanie), l’Autriche avant son annexion.</li>
-            <li><strong>Les régimes totalitaires</strong>, avec la date d’arrivée au pouvoir du chef : le <strong>fascisme</strong> en Italie, Mussolini, 1922 ; le <strong>stalinisme</strong> en URSS, Staline, 1924 ; le <strong>nazisme</strong> en Allemagne, Hitler, 1933.</li>
+            <li><strong>Les régimes totalitaires</strong>, avec les repères de la carte : <strong>fascisme</strong> en Italie (Mussolini, 1922), <strong>stalinisme</strong> en URSS (1924, mort de Lénine), <strong>nazisme</strong> en Allemagne (Hitler, 1933).</li>
             <li><strong>Les rapports de force</strong> : annexions allemandes en 1938-1939 (l’Autriche, puis les Sudètes en Tchécoslovaquie), annexion italienne de l’Albanie en 1939.</li>
           </ul>
           <p>Les photos des repères : la foule accueille Hitler à Nuremberg (1938) ; une manifestation contre l’extrême droite à Paris, le 14 juillet 1935 (le Rassemblement populaire) ; des prisonniers dans un camp de déportation et de travail, le goulag, en URSS vers 1932. Et pour illustrer l’idéologie nazie, antisémite et raciste : une pancarte « N’allez pas chez les médecins et les avocats juifs », Allemagne, 1933. Les deux partis uniques ont leur emblème : l’aigle et la croix gammée pour le parti nazi, Lénine sur le drapeau du parti communiste soviétique.</p>
@@ -838,9 +821,9 @@
 
         <article class="card">
           <span class="tag">Manuel · chapitre 2 · p. 66-67 · dossier 1</span>
-          <h2>Dossier 1 : la montée du nazisme</h2>
+          <h2 id="montee-du-nazisme">Dossier 1 : la montée du nazisme</h2>
           <p class="note">Compétence du manuel : je raconte. Problématique : comment et dans quel contexte le parti nazi s’impose-t-il en Allemagne ?</p>
-          <p>En 1919, l’Allemagne est déclarée responsable de la Première Guerre mondiale. Le traité de Versailles lui impose des conditions très dures, que le parti nazi dénonce. Celui-ci arrive au pouvoir dans un contexte de crise économique (frise du dossier : 28 juin 1919, traité de Versailles ; 1929-1939, crise économique).</p>
+          <p>Le traité de Versailles du 28 juin 1919 impose à l’Allemagne des conditions que le parti nazi dénonce. Celui-ci arrive au pouvoir dans le contexte de la crise économique ouverte en 1929.</p>
           <details class="source-cahier">
             <summary>Voir le document original : le graphique et les affiches de 1932</summary>
             <figure class="figure">
@@ -873,7 +856,7 @@
             <li>7. L’État doit procurer des moyens d’existence à tous les citoyens ; sinon, les non-citoyens devront être expulsés du Reich.</li>
           </ul>
           <h3>L’incendie du Reichstag, 1933</h3>
-          <p>En février 1933, les nazis prennent prétexte de l’incendie du Reichstag (l’assemblée allemande), attribué abusivement à un membre du parti communiste, pour interdire ce dernier et abolir les libertés fondamentales. Le manuel écrit que Hitler devient « Reichsführer » en août 1934 : c’est le moment où, à la mort de Hindenburg, il cumule les fonctions de président et de chancelier, sous le titre de Führer et chancelier du Reich.</p>
+          <p>En février 1933, les nazis utilisent l’incendie du bâtiment du Reichstag pour suspendre les libertés et réprimer les communistes. En juillet, le parti nazi reste seul autorisé. En août 1934, à la mort de Hindenburg, Hitler cumule les fonctions de président et de chancelier sous le titre de Führer et chancelier du Reich.</p>
           <h3>Biographie · Adolf Hitler (1889-1945)</h3>
           <p>Né en Autriche, il s’engage dans l’armée allemande en 1914. Humilié par la défaite, il s’engage dans le parti nazi (NSDAP). Après une tentative de coup d’État en 1923, il rédige <em>Mein Kampf</em> en prison. À la suite du succès du parti nazi aux élections législatives, il est nommé chancelier en janvier 1933.</p>
           <p class="note">Pistes de travail du dossier : 1. (doc 1) relève quatre conséquences du traité de Versailles pour l’Allemagne. 2. (doc 2) de quoi les Allemands souffrent-ils, qu’accusent-ils ? 3. (doc 3) que fait Hitler, pourquoi ? 4. (doc 4) décris les résultats électoraux des deux partis, à quoi sont-ils liés ? 5. (doc 5) relève plusieurs mesures proposées par le parti nazi. 6. (doc 1 à 5) raconte comment Hitler met en place une dictature en Allemagne.</p>
@@ -881,10 +864,10 @@
 
         <article class="card">
           <span class="tag">Manuel · chapitre 2 · p. 68-69 · dossier 2</span>
-          <h2>Dossier 2 : de Lénine à Staline, la construction du régime totalitaire soviétique</h2>
+          <h2 id="de-lenine-a-staline">Dossier 2 : de Lénine à Staline, la construction du régime totalitaire soviétique</h2>
           <p class="note">Compétence du manuel : je raconte. Problématique : de Lénine à Staline, comment le régime totalitaire soviétique s’établit-il ?</p>
-          <p>La révolution d’octobre 1917 porte Lénine, chef du parti bolchevique, au pouvoir. Pendant la guerre civile (1918-1921), il met en place une dictature. À la mort de Lénine, en 1924, Staline élimine tous ses opposants. Seul à la tête de l’URSS à partir de 1928, il instaure un pouvoir personnel et totalitaire fondé sur la terreur. Frise du dossier : 1918-1921, guerre civile ; 1924, mort de Lénine ; 1937-1938, « Grande Terreur » stalinienne.</p>
-          <p class="note">Retouche : le cahier donne Staline au pouvoir de 1924 à 1953 ; le manuel le dit « seul à la tête de l’URSS à partir de 1928 ». Les deux sont vrais : en 1924 il succède à Lénine, en 1928 il a éliminé tous ses rivaux. De même, le cahier date la Grande Terreur de 1936 à 1938 et le manuel de 1937-1938 : les procès de Moscou commencent en août 1936, le pic des exécutions est en 1937-1938.</p>
+          <p>La révolution d’octobre 1917 porte Lénine au pouvoir en Russie. Pendant la guerre civile (1918-1921 sur la frise), les bolcheviks mettent en place une dictature. Après la mort de Lénine en 1924, Staline écarte progressivement ses rivaux. Le manuel retient 1928 comme repère de son pouvoir personnel.</p>
+          <p class="note">Le cahier inclut les procès de Moscou, commencés en août 1936. La frise du manuel retient 1937-1938 pour la Grande Terreur : ce sont les années des opérations de masse du NKVD.</p>
           <details class="source-cahier">
             <summary>Voir le document original : les schémas de la collectivisation</summary>
             <figure class="figure">
@@ -897,7 +880,7 @@
           <h3>Doc 2 · Lénine et le Komintern</h3>
           <p>Affiche soviétique vers 1920 : « Le camarade Lénine nettoie la Terre de ses saletés superflues ». Lénine, un balai à la main, chasse les rois, les capitalistes et les prêtres. Pour coordonner l’action de tous les partis communistes et permettre une révolution communiste mondiale, Lénine crée la IIIe Internationale, ou Komintern, en 1919.</p>
           <h3>Biographie · Joseph Staline (1878-1953)</h3>
-          <p>Né en Géorgie, Iossif Djougachvili, dit Staline (« homme d’acier »), se rallie aux idées de Lénine à 20 ans. Devenu bolchevik, il est arrêté et déporté à plusieurs reprises. Élu secrétaire général du parti communiste en 1922, il place des hommes de confiance à tous les postes importants. Après la mort de Lénine, il élimine tous ses adversaires, dont Trotski, et instaure à partir de 1928 une véritable dictature totalitaire.</p>
+          <p>Né en Géorgie, Staline rejoint les bolcheviks. Secrétaire général du parti communiste dès 1922, il place des hommes de confiance à des postes importants. Après la mort de Lénine, il écarte progressivement ses rivaux, dont Trotski.</p>
           <h3>Doc 3 et 4 · La collectivisation, le « Grand tournant » et la dékoulakisation</h3>
           <p>Trois schémas : avant 1917, les terres appartiennent aux nobles et aux paysans ; après 1917, aux paysans, avec des prairies communautaires ; dans les années 1930, les terres sont collectivisées par le kolkhoze. En 1929 a lieu le « Grand tournant » : Staline décide d’exproprier les paysans et de collectiviser les terres. La dékoulakisation est la suppression des koulaks, décidée en 1929.</p>
           <p>Témoignage de Vassili Grossman (<em>Tout passe</em>, 1963) : on a commencé par arrêter les chefs de famille, c’était la Guépéou, la police politique. La radio, le cinéma, les écrivains et Staline lui-même disaient tous la même chose : les koulaks sont des parasites, ils brûlent le blé, ils tuent les enfants ; il faut soulever les masses contre eux et les anéantir en tant que classe. « Tout le malheur vient des koulaks. » Photo : expulsion de koulaks vers 1929, avec la bannière « Nous, kolkhoziens, sur la base d’une collectivisation totale, nous liquidons le koulak en tant que classe ».</p>
@@ -909,9 +892,9 @@
 
         <article class="card">
           <span class="tag">Manuel · chapitre 2 · p. 70-71 · dossier guidé 3</span>
-          <h2>Dossier 3 : l’embrigadement des sociétés</h2>
+          <h2 id="organisations-de-jeunesse">Dossier 3 : l’embrigadement des sociétés</h2>
           <p class="note">Compétence du manuel : je travaille en autonomie. Problématique : comment les régimes totalitaires endoctrinent-ils les sociétés ?</p>
-          <p>Dans l’Allemagne nazie et dans l’URSS de Staline, l’État contrôle la vie et la pensée de sa population, en l’encadrant dans des organisations de masse et au moyen de la propagande.</p>
+          <p>Dans l’Allemagne nazie et dans l’URSS de Staline, l’État cherche à encadrer la population et à influencer ses opinions par les organisations de masse et la propagande.</p>
           <details class="source-cahier">
             <summary>Voir le document original : les organisations de jeunesse</summary>
             <figure class="figure">
@@ -937,11 +920,11 @@
     </div>
 
     <div class="vue-extra">
-      <p class="avertissement">Cette partie n’est pas dans ton cahier. Ce sont des connaissances ajoutées, dans le périmètre des trois chapitres, pour aller plus loin. Ce qui compte pour le contrôle reste le cours de Mme Grillon.</p>
+      <p class="avertissement">Ces compléments prolongent les trois chapitres. Pour le contrôle, révise d’abord les repères et le vocabulaire du cours.</p>
       <section>
         <article class="card">
           <span class="tag">Extra · avant la guerre</span>
-          <h2>Pourquoi l’Europe s’embrase</h2>
+          <h2 id="origines-grande-guerre">Pourquoi l’Europe s’embrase</h2>
           <ul class="bullets">
             <li>Les grandes puissances sont rivales : pour les colonies, pour l’industrie, et par une course aux armements.</li>
             <li>Les Balkans sont surnommés la « poudrière de l’Europe » : les nationalismes y sont très forts, notamment celui des Serbes.</li>
@@ -952,7 +935,7 @@
 
         <article class="card">
           <span class="tag">Extra · les grandes batailles</span>
-          <h2>Du mouvement aux tranchées</h2>
+          <h2 id="batailles-grande-guerre">Du mouvement aux tranchées</h2>
           <ol class="timeline">
             <li><time>Sept. 1914</time><p>Bataille de la Marne. Les Français et les Britanniques arrêtent l’avancée allemande près de Paris. Les deux armées essaient ensuite de se contourner vers le nord : c’est la « course à la mer ». Le front se fige de la mer du Nord à la Suisse.</p></li>
             <li><time>Avril 1915</time><p>Près d’Ypres, en Belgique, l’armée allemande utilise pour la première fois des gaz de combat à grande échelle.</p></li>
@@ -964,7 +947,7 @@
 
         <article class="card">
           <span class="tag">Extra · nuances</span>
-          <h2>Ce qu’on sait en plus</h2>
+          <h2 id="complements-grande-guerre">Ce qu’on sait en plus</h2>
           <ul class="bullets">
             <li>Mutineries : le général Pétain remplace Nivelle. Il réprime, mais améliore aussi les permissions et le ravitaillement. Plusieurs centaines de soldats sont condamnés à mort ; la plupart des peines sont commuées, une cinquantaine de soldats sont fusillés.</li>
             <li>Les États-Unis entrent en guerre en avril 1917, en partie à cause de la guerre sous-marine allemande, qui coule aussi des navires américains.</li>
@@ -976,7 +959,7 @@
 
         <article class="card">
           <span class="tag">Extra · après la guerre</span>
-          <h2>Les traces de la guerre</h2>
+          <h2 id="traces-grande-guerre">Les traces de la guerre</h2>
           <ul class="bullets">
             <li>Les soldats défigurés sont appelés les « gueules cassées ».</li>
             <li>Presque chaque commune de France élève un monument aux morts. Un soldat inconnu est inhumé sous l’Arc de Triomphe à Paris, en 1921.</li>
@@ -988,18 +971,18 @@
 
         <article class="card">
           <span class="tag">Extra · chapitre 2 · la prise du pouvoir</span>
-          <h2>Comment Staline s’impose</h2>
+          <h2 id="ascension-staline">Comment Staline s’impose</h2>
           <ul class="bullets">
             <li>Le tsar qui abdique en 1917 est Nicolas II. La paix séparée avec l’Allemagne est le traité de Brest-Litovsk, en mars 1918. La guerre civile entre « Rouges » (bolcheviks) et « Blancs » dure jusqu’en 1921.</li>
             <li>L’URSS est fondée officiellement en décembre 1922.</li>
-            <li>Lénine meurt en janvier 1924. Staline, secrétaire général du parti communiste depuis 1922, élimine peu à peu ses rivaux : en 1928, il est seul maître du pouvoir (c’est la date que retient le manuel). Trotski est exclu, exilé en 1929, puis assassiné au Mexique en 1940 sur ordre de Staline.</li>
+            <li>Lénine meurt en janvier 1924. Staline écarte peu à peu ses rivaux et s’impose à la fin des années 1920. Trotski est exclu du parti, expulsé d’URSS en 1929, puis assassiné au Mexique en 1940 sur ordre de Staline.</li>
             <li>Staline meurt le 5 mars 1953.</li>
           </ul>
         </article>
 
         <article class="card">
           <span class="tag">Extra · chapitre 2 · l’économie</span>
-          <h2>Plans, kolkhozes et stakhanovisme</h2>
+          <h2 id="economie-sovietique">Plans, kolkhozes et stakhanovisme</h2>
           <ul class="bullets">
             <li>Le plan quinquennal (le premier est lancé dès octobre 1928 pour cinq ans, 1928-1932, ou 1929-1933 selon le manuel), le kolkhoze et la dékoulakisation sont maintenant dans le manuel (dossier 2, p. 68-69). En plus : les plans se succèdent jusqu’à la fin de l’URSS, c’est une <strong>économie planifiée</strong> ; à côté des kolkhozes (coopératives) existent les <strong>sovkhozes</strong>, fermes d’État où les paysans sont salariés.</li>
             <li>La production agricole s’effondre au début des années 1930 : les paysans abattent leur bétail plutôt que de le donner, et l’État réquisitionne les récoltes.</li>
@@ -1010,7 +993,7 @@
 
         <article class="card">
           <span class="tag">Extra · chapitre 2 · la terreur</span>
-          <h2>Purges, culte et goulag : pour aller plus loin</h2>
+          <h2 id="terreur-sovietique">Purges, culte et goulag : pour aller plus loin</h2>
           <ul class="bullets">
             <li>Les procès truqués de la Grande Terreur les plus connus sont les trois <strong>procès de Moscou</strong> (1936, 1937, 1938) : d’anciens compagnons de Lénine, comme Zinoviev, Kamenev et Boukharine, « avouent » publiquement des crimes inventés avant d’être fusillés. L’armée est aussi purgée : la plupart des grands généraux sont éliminés.</li>
             <li>Le « 0,7 million de morts » du cahier correspond aux quelque 700&nbsp;000 personnes exécutées en 1937-1938, d’après les archives soviétiques ouvertes après 1991.</li>
@@ -1023,13 +1006,13 @@
 
         <article class="card">
           <span class="tag">Extra · chapitre 3 · la prise du pouvoir</span>
-          <h2>De Weimar au IIIe Reich</h2>
+          <h2 id="weimar-et-troisieme-reich">De Weimar au IIIe Reich</h2>
           <ol class="timeline">
             <li><time>Nov. 1918</time><p>La République de Weimar est proclamée après la défaite. Son premier président est Friedrich Ebert ; le maréchal Hindenburg, héros de la guerre, lui succède en 1925.</p></li>
             <li><time>Janv. 1919</time><p>Soulèvement des spartakistes (communistes allemands) à Berlin, écrasé par le gouvernement de Weimar.</p></li>
             <li><time>Nov. 1923</time><p>Le coup d’État manqué de 1923 cité par le manuel est le « putsch de la brasserie », à Munich. Hitler est condamné à cinq ans de prison, n’en fait que neuf mois, et y dicte <em>Mein Kampf</em> (rédigé en 1924, publié en 1925).</p></li>
             <li><time>27 fév. 1933</time><p>L’incendie du Reichstag du manuel : le coupable désigné est un jeune communiste néerlandais, Marinus van der Lubbe, exécuté en 1934. Des milliers de communistes sont arrêtés dès le lendemain.</p></li>
-            <li><time>Mars 1933</time><p>Le Reichstag vote les pleins pouvoirs à Hitler (le 23 mars). Le premier camp de concentration ouvre à Dachau, près de Munich, pour les opposants politiques. Goebbels devient ministre de la Propagande.</p></li>
+            <li><time>Mars 1933</time><p>Le camp de concentration de Dachau ouvre près de Munich le 22 mars. Le 23 mars, le Reichstag vote les pleins pouvoirs au gouvernement de Hitler. Goebbels devient ministre de la Propagande ce même mois.</p></li>
             <li><time>30 juin 1934</time><p>« Nuit des longs couteaux » : Hitler fait assassiner les chefs de la SA, la milice du parti, et d’autres rivaux.</p></li>
             <li><time>2 août 1934</time><p>À la mort de Hindenburg, Hitler cumule les fonctions de président et de chancelier sous le titre de « Führer et chancelier du Reich ». L’armée lui prête serment personnellement.</p></li>
           </ol>
@@ -1037,7 +1020,7 @@
 
         <article class="card">
           <span class="tag">Extra · chapitre 3 · la société nazie</span>
-          <h2>Embrigader, exclure, réarmer</h2>
+          <h2 id="societe-nazie">Embrigader, exclure, réarmer</h2>
           <ul class="bullets">
             <li>Les organisations de jeunesse et leurs âges sont dans le manuel (dossier 3, p. 70). En plus : les <strong>Jeunesses hitlériennes</strong> s’appellent Hitlerjugend en allemand ; les filles ont leur propre organisation, la Ligue des jeunes filles allemandes (BDM) ; l’adhésion devient obligatoire en 1939.</li>
             <li>La propagande est dirigée par <strong>Goebbels</strong> : radio bon marché dans chaque foyer, cinéma, grands rassemblements de Nuremberg. Les Jeux olympiques de Berlin, en 1936, servent de vitrine au régime.</li>
@@ -1050,7 +1033,7 @@
 
         <article class="card" data-recent>
           <span class="tag">Extra · chapitre 3 · persécutions et terreur</span>
-          <h2>Exclure et terroriser : les précisions</h2>
+          <h2 id="terreur-nazie">Exclure et terroriser : les précisions</h2>
           <ul class="bullets">
             <li>Le boycott des magasins juifs a lieu le <strong>1er avril 1933</strong>. Quelques jours plus tard, une loi commence à exclure les Juifs de la fonction publique.</li>
             <li>Un <strong>pogrom</strong> est une attaque violente contre une communauté juive, tolérée ou organisée par les autorités. Le mot vient du russe.</li>
@@ -1062,7 +1045,7 @@
 
         <article class="card" data-recent>
           <span class="tag">Extra · chapitre 3 · la marche à la guerre</span>
-          <h2>De la Rhénanie à la Pologne, pas à pas</h2>
+          <h2 id="rhenanie-a-pologne">De la Rhénanie à la Pologne, pas à pas</h2>
           <ol class="timeline">
             <li><time>Oct. 1933</time><p>L’Allemagne quitte la Société des Nations (SDN) et la conférence du désarmement : Hitler veut réarmer librement.</p></li>
             <li><time>Mars 1935</time><p>Hitler rétablit le service militaire obligatoire, interdit par le traité de Versailles.</p></li>
@@ -1100,6 +1083,6 @@
     </footer>
   </div>
 
-  <script src="../cahier.js?v=27"></script>
+  <script src="../cahier.js?v=28"></script>
 </body>
 </html>

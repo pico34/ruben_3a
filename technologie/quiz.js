@@ -2,6 +2,7 @@ window.QUIZ = {};
 QUIZ.cahier = [
   {
     q: "D’après la fiche, qu’y a-t-il toujours au départ d’un projet ?",
+    cours: "idee-et-invention",
     choices: ["Un cahier des charges", "Une idée", "Un prototype", "Une étude de marché"],
     answer: 1,
     why: "« Au départ d’un projet il y a toujours une idée quelle qu’elle soit. »",
@@ -9,6 +10,7 @@ QUIZ.cahier = [
   },
   {
     q: "Quelle est la première étape de la démarche de projet ?",
+    cours: "schema-demarche-projet",
     choices: ["Réaliser le cahier des charges", "Concevoir (prototype)", "Analyser le besoin", "Commercialiser"],
     answer: 2,
     why: "Juste après l’idée, on vérifie qu’elle correspond à un besoin.",
@@ -16,6 +18,7 @@ QUIZ.cahier = [
   },
   {
     q: "Quel est le bon ordre des six étapes ?",
+    cours: "schema-demarche-projet",
     choices: [
       "Analyser le besoin → concevoir → réaliser le cahier des charges → produire → commercialiser → éliminer",
       "Réaliser le cahier des charges → analyser le besoin → concevoir → produire → commercialiser → éliminer",
@@ -23,11 +26,12 @@ QUIZ.cahier = [
       "Analyser le besoin → réaliser le cahier des charges → concevoir → produire → commercialiser → éliminer"
     ],
     answer: 3,
-    why: "Besoin, cahier des charges, conception avec le prototype, production, commercialisation, puis élimination (recyclage).",
+    why: "Besoin, cahier des charges, conception, production, commercialisation, puis fin de vie. La fiche nomme cette étape « Éliminer », mais les matériaux recyclés ne sont pas éliminés.",
     recent: true
   },
   {
     q: "Comment vérifie-t-on qu’une idée correspond à un besoin ?",
+    cours: "etapes-demarche-projet",
     choices: [
       "Par des sondages et des études de marché",
       "En fabriquant tout de suite le produit en série",
@@ -39,7 +43,8 @@ QUIZ.cahier = [
     recent: true
   },
   {
-    q: "Les personnes interrogées ne s’intéressent pas à l’idée. Que devient le projet ?",
+    q: "Dans le schéma de la fiche, si le besoin n’est pas validé, que devient le projet ?",
+    cours: "schema-demarche-projet",
     choices: [
       "Il passe directement à l’étape « Produire »",
       "On rédige quand même le cahier des charges",
@@ -47,11 +52,12 @@ QUIZ.cahier = [
       "Il est confié au service après-vente"
     ],
     answer: 2,
-    why: "Le besoin n’est pas validé : l’idée n’a pas de débouchés commerciaux. Sur le schéma, la flèche « Non » remonte à la case « IDÉE ».",
+    why: "La flèche « Non » remonte à la case « IDÉE ». On peut chercher une autre façon de répondre au besoin.",
     recent: true
   },
   {
-    q: "Quand dit-on que le besoin est validé ?",
+    q: "Quel critère la fiche utilise-t-elle pour valider le besoin dans cet exemple commercial ?",
+    cours: "etapes-demarche-projet",
     choices: [
       "Quand le prototype a été réalisé puis testé avec succès par ses concepteurs",
       "Quand l’idée emporte l’adhésion d’une majorité des personnes sondées",
@@ -59,11 +65,12 @@ QUIZ.cahier = [
       "Quand le cahier des charges a été validé"
     ],
     answer: 1,
-    why: "L’idée correspond alors à un besoin, ou du moins elle présente un intérêt financier.",
+    why: "C’est le critère choisi dans la fiche. Un avis favorable ne garantit ni l’achat du produit ni la rentabilité du projet.",
     recent: true
   },
   {
     q: "D’après la fiche, que sont les « fonctions » d’un produit ?",
+    cours: "etapes-demarche-projet",
     choices: [
       "Les pièces et les matériaux qui le composent",
       "Les machines qui servent à le fabriquer",
@@ -75,21 +82,24 @@ QUIZ.cahier = [
     recent: true
   },
   {
-    q: "Le document où l’on note toutes les contraintes est validé. De quoi fait-il office ?",
+    q: "D’après la fiche, de quoi le cahier des charges validé fait-il office ?",
+    cours: "etapes-demarche-projet",
     choices: ["De publicité", "De label", "De contrat", "De prototype"],
     answer: 2,
-    why: "C’est le cahier des charges : il est validé et fait office de contrat.",
+    why: "Il sert de référence commune pour vérifier les fonctions et les contraintes convenues.",
     recent: true
   },
   {
     q: "À quelle étape le prototype est-il réalisé puis testé ?",
+    cours: "etapes-demarche-projet",
     choices: ["Concevoir", "Produire", "Analyser le besoin", "Commercialiser"],
     answer: 0,
-    why: "Étape 3 : Concevoir (Prototype). On étudie des solutions possibles, puis le prototype est réalisé et testé.",
+    why: "Pendant la conception, le prototype sert à vérifier une solution par rapport au cahier des charges. Si elle ne convient pas, on peut la modifier.",
     recent: true
   },
   {
     q: "Quel autre nom la fiche donne-t-elle au prototype ?",
+    cours: "etapes-demarche-projet",
     choices: ["Le cahier des charges", "Le dessin de définition", "Le produit en série", "Le modèle expérimental"],
     answer: 3,
     why: "« Le prototype est réalisé puis testé. Lorsque le modèle expérimental est satisfaisant… »",
@@ -97,6 +107,7 @@ QUIZ.cahier = [
   },
   {
     q: "Le modèle expérimental est satisfaisant. Que faut-il faire ensuite ?",
+    cours: "etapes-demarche-projet",
     choices: [
       "Lancer la publicité dans les journaux, à la radio et à la télévision",
       "Définir chaque partie avec précision : dessin, schémas, plan",
@@ -109,6 +120,7 @@ QUIZ.cahier = [
   },
   {
     q: "Que désigne « la préparation de la production » ?",
+    cours: "etapes-demarche-projet",
     choices: [
       "Réunir les pièces et les matériaux, imaginer ou régler les machines",
       "Interroger les consommateurs pour savoir si l’idée les intéresse vraiment",
@@ -120,14 +132,16 @@ QUIZ.cahier = [
     recent: true
   },
   {
-    q: "Que peuvent attribuer des services officiels à un bon produit ?",
+    q: "Quel signe indique qu’un produit satisfait à des critères précis ?",
+    cours: "vocabulaire-projet",
     choices: ["Un contrat", "Un label", "Un prototype", "Un sondage"],
     answer: 1,
-    why: "Un bon produit respecte des normes de qualité, de sécurité : il peut recevoir un label.",
+    why: "Un label indique que les critères associés à ce label sont respectés. Une norme est un document de référence, pas un label.",
     recent: true
   },
   {
     q: "À quoi sert la publicité, d’après la fiche ?",
+    cours: "etapes-demarche-projet",
     choices: [
       "À vérifier que l’idée correspond bien à un besoin",
       "À contrôler la qualité de la production",
@@ -140,6 +154,7 @@ QUIZ.cahier = [
   },
   {
     q: "Pourquoi faut-il « suivre » l’utilisation du produit après la vente ?",
+    cours: "etapes-demarche-projet",
     choices: [
       "Pour vérifier, par un nouveau sondage, que l’idée de départ correspond bien à un besoin",
       "Pour préparer la production en réglant les machines qui existent déjà",
@@ -151,19 +166,21 @@ QUIZ.cahier = [
     recent: true
   },
   {
-    q: "Pourquoi faut-il concevoir des produits recyclables ou faciles à éliminer ?",
+    q: "Pourquoi prévoir le recyclage des matériaux dès la conception ?",
+    cours: "etapes-demarche-projet",
     choices: [
-      "Pour préserver la planète : ne pas gaspiller les ressources ni polluer",
+      "Pour économiser des ressources et limiter les déchets à éliminer",
       "Pour obtenir plus facilement un label de qualité auprès des services officiels",
       "Pour qu’ils coûtent moins cher à emballer",
       "Pour vendre plus souvent de nouveaux produits"
     ],
     answer: 0,
-    why: "Étape 6, Éliminer le produit (Recycler) : préserver notre planète en ne gaspillant pas les ressources et en ne polluant pas la nature.",
+    why: "Le recyclage transforme des déchets en matières réutilisables. Il peut ainsi réduire le besoin en matières premières neuves.",
     recent: true
   },
   {
     q: "Exercice de la voiture. « Pour créer une automobile on doit recenser toutes les fonctions qu’elle doit remplir. » Quelle étape ?",
+    cours: "projet-voiture",
     choices: ["Analyser le besoin", "Réaliser le cahier des charges", "Produire", "Commercialiser"],
     answer: 1,
     why: "Les fonctions souhaitées par l’utilisateur se notent dans le cahier des charges.",
@@ -171,6 +188,7 @@ QUIZ.cahier = [
   },
   {
     q: "Exercice de la voiture. « Les solutions retenues sont représentées sur un dessin d’ensemble décomposé en sous-ensembles. » Quelle étape ?",
+    cours: "projet-voiture",
     choices: ["Réaliser le cahier des charges", "Produire", "Commercialiser", "Concevoir"],
     answer: 3,
     why: "Solutions, prototypes et dessins : c’est la conception.",
@@ -178,6 +196,7 @@ QUIZ.cahier = [
   },
   {
     q: "Exercice de la voiture. « On organise les approvisionnements des ateliers. On choisit les procédés de fabrication. » Quelle étape ?",
+    cours: "projet-voiture",
     choices: ["Concevoir", "Analyser le besoin", "Produire", "Commercialiser"],
     answer: 2,
     why: "C’est la préparation de la production, avant de réaliser les pièces et de les assembler.",
@@ -185,6 +204,7 @@ QUIZ.cahier = [
   },
   {
     q: "Exercice de la voiture. « Le SAV est consulté pour l’entretien régulier. » Quelle étape ?",
+    cours: "projet-voiture",
     choices: ["Commercialiser", "Produire", "Concevoir", "Analyser le besoin"],
     answer: 0,
     why: "Garantir le produit et suivre son utilisation fait partie de l’étape « Commercialiser ».",
@@ -192,6 +212,7 @@ QUIZ.cahier = [
   },
   {
     q: "Dans l’exercice de la voiture, à quoi sert le dessin de définition ?",
+    cours: "projet-voiture",
     choices: [
       "À présenter l’automobile dans les journaux et à la télévision",
       "À organiser les approvisionnements des ateliers de fabrication",
@@ -199,32 +220,36 @@ QUIZ.cahier = [
       "À recenser toutes les fonctions que l’automobile doit remplir"
     ],
     answer: 2,
-    why: "Si les pièces n’existent pas dans le commerce, on donne leurs caractéristiques et leurs spécifications sur le dessin de définition pour les fabriquer.",
+    why: "Le dessin de définition précise la forme et les dimensions d’une pièce. Le dessin d’ensemble montre comment les pièces s’assemblent.",
     recent: true
   },
   {
     q: "Dans tes notes, quel inventeur est cité pour les inventions d’hier ?",
+    cours: "inventions-hier-aujourdhui-demain",
     choices: ["Louis Pasteur", "Léonard de Vinci", "Les frères Montgolfier", "Thomas Edison"],
     answer: 1,
-    why: "Avec, entre autres, le char d’assaut, l’hélicoptère, le canon à vapeur et le parachute.",
+    why: "Léonard de Vinci a dessiné des projets de machines. Sa vis aérienne évoque l’hélicoptère, sans être un hélicoptère moderne.",
     recent: true
   },
   {
     q: "Quel exemple as-tu noté pour les inventions d’aujourd’hui ?",
+    cours: "inventions-hier-aujourdhui-demain",
     choices: ["Le concours Lépine", "Le concours général", "Le prix Nobel", "Le concours de l’Eurovision"],
     answer: 0,
     why: "Avec le casse-noisette, le presse-tube, la montre accessoirisée et la chasse d’eau écolo.",
     recent: true
   },
   {
-    q: "Quel exemple d’invention de demain as-tu noté ?",
+    q: "Quel exemple est classé dans la rubrique « inventions de demain » du cahier ?",
+    cours: "inventions-hier-aujourdhui-demain",
     choices: ["Le canon à vapeur", "Le casse-noisette", "Le pont tournant", "Jetman"],
     answer: 3,
-    why: "Le canon à vapeur et le pont tournant sont dans les inventions d’hier, le casse-noisette dans celles d’aujourd’hui.",
+    why: "Jetman est le surnom du pilote. Son aile à réacteurs est bien réelle : elle a déjà volé.",
     recent: true
   },
   {
     q: "D’après ton annotation sur la fiche, comment chaque étape de la démarche est-elle nommée ?",
+    cours: "schema-demarche-projet",
     choices: ["Par un nom de métier", "Par un verbe conjugué au futur", "Par un verbe à l’infinitif", "Par un adjectif"],
     answer: 2,
     why: "Analyser, réaliser, concevoir, produire, commercialiser, éliminer : six verbes à l’infinitif.",
@@ -235,6 +260,7 @@ QUIZ.cahier = [
 QUIZ.extra = [
   {
     q: "Quelles sont les trois questions de la « bête à cornes » ?",
+    cours: "besoin-fonctions-et-contraintes",
     choices: [
       "Combien coûte-t-il ? Où est-il vendu ? Qui le fabrique en série ?",
       "Qui l’a inventé ? Quand ? Dans quel pays ?",
@@ -247,6 +273,7 @@ QUIZ.extra = [
   },
   {
     q: "Qu’est-ce que la fonction d’estime d’un objet ?",
+    cours: "besoin-fonctions-et-contraintes",
     choices: [
       "Ce qui fait qu’il plaît : forme, couleur, marque",
       "Ce à quoi il sert concrètement pour son utilisateur",
@@ -259,6 +286,7 @@ QUIZ.extra = [
   },
   {
     q: "Dans le cahier des charges d’une gourde, « respecter les normes de sécurité » est…",
+    cours: "besoin-fonctions-et-contraintes",
     choices: ["la fonction principale du produit", "une fonction contrainte", "un niveau", "une fonction d’estime"],
     answer: 1,
     why: "La fonction principale dit pourquoi le produit existe (transporter de l’eau). Les fonctions contraintes sont les exigences à respecter en plus.",
@@ -266,6 +294,7 @@ QUIZ.extra = [
   },
   {
     q: "Pour la fonction « contenir de l’eau », on écrit « volume : 0,75 L ». Que représente « 0,75 L » ?",
+    cours: "besoin-fonctions-et-contraintes",
     choices: ["Le critère", "La fonction principale", "La contrainte", "Le niveau"],
     answer: 3,
     why: "Le critère est ce que l’on mesure (le volume) ; le niveau est la valeur attendue (0,75 L).",
@@ -273,6 +302,7 @@ QUIZ.extra = [
   },
   {
     q: "En quelle année le concours Lépine a-t-il été créé ?",
+    cours: "inventeurs-et-inventions",
     choices: ["1789", "1901", "1957", "2008"],
     answer: 1,
     why: "Par Louis Lépine, préfet de police de Paris, pour encourager les petits fabricants et les inventeurs.",
@@ -280,6 +310,7 @@ QUIZ.extra = [
   },
   {
     q: "Qui est « Jetman » ?",
+    cours: "inventeurs-et-inventions",
     choices: [
       "Yves Rossy, un pilote suisse qui vole avec une aile à réacteurs",
       "Un robot volant primé au concours Lépine pour livrer des colis",
@@ -292,6 +323,7 @@ QUIZ.extra = [
   },
   {
     q: "Comment fonctionne un vrai frein à disque ?",
+    cours: "inventeurs-et-inventions",
     choices: [
       "Un patin frotte directement sur le pneu de la roue",
       "Un ressort à boudin bloque les rayons de la roue",
@@ -304,14 +336,15 @@ QUIZ.extra = [
   },
   {
     q: "Qu’est-ce que l’éco-conception ?",
+    cours: "besoin-fonctions-et-contraintes",
     choices: [
       "Fabriquer un produit le moins cher possible pour le vendre en grande série",
       "Recycler un produit uniquement quand il est retiré de la vente",
-      "Réduire l’impact sur l’environnement à chaque phase du cycle de vie",
+      "Limiter dès la conception l’impact environnemental sur l’ensemble du cycle de vie",
       "Concevoir un produit sur ordinateur pour économiser du papier et des prototypes"
     ],
     answer: 2,
-    why: "On y pense dès la conception : matières premières, fabrication, transport, utilisation, fin de vie.",
+    why: "On considère les matières premières, la fabrication, le transport, l’utilisation et la fin de vie pour éviter de déplacer la pollution d’une phase à une autre.",
     recent: true
   }
 ];
